@@ -1,6 +1,6 @@
 # Forecast issuance coverage
 
-Checked 2026-11-29T20:08:47.068575Z.
+Checked 2026-11-29T21:08:43.375719Z.
 
 15 games have missed model issuance. Collection success does not resolve these gaps.
 
