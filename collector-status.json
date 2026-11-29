@@ -1,20 +1,81 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-11-28T05:07:45.393158Z",
-  "lastSuccessAt": "2026-11-28T05:08:52.758843Z",
+  "lastAttemptAt": "2026-11-29T05:07:49.901616Z",
+  "lastSuccessAt": "2026-11-29T05:08:48.119818Z",
   "state": "succeeded",
-  "finishedAt": "2026-11-28T05:08:52.758843Z",
+  "finishedAt": "2026-11-29T05:08:48.119818Z",
   "errors": [],
   "schedule": {
-    "localDate": "2026-11-28",
+    "localDate": "2026-11-29",
     "timeZone": "America/New_York",
-    "cadence": "daily",
-    "gamesToday": [],
-    "scheduledGameCount": 0,
+    "cadence": "hourly",
+    "gamesToday": [
+      {
+        "eventId": "2026_12_ATL_MIN",
+        "awayTeam": "ATL",
+        "homeTeam": "MIN",
+        "kickoffEastern": "13:00"
+      },
+      {
+        "eventId": "2026_12_BAL_HOU",
+        "awayTeam": "BAL",
+        "homeTeam": "HOU",
+        "kickoffEastern": "13:00"
+      },
+      {
+        "eventId": "2026_12_NO_CIN",
+        "awayTeam": "NO",
+        "homeTeam": "CIN",
+        "kickoffEastern": "13:00"
+      },
+      {
+        "eventId": "2026_12_NYG_IND",
+        "awayTeam": "NYG",
+        "homeTeam": "IND",
+        "kickoffEastern": "13:00"
+      },
+      {
+        "eventId": "2026_12_NYJ_MIA",
+        "awayTeam": "NYJ",
+        "homeTeam": "MIA",
+        "kickoffEastern": "13:00"
+      },
+      {
+        "eventId": "2026_12_TEN_JAX",
+        "awayTeam": "TEN",
+        "homeTeam": "JAX",
+        "kickoffEastern": "13:00"
+      },
+      {
+        "eventId": "2026_12_NE_LAC",
+        "awayTeam": "NE",
+        "homeTeam": "LAC",
+        "kickoffEastern": "16:05"
+      },
+      {
+        "eventId": "2026_12_SEA_SF",
+        "awayTeam": "SEA",
+        "homeTeam": "SF",
+        "kickoffEastern": "16:25"
+      },
+      {
+        "eventId": "2026_12_WAS_ARI",
+        "awayTeam": "WAS",
+        "homeTeam": "ARI",
+        "kickoffEastern": "16:25"
+      },
+      {
+        "eventId": "2026_12_LV_CLE",
+        "awayTeam": "LV",
+        "homeTeam": "CLE",
+        "kickoffEastern": "20:20"
+      }
+    ],
+    "scheduledGameCount": 10,
     "lastScheduledDateInFeed": "2027-01-10",
     "policy": "Hourly at five minutes past each hour on scheduled game dates; otherwise daily at 00:05 Eastern.",
     "coverage": "Regular season and postseason only. Does not infer preseason coverage.",
-    "observationId": "1534d2bc9a7c40a7802cddeead665c2e",
-    "observedAt": "2026-11-28T05:07:45.501607Z"
+    "observationId": "e2732bb55b984a83b465d50be188ec3c",
+    "observedAt": "2026-11-29T05:07:50.048842Z"
   }
 }

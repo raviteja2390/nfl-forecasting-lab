@@ -2,7 +2,7 @@
 
 2026 NFL Week 12
 
-Updated 2026-11-28T05:08:52.192040Z. 16 scheduled games; 15 have all three forecasts with matching cutoffs and kickoff times.
+Updated 2026-11-29T05:08:47.317307Z. 16 scheduled games; 16 have all three forecasts with matching cutoffs and kickoff times.
 
 All kickoff times Eastern. Probabilities are original issued forecasts, not live updates. Players are included only in the two shadow models; none has established a betting edge. No missing forecast is backfilled. Rounded percentages may not sum to exactly 100%.
 
@@ -100,7 +100,6 @@ Week selection uses the observed NFL season/week, including its Monday games. Be
 
 ## CAR at TB — Mon Nov 30, 08:15 PM EST
 
-- **Team only (primary):** not issued as of this report.
-- **Player form (shadow):** not issued as of this report.
-- **Player availability (shadow):** not issued as of this report.
-Comparison incomplete or cutoffs differ; do not treat this as a valid three-model paired observation.
+- **Team only (primary):** CAR 43.7% · TB 55.9% · tie 0.4%. Issued 2026-11-29T05:08:40.203034Z; cutoff 2026-11-29T05:08:38.735516Z.
+- **Player form (shadow):** CAR 47.8% · TB 51.8% · tie 0.4%. Issued 2026-11-29T05:08:40.896715Z; cutoff 2026-11-29T05:08:38.735516Z.
+- **Player availability (shadow):** CAR 49.1% · TB 50.5% · tie 0.4%. Issued 2026-11-29T05:08:40.899128Z; cutoff 2026-11-29T05:08:38.735516Z.

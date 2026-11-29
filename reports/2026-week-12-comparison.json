@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-28T05:08:52.192040Z",
+  "generatedAt": "2026-11-29T05:08:47.317307Z",
   "season": 2026,
   "week": 12,
   "scheduledGames": 16,
-  "fullyPairedGames": 15,
+  "fullyPairedGames": 16,
   "games": [
     {
       "eventId": "2026_12_GB_LA",
@@ -702,16 +702,43 @@
       "scheduledKickoff": "2026-12-01T01:15:00Z",
       "models": {
         "outcome-logit-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.5591314991298925,
+            "awayWin": 0.4368327825769565,
+            "tie": 0.004035718293150986
+          },
+          "generatedAt": "2026-11-29T05:08:40.203034Z",
+          "featureCutoffAt": "2026-11-29T05:08:38.735516Z",
+          "kickoffAt": "2026-12-01T01:15:00Z",
+          "modelSha256": "c67dd15b7f6c45db1f62d386783f9158b3994675240bb63b83aa10a0a50c34f0"
         },
         "player-form-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.5179251026509658,
+            "awayWin": 0.4782255337992155,
+            "tie": 0.0038493635498186864
+          },
+          "generatedAt": "2026-11-29T05:08:40.896715Z",
+          "featureCutoffAt": "2026-11-29T05:08:38.735516Z",
+          "kickoffAt": "2026-12-01T01:15:00Z",
+          "modelSha256": "da7dd9e9849f33e6a2e585763bf46ba30a274d6e77856fdccb337aa639b174da"
         },
         "player-availability-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.5054109700144415,
+            "awayWin": 0.49057891527142305,
+            "tie": 0.004010114714135465
+          },
+          "generatedAt": "2026-11-29T05:08:40.899128Z",
+          "featureCutoffAt": "2026-11-29T05:08:38.735516Z",
+          "kickoffAt": "2026-12-01T01:15:00Z",
+          "modelSha256": "b88831b3ab010fc416b269f1bbc1cc5e42757e234737e59332325bc9646a4a84"
         }
       },
-      "paired": false,
+      "paired": true,
       "scheduleChanged": false
     }
   ]
