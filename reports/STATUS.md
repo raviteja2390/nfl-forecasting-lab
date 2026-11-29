@@ -1,6 +1,6 @@
 # NFL research status
 
-Generated 2026-11-29T21:08:44.135799Z. Log loss is the primary metric. No demonstrated profitability.
+Generated 2026-11-29T22:08:35.748520Z. Log loss is the primary metric. No demonstrated profitability.
 
 **Primary:** outcome-logit-v1. Repository is public. Cloud collection runs on GitHub Actions.
 
@@ -12,16 +12,16 @@ Generated 2026-11-29T21:08:44.135799Z. Log loss is the primary metric. No demons
 
 **Forecast coverage: GAPS — 15 games with missed issuance.** [Gap details](forecast-coverage.md). Successful collection does not repair historical gaps.
 
-- outcome-logit-v1: log loss 0.6147307060244404; 121 scored, 10 pending, 131 issued.
-- player-form-v1: log loss 0.6266209206065737; 121 scored, 10 pending, 131 issued.
-- player-availability-v1: log loss 0.6175083244876415; 121 scored, 10 pending, 131 issued.
+- outcome-logit-v1: log loss 0.6059994030481332; 126 scored, 5 pending, 131 issued.
+- player-form-v1: log loss 0.616546114235302; 126 scored, 5 pending, 131 issued.
+- player-availability-v1: log loss 0.6077187227761245; 126 scored, 5 pending, 131 issued.
 
 Unique games are shared across models; do not count each model forecast as an independent game. The two player challengers remain in their fixed prospective protocol (review February 8, 2027; >=200 paired games and >=12 weeks). No new candidate is being added while evidence accumulates.
 
 ## Candidate and confidence status
 
-- player-form-v1: awaiting-fixed-review; paired log-loss improvement -0.011890214582133352; prospective interval [-0.0357374448222965, 0.008221952088726291] at 97.5%. Evidence as of 2026-11-29T21:08:42.545405Z.
-- player-availability-v1: awaiting-fixed-review; paired log-loss improvement -0.002777618463201126; prospective interval [-0.018886142538494813, 0.012402293737593717] at 97.5%. Evidence as of 2026-11-29T21:08:42.545405Z.
+- player-form-v1: awaiting-fixed-review; paired log-loss improvement -0.010546711187168878; prospective interval [-0.033417095064552364, 0.00896176405655266] at 97.5%. Evidence as of 2026-11-29T22:08:34.757940Z.
+- player-availability-v1: awaiting-fixed-review; paired log-loss improvement -0.0017193197279913308; prospective interval [-0.017702300680318528, 0.013073150560825515] at 97.5%. Evidence as of 2026-11-29T22:08:34.757940Z.
 - Opponent-adjusted-v1: offline; protocol approved; shadow issuance disabled pending tested integration. Log loss mixed across 2023/2024/2025. Exploratory unadjusted 95% interval [-0.002601, 0.003320] includes zero.
 - Its Bonferroni sensitivity interval (99.0%, family size 5): [-0.003394, 0.004356]; includes zero.
 - Margin-ridge-v1: SHELVED; log loss worse in all three cohorts; bootstrap not computed. Tie overprediction quantified. No shadow/live use.

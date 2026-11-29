@@ -1,19 +1,10 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-11-29T21:07:47.910091Z",
-  "lastSuccessAt": "2026-11-29T20:08:47.844105Z",
-  "state": "failed",
-  "finishedAt": "2026-11-29T21:08:44.139332Z",
-  "errors": [
-    {
-      "stage": "result-source-disagreement",
-      "events": [
-        "2026_12_NO_CIN",
-        "2026_12_NYG_IND",
-        "2026_12_TEN_JAX"
-      ]
-    }
-  ],
+  "lastAttemptAt": "2026-11-29T22:07:46.467683Z",
+  "lastSuccessAt": "2026-11-29T22:08:35.752098Z",
+  "state": "succeeded",
+  "finishedAt": "2026-11-29T22:08:35.752098Z",
+  "errors": [],
   "schedule": {
     "localDate": "2026-11-29",
     "timeZone": "America/New_York",
@@ -84,7 +75,7 @@
     "lastScheduledDateInFeed": "2027-01-10",
     "policy": "Hourly at five minutes past each hour on scheduled game dates; otherwise daily at 00:05 Eastern.",
     "coverage": "Regular season and postseason only. Does not infer preseason coverage.",
-    "observationId": "1c1a609298d043efa5f0601aa687991f",
-    "observedAt": "2026-11-29T21:07:47.973867Z"
+    "observationId": "04081317289b4b9384e2a7c4e4419e3c",
+    "observedAt": "2026-11-29T22:07:46.511651Z"
   }
 }
