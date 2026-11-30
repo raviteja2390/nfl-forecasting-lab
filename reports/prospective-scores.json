@@ -1,89 +1,89 @@
 {
-  "asOf": "2026-11-30T04:08:53.904194Z",
+  "asOf": "2026-11-30T05:08:43.043079Z",
   "models": {
     "outcome-logit-v1": {
       "issued": 131,
-      "pending": 2,
+      "pending": 1,
       "disputed": 0,
-      "games": 129,
-      "brier": 0.4117111816176628,
-      "logLoss": 0.6018533093956503,
-      "accuracy": 0.6744186046511628,
+      "games": 130,
+      "brier": 0.4156610217199351,
+      "logLoss": 0.6060329439390192,
+      "accuracy": 0.6692307692307692,
       "correct": 87,
-      "classified": 129,
+      "classified": 130,
       "coverage": 1.0
     },
     "player-availability-v1": {
       "issued": 131,
-      "pending": 2,
+      "pending": 1,
       "disputed": 0,
-      "games": 129,
-      "brier": 0.4126503323563851,
-      "logLoss": 0.6037658214570629,
-      "accuracy": 0.7131782945736435,
+      "games": 130,
+      "brier": 0.41556862798159133,
+      "logLoss": 0.6068015190735824,
+      "accuracy": 0.7076923076923077,
       "correct": 92,
-      "classified": 129,
+      "classified": 130,
       "coverage": 1.0
     },
     "player-form-v1": {
       "issued": 131,
-      "pending": 2,
+      "pending": 1,
       "disputed": 0,
-      "games": 129,
-      "brier": 0.4204469334051237,
-      "logLoss": 0.6127000702820461,
-      "accuracy": 0.6821705426356589,
+      "games": 130,
+      "brier": 0.4234788713228468,
+      "logLoss": 0.6158531685731848,
+      "accuracy": 0.676923076923077,
       "correct": 88,
-      "classified": 129,
+      "classified": 130,
       "coverage": 1.0
     }
   },
   "pairedComparisons": {
     "player-availability-v1": {
-      "sameGames": 129,
+      "sameGames": 130,
       "teamOnly": {
-        "games": 129,
-        "brier": 0.4117111816176628,
-        "logLoss": 0.6018533093956503,
-        "accuracy": 0.6744186046511628,
+        "games": 130,
+        "brier": 0.4156610217199351,
+        "logLoss": 0.6060329439390192,
+        "accuracy": 0.6692307692307692,
         "correct": 87,
-        "classified": 129,
+        "classified": 130,
         "coverage": 1.0
       },
       "challenger": {
-        "games": 129,
-        "brier": 0.4126503323563851,
-        "logLoss": 0.6037658214570629,
-        "accuracy": 0.7131782945736435,
+        "games": 130,
+        "brier": 0.41556862798159133,
+        "logLoss": 0.6068015190735824,
+        "accuracy": 0.7076923076923077,
         "correct": 92,
-        "classified": 129,
+        "classified": 130,
         "coverage": 1.0
       },
-      "logLossImprovement": -0.00191251206141263,
-      "brierImprovement": -0.0009391507387223053
+      "logLossImprovement": -0.0007685751345631875,
+      "brierImprovement": 9.239373834374343e-05
     },
     "player-form-v1": {
-      "sameGames": 129,
+      "sameGames": 130,
       "teamOnly": {
-        "games": 129,
-        "brier": 0.4117111816176628,
-        "logLoss": 0.6018533093956503,
-        "accuracy": 0.6744186046511628,
+        "games": 130,
+        "brier": 0.4156610217199351,
+        "logLoss": 0.6060329439390192,
+        "accuracy": 0.6692307692307692,
         "correct": 87,
-        "classified": 129,
+        "classified": 130,
         "coverage": 1.0
       },
       "challenger": {
-        "games": 129,
-        "brier": 0.4204469334051237,
-        "logLoss": 0.6127000702820461,
-        "accuracy": 0.6821705426356589,
+        "games": 130,
+        "brier": 0.4234788713228468,
+        "logLoss": 0.6158531685731848,
+        "accuracy": 0.676923076923077,
         "correct": 88,
-        "classified": 129,
+        "classified": 130,
         "coverage": 1.0
       },
-      "logLossImprovement": -0.010846760886395801,
-      "brierImprovement": -0.008735751787460888
+      "logLossImprovement": -0.009820224634165653,
+      "brierImprovement": -0.007817849602911708
     }
   }
 }
