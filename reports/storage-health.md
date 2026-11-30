@@ -1,7 +1,7 @@
 # Archive storage capacity
 
-Compressed working tree: 329,223,921 bytes across 14,756 files.
+Compressed working tree: 329,764,792 bytes across 14,787 files.
 
-Warning at 400,000,000; hard limit 500,000,000 bytes. Remaining: 170,776,079 bytes. Status: ok.
+Warning at 400,000,000; hard limit 500,000,000 bytes. Remaining: 170,235,208 bytes. Status: ok.
 
 This excludes accumulated Git history. No historical evidence is pruned. Plan storage migration before reaching the warning threshold.
