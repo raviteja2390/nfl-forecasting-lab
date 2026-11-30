@@ -2,7 +2,7 @@
 
 2026 NFL Week 12
 
-Updated 2026-11-30T22:08:13.958843Z. 16 scheduled games; 16 have all three forecasts with matching cutoffs and kickoff times.
+Updated 2026-11-30T23:08:50.320869Z. 16 scheduled games; 16 have all three forecasts with matching cutoffs and kickoff times.
 
 All kickoff times Eastern. Probabilities are original issued forecasts, not live updates. Players are included only in the two shadow models; none has established a betting edge. No missing forecast is backfilled. Rounded percentages may not sum to exactly 100%.
 
