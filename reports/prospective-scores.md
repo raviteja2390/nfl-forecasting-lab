@@ -1,11 +1,11 @@
 # Prospective forecast tracking
 
-As of 2026-11-30T00:08:50.638010Z. Only forecasts saved before kickoff and independently confirmed final results are scored.
+As of 2026-11-30T01:08:31.759074Z. Only forecasts saved before kickoff and independently confirmed final results are scored.
 
-- **outcome-logit-v1:** 126 scored, 5 pending; accuracy 66.7%, log loss 0.605999.
-- **player-availability-v1:** 126 scored, 5 pending; accuracy 70.6%, log loss 0.607719.
-- **player-form-v1:** 126 scored, 5 pending; accuracy 67.5%, log loss 0.616546.
-- **Paired comparison — player-availability-v1:** 126 shared games, log-loss improvement versus team-only -0.001719.
-- **Paired comparison — player-form-v1:** 126 shared games, log-loss improvement versus team-only -0.010547.
+- **outcome-logit-v1:** 129 scored, 2 pending; accuracy 67.4%, log loss 0.601853.
+- **player-availability-v1:** 129 scored, 2 pending; accuracy 71.3%, log loss 0.603766.
+- **player-form-v1:** 129 scored, 2 pending; accuracy 68.2%, log loss 0.612700.
+- **Paired comparison — player-availability-v1:** 129 shared games, log-loss improvement versus team-only -0.001913.
+- **Paired comparison — player-form-v1:** 129 shared games, log-loss improvement versus team-only -0.010847.
 
 Positive paired loss improvement favors the player challenger. These descriptive results need a substantial prospective sample; no automatic model promotion or profitability claim is made.
