@@ -1,27 +1,20 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-01T04:07:48.558336Z",
-  "lastSuccessAt": "2026-12-01T04:08:21.658340Z",
+  "lastAttemptAt": "2026-12-01T05:07:52.965162Z",
+  "lastSuccessAt": "2026-12-01T05:08:48.287634Z",
   "state": "succeeded",
-  "finishedAt": "2026-12-01T04:08:21.658340Z",
+  "finishedAt": "2026-12-01T05:08:48.287634Z",
   "errors": [],
   "schedule": {
-    "localDate": "2026-11-30",
+    "localDate": "2026-12-01",
     "timeZone": "America/New_York",
-    "cadence": "hourly",
-    "gamesToday": [
-      {
-        "eventId": "2026_12_CAR_TB",
-        "awayTeam": "CAR",
-        "homeTeam": "TB",
-        "kickoffEastern": "20:15"
-      }
-    ],
-    "scheduledGameCount": 1,
+    "cadence": "daily",
+    "gamesToday": [],
+    "scheduledGameCount": 0,
     "lastScheduledDateInFeed": "2027-01-10",
     "policy": "Hourly at five minutes past each hour on scheduled game dates; otherwise daily at 00:05 Eastern.",
     "coverage": "Regular season and postseason only. Does not infer preseason coverage.",
-    "observationId": "65730f4d0ccd4c8ebbe254efc627a0e8",
-    "observedAt": "2026-12-01T04:07:48.668195Z"
+    "observationId": "da93cdcb44a246b5a26cfd78ea5cf8c6",
+    "observedAt": "2026-12-01T05:07:53.049145Z"
   }
 }
