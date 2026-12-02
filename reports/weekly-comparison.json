@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-01T05:08:47.501198Z",
+  "generatedAt": "2026-12-02T05:08:22.247606Z",
   "season": 2026,
   "week": 13,
   "scheduledGames": 14,
-  "fullyPairedGames": 0,
+  "fullyPairedGames": 1,
   "games": [
     {
       "eventId": "2026_13_KC_LA",
@@ -12,16 +12,43 @@
       "scheduledKickoff": "2026-12-04T01:15:00Z",
       "models": {
         "outcome-logit-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.638523900845226,
+            "awayWin": 0.3574915571193872,
+            "tie": 0.00398454203538673
+          },
+          "generatedAt": "2026-12-02T05:08:18.522709Z",
+          "featureCutoffAt": "2026-12-02T05:08:17.825852Z",
+          "kickoffAt": "2026-12-04T01:15:00Z",
+          "modelSha256": "c67dd15b7f6c45db1f62d386783f9158b3994675240bb63b83aa10a0a50c34f0"
         },
         "player-form-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.6259672634491549,
+            "awayWin": 0.3704608344274895,
+            "tie": 0.003571902123355731
+          },
+          "generatedAt": "2026-12-02T05:08:18.895633Z",
+          "featureCutoffAt": "2026-12-02T05:08:17.825852Z",
+          "kickoffAt": "2026-12-04T01:15:00Z",
+          "modelSha256": "da7dd9e9849f33e6a2e585763bf46ba30a274d6e77856fdccb337aa639b174da"
         },
         "player-availability-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.5192924577723437,
+            "awayWin": 0.4778640533715616,
+            "tie": 0.002843488856094738
+          },
+          "generatedAt": "2026-12-02T05:08:18.897771Z",
+          "featureCutoffAt": "2026-12-02T05:08:17.825852Z",
+          "kickoffAt": "2026-12-04T01:15:00Z",
+          "modelSha256": "b88831b3ab010fc416b269f1bbc1cc5e42757e234737e59332325bc9646a4a84"
         }
       },
-      "paired": false,
+      "paired": true,
       "scheduleChanged": false
     },
     {
