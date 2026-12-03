@@ -1,6 +1,6 @@
 # 2026 Week 12 postgame analysis — descriptive only
 
-Statistics observed: 2026-11-30T04:08:37.066750Z. Results snapshot: 2026-12-02T05:00:20.508370Z.
+Statistics observed: 2026-12-02T05:08:14.226747Z. Results snapshot: 2026-12-03T09:26:44.567415Z.
 
 Source: nflverse contributors; existing archived player-stat feed. No new source, training or live model change.
 
@@ -244,13 +244,43 @@ These are statistical differences associated with the final result, not proven c
 - ARI had higher rushing EPA than WAS (-1.51 versus -1.80).
 - The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree.
 
-## LV at CLE
+## LV 16 — CLE 13
 
-Verified final exists, but player-stat coverage is incomplete; analysis withheld.
+| Measure | LV | CLE |
+|---|---:|---:|
+| Passing EPA | 1.76 | 4.94 |
+| Passing EPA / (attempts + sacks) | 0.084 | 0.121 |
+| Rushing EPA | -5.98 | -3.13 |
+| Rushing EPA / carry | -0.181 | -0.149 |
+| Interceptions thrown | 0 | 0 |
+| Sacks suffered | 6 | 3 |
+| Field goals made | 3 | 2 |
+| Field goals attempted | 3 | 2 |
+
+- CLE had higher passing EPA than LV (4.94 versus 1.76).
+- CLE had higher rushing EPA than LV (-3.13 versus -5.98).
+- The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree.
+
+## CAR 38 — TB 20
+
+| Measure | CAR | TB |
+|---|---:|---:|
+| Passing EPA | 8.52 | -5.71 |
+| Passing EPA / (attempts + sacks) | 0.275 | -0.110 |
+| Rushing EPA | 8.02 | 8.06 |
+| Rushing EPA / carry | 0.297 | 0.474 |
+| Interceptions thrown | 0 | 2 |
+| Sacks suffered | 2 | 6 |
+| Field goals made | 1 | 0 |
+| Field goals attempted | 1 | 2 |
+
+- TB had lower passing EPA than CAR (-5.71 versus 8.52).
+- TB had higher rushing EPA than CAR (8.06 versus 8.02).
+- The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree.
 
 ## Coverage and next test
 
-14 games have both a verified result and team player-stat rows. Other scheduled games are excluded, not treated as zero-stat games.
+16 games have both a verified result and team player-stat rows. Other scheduled games are excluded, not treated as zero-stat games.
 
 Passing EPA is aggregated only from passing records; receiving EPA is excluded to avoid counting the same passing plays twice. The passing denominator is attempts plus sacks, not all dropbacks (scrambles excluded from that denominator). Rushing totals can include kneels and scrambles. A missing kicker row is unknown, not proof of zero attempts. Player sums are not an exhaustive team play-by-play accounting.
 
