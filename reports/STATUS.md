@@ -1,6 +1,6 @@
 # NFL research status
 
-Generated 2026-12-03T12:08:31.822325Z. Log loss is the primary metric. No demonstrated profitability.
+Generated 2026-12-03T13:08:42.595229Z. Log loss is the primary metric. No demonstrated profitability.
 
 **Primary:** outcome-logit-v1. Repository is public. Cloud collection runs on GitHub Actions.
 
@@ -20,8 +20,8 @@ Unique games are shared across models; do not count each model forecast as an in
 
 ## Candidate and confidence status
 
-- player-form-v1: awaiting-fixed-review; paired log-loss improvement -0.009054177301493938; prospective interval [-0.031770879884721895, 0.009737744247861302] at 97.5%. Evidence as of 2026-12-03T12:08:30.592281Z.
-- player-availability-v1: awaiting-fixed-review; paired log-loss improvement 0.00012306040208476254; prospective interval [-0.01692618985374136, 0.015192761463873555] at 97.5%. Evidence as of 2026-12-03T12:08:30.592281Z.
+- player-form-v1: awaiting-fixed-review; paired log-loss improvement -0.009054177301493938; prospective interval [-0.031770879884721895, 0.009737744247861302] at 97.5%. Evidence as of 2026-12-03T13:08:41.574950Z.
+- player-availability-v1: awaiting-fixed-review; paired log-loss improvement 0.00012306040208476254; prospective interval [-0.01692618985374136, 0.015192761463873555] at 97.5%. Evidence as of 2026-12-03T13:08:41.574950Z.
 - Opponent-adjusted-v1: offline; protocol approved; shadow issuance disabled pending tested integration. Log loss mixed across 2023/2024/2025. Exploratory unadjusted 95% interval [-0.002601, 0.003320] includes zero.
 - Its Bonferroni sensitivity interval (99.0%, family size 5): [-0.003394, 0.004356]; includes zero.
 - Margin-ridge-v1: SHELVED; log loss worse in all three cohorts; bootstrap not computed. Tie overprediction quantified. No shadow/live use.
