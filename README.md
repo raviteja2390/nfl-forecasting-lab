@@ -1,6 +1,6 @@
 # NFL postgame research reports
 
-Generated 2026-12-03T09:26:44.567415Z. Source forecast-state commit: `a413b7b7cc5b8345f5a05efa60a16c4bdbaeb2d3`.
+Generated 2026-12-04T16:25:27.802148Z. Source forecast-state commit: `04d5ac99003dce00dfccf5bb0aac5bc12fca343e`.
 
 Descriptive statistics only; no model training, causal claims or changes to frozen forecasts. Raw inputs remain in their existing stores; this branch contains derived reports only.
 
