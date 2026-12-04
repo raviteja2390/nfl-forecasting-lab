@@ -1,34 +1,20 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-04T04:07:54.232402Z",
-  "lastSuccessAt": "2026-12-04T03:08:30.594466Z",
-  "state": "failed",
-  "finishedAt": "2026-12-04T04:08:50.683706Z",
-  "errors": [
-    {
-      "stage": "result-source-disagreement",
-      "events": [
-        "2026_13_KC_LA"
-      ]
-    }
-  ],
+  "lastAttemptAt": "2026-12-04T05:07:54.904184Z",
+  "lastSuccessAt": "2026-12-04T05:08:50.869781Z",
+  "state": "succeeded",
+  "finishedAt": "2026-12-04T05:08:50.869781Z",
+  "errors": [],
   "schedule": {
-    "localDate": "2026-12-03",
+    "localDate": "2026-12-04",
     "timeZone": "America/New_York",
-    "cadence": "hourly",
-    "gamesToday": [
-      {
-        "eventId": "2026_13_KC_LA",
-        "awayTeam": "KC",
-        "homeTeam": "LA",
-        "kickoffEastern": "20:15"
-      }
-    ],
-    "scheduledGameCount": 1,
+    "cadence": "daily",
+    "gamesToday": [],
+    "scheduledGameCount": 0,
     "lastScheduledDateInFeed": "2027-01-10",
     "policy": "Hourly at five minutes past each hour on scheduled game dates; otherwise daily at 00:05 Eastern.",
     "coverage": "Regular season and postseason only. Does not infer preseason coverage.",
-    "observationId": "9225df7b186848cfa0afbbdad0c66f37",
-    "observedAt": "2026-12-04T04:07:54.274186Z"
+    "observationId": "0e1d31ff07fe494fbed56a18a05f98a7",
+    "observedAt": "2026-12-04T05:07:54.964343Z"
   }
 }
