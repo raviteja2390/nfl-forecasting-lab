@@ -1,6 +1,6 @@
 # 2026 Week 7 postgame analysis — descriptive only
 
-Statistics observed: 2026-12-02T05:08:14.226747Z. Results snapshot: 2026-12-04T16:25:27.802148Z.
+Statistics observed: 2026-12-05T05:08:12.813921Z. Results snapshot: 2026-12-05T16:36:34.447328Z.
 
 Source: nflverse contributors; existing archived player-stat feed. No new source, training or live model change.
 

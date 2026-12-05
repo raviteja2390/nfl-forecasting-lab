@@ -1,20 +1,16 @@
 {
   "study": "postgame-research-v1",
-  "generatedAt": "2026-12-04T16:25:45.310118+00:00",
+  "generatedAt": "2026-12-05T16:36:52.334186+00:00",
   "statsProvenance": {
     "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
-    "observedAt": "2026-12-02T05:08:14.226747Z",
-    "sha256": "e0803c2237876a0ba7159b2501beb7e35e8d43506e6927d7b4d452ac05122c32",
-    "bytes": 5539988
+    "observedAt": "2026-12-05T05:08:12.813921Z",
+    "sha256": "41c10a7d0d5a442e9136e19742feab958cc24a029856762557ba5a7c9a67ae8c",
+    "bytes": 5569195
   },
   "season": 2026,
   "week": 13,
-  "sourceStateCommit": "04d5ac99003dce00dfccf5bb0aac5bc12fca343e",
+  "sourceStateCommit": "2047945ae1e88f59936f3944c00fe228edd998a6",
   "excluded": [
-    {
-      "eventId": "2026_13_KC_LA",
-      "reason": "stats-snapshot-predates-kickoff"
-    },
     {
       "eventId": "2026_13_CIN_CLE",
       "reason": "no-verified-final"
@@ -68,7 +64,55 @@
       "reason": "no-verified-final"
     }
   ],
-  "resultsAsOf": "2026-12-04T16:25:27.802148Z",
-  "games": [],
+  "resultsAsOf": "2026-12-05T16:36:34.447328Z",
+  "games": [
+    {
+      "eventId": "2026_13_KC_LA",
+      "result": {
+        "eventId": "2026_13_KC_LA",
+        "homeScore": 10,
+        "awayScore": 17,
+        "finalizedAt": "2026-12-05T05:08:39.444134Z",
+        "timingBasis": "observed-final-in-two-sources",
+        "nflverseObservationId": "04be108740fa4c5483f99fa347144347",
+        "espnObservationId": "238eccdb39d9424ca9ca1f7c8a22642f"
+      },
+      "teams": {
+        "KC": {
+          "rows": 34,
+          "attempts": 43.0,
+          "passing_epa": 8.77899904546332,
+          "passing_interceptions": 2.0,
+          "sacks_suffered": 0.0,
+          "carries": 26.0,
+          "rushing_epa": -5.01366268291452,
+          "fg_att": 4.0,
+          "fg_made": 3.0,
+          "passing_epa_per_attempt_plus_sack": 0.204162768499147,
+          "rushing_epa_per_carry": -0.1928331801120969
+        },
+        "LAR": {
+          "rows": 32,
+          "attempts": 22.0,
+          "passing_epa": -6.49761135091416,
+          "passing_interceptions": 0.0,
+          "sacks_suffered": 3.0,
+          "carries": 27.0,
+          "rushing_epa": 1.3271928756855955,
+          "fg_att": 2.0,
+          "fg_made": 1.0,
+          "passing_epa_per_attempt_plus_sack": -0.2599044540365664,
+          "rushing_epa_per_carry": 0.049155291692059094
+        }
+      },
+      "loser": "LAR",
+      "notes": [
+        "LAR had lower passing EPA than KC (-6.50 versus 8.78).",
+        "LAR had higher rushing EPA than KC (1.33 versus -5.01).",
+        "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
+      ],
+      "availableNoEarlierThan": "2026-12-05T05:08:39.444134Z"
+    }
+  ],
   "status": "descriptive-only; no model evaluated"
 }
