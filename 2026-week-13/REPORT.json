@@ -1,15 +1,15 @@
 {
   "study": "postgame-research-v1",
-  "generatedAt": "2026-12-05T16:36:52.334186+00:00",
+  "generatedAt": "2026-12-06T16:36:59.055601+00:00",
   "statsProvenance": {
     "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
-    "observedAt": "2026-12-05T05:08:12.813921Z",
-    "sha256": "41c10a7d0d5a442e9136e19742feab958cc24a029856762557ba5a7c9a67ae8c",
+    "observedAt": "2026-12-06T16:08:17.542861Z",
+    "sha256": "53d8ec91ff63edadfe7961be3436d9802600a45d9da18df8247fd8945b9a9c24",
     "bytes": 5569195
   },
   "season": 2026,
   "week": 13,
-  "sourceStateCommit": "2047945ae1e88f59936f3944c00fe228edd998a6",
+  "sourceStateCommit": "6525c00337e36f533fcf65422fae7d91a1610fd5",
   "excluded": [
     {
       "eventId": "2026_13_CIN_CLE",
@@ -64,7 +64,7 @@
       "reason": "no-verified-final"
     }
   ],
-  "resultsAsOf": "2026-12-05T16:36:34.447328Z",
+  "resultsAsOf": "2026-12-06T16:36:40.929983Z",
   "games": [
     {
       "eventId": "2026_13_KC_LA",
@@ -72,10 +72,10 @@
         "eventId": "2026_13_KC_LA",
         "homeScore": 10,
         "awayScore": 17,
-        "finalizedAt": "2026-12-05T05:08:39.444134Z",
+        "finalizedAt": "2026-12-06T16:08:20.384043Z",
         "timingBasis": "observed-final-in-two-sources",
-        "nflverseObservationId": "04be108740fa4c5483f99fa347144347",
-        "espnObservationId": "238eccdb39d9424ca9ca1f7c8a22642f"
+        "nflverseObservationId": "d261b64ea3744f53a68001ac71079dd5",
+        "espnObservationId": "39a8151268b14cff89061ca3a87a371e"
       },
       "teams": {
         "KC": {
@@ -111,7 +111,7 @@
         "LAR had higher rushing EPA than KC (1.33 versus -5.01).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-05T05:08:39.444134Z"
+      "availableNoEarlierThan": "2026-12-06T16:08:20.384043Z"
     }
   ],
   "status": "descriptive-only; no model evaluated"
