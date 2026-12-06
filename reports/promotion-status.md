@@ -4,5 +4,5 @@ Interim comparisons are descriptive; no profitability conclusion. Formal decisio
 
 Fixed review: 2027-02-08T12:00:00Z.
 
-- player-form-v1: awaiting-fixed-review; 132 paired scored games across 11 weeks.
-- player-availability-v1: awaiting-fixed-review; 132 paired scored games across 11 weeks.
+- player-form-v1: awaiting-fixed-review; 134 paired scored games across 11 weeks.
+- player-availability-v1: awaiting-fixed-review; 134 paired scored games across 11 weeks.
