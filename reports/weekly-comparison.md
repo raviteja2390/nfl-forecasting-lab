@@ -2,7 +2,7 @@
 
 2026 NFL Week 13
 
-Updated 2026-12-05T05:08:40.868590Z. 14 scheduled games; 13 have all three forecasts with matching cutoffs and kickoff times.
+Updated 2026-12-06T05:08:38.012234Z. 14 scheduled games; 14 have all three forecasts with matching cutoffs and kickoff times.
 
 All kickoff times Eastern. Probabilities are original issued forecasts, not live updates. Players are included only in the two shadow models; none has established a betting edge. No missing forecast is backfilled. Rounded percentages may not sum to exactly 100%.
 
@@ -88,7 +88,6 @@ Week selection uses the observed NFL season/week, including its Monday games. Be
 
 ## DAL at SEA — Mon Dec 07, 08:15 PM EST
 
-- **Team only (primary):** not issued as of this report.
-- **Player form (shadow):** not issued as of this report.
-- **Player availability (shadow):** not issued as of this report.
-Comparison incomplete or cutoffs differ; do not treat this as a valid three-model paired observation.
+- **Team only (primary):** DAL 51.9% · SEA 47.7% · tie 0.4%. Issued 2026-12-06T05:08:33.676958Z; cutoff 2026-12-06T05:08:32.188979Z.
+- **Player form (shadow):** DAL 58.5% · SEA 41.1% · tie 0.4%. Issued 2026-12-06T05:08:34.238007Z; cutoff 2026-12-06T05:08:32.188979Z.
+- **Player availability (shadow):** DAL 58.5% · SEA 41.1% · tie 0.4%. Issued 2026-12-06T05:08:34.240202Z; cutoff 2026-12-06T05:08:32.188979Z.
