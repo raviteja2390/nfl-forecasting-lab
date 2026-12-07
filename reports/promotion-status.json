@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T04:08:22.204228Z",
-  "evidenceCutoffAt": "2026-12-07T04:08:22.204228+00:00",
+  "generatedAt": "2026-12-07T05:08:46.815788Z",
+  "evidenceCutoffAt": "2026-12-07T05:08:46.815788+00:00",
   "reviewAt": "2027-02-08T12:00:00Z",
   "protocolSha256": "bd794c3fe46541a212226fd861adbff6261ac02e55db7fd36f059f09f9da25a7",
   "errors": [],
@@ -11,33 +11,33 @@
   },
   "comparisons": {
     "player-form-v1": {
-      "sameGames": 143,
+      "sameGames": 144,
       "weeks": 11,
-      "referenceFinalized": 143,
+      "referenceFinalized": 144,
       "coverage": 1.0,
       "excludedReferenceEvents": [],
       "reference": {
-        "games": 143,
-        "brier": 0.4210903512343518,
-        "logLoss": 0.6116773620968488,
-        "accuracy": 0.6573426573426573,
-        "correct": 94,
-        "classified": 143,
+        "games": 144,
+        "brier": 0.4213796928097081,
+        "logLoss": 0.6120116382998381,
+        "accuracy": 0.6597222222222222,
+        "correct": 95,
+        "classified": 144,
         "coverage": 1.0
       },
       "challenger": {
-        "games": 143,
-        "brier": 0.42870224383958244,
-        "logLoss": 0.6210906727049239,
-        "accuracy": 0.6573426573426573,
+        "games": 144,
+        "brier": 0.4306978740611416,
+        "logLoss": 0.6231434217049959,
+        "accuracy": 0.6527777777777778,
         "correct": 94,
-        "classified": 143,
+        "classified": 144,
         "coverage": 1.0
       },
-      "logLossImprovement": -0.009413310608075154,
+      "logLossImprovement": -0.011131783405157858,
       "interval": [
-        -0.030739188331414986,
-        0.007656130810813652
+        -0.032678412617470655,
+        0.006778033781641125
       ],
       "confidenceLevel": 0.975,
       "gates": {
@@ -52,33 +52,33 @@
       "status": "awaiting-fixed-review"
     },
     "player-availability-v1": {
-      "sameGames": 143,
+      "sameGames": 144,
       "weeks": 11,
-      "referenceFinalized": 143,
+      "referenceFinalized": 144,
       "coverage": 1.0,
       "excludedReferenceEvents": [],
       "reference": {
-        "games": 143,
-        "brier": 0.4210903512343518,
-        "logLoss": 0.6116773620968488,
-        "accuracy": 0.6573426573426573,
-        "correct": 94,
-        "classified": 143,
+        "games": 144,
+        "brier": 0.4213796928097081,
+        "logLoss": 0.6120116382998381,
+        "accuracy": 0.6597222222222222,
+        "correct": 95,
+        "classified": 144,
         "coverage": 1.0
       },
       "challenger": {
-        "games": 143,
-        "brier": 0.42043681539001265,
-        "logLoss": 0.6118027816386262,
-        "accuracy": 0.6853146853146853,
+        "games": 144,
+        "brier": 0.4224233864770339,
+        "logLoss": 0.6138518230480965,
+        "accuracy": 0.6805555555555556,
         "correct": 98,
-        "classified": 143,
+        "classified": 144,
         "coverage": 1.0
       },
-      "logLossImprovement": -0.00012541954177747172,
+      "logLossImprovement": -0.0018401847482584222,
       "interval": [
-        -0.01589443441473434,
-        0.013523728988711625
+        -0.018153155966086475,
+        0.012515832123800592
       ],
       "confidenceLevel": 0.975,
       "gates": {
@@ -96,12 +96,12 @@
   "calibration": {
     "outcome-logit-v1": {
       "metrics": {
-        "games": 143,
-        "brier": 0.4210903512343518,
-        "logLoss": 0.6116773620968488,
-        "accuracy": 0.6573426573426573,
-        "correct": 94,
-        "classified": 143,
+        "games": 144,
+        "brier": 0.4213796928097081,
+        "logLoss": 0.6120116382998381,
+        "accuracy": 0.6597222222222222,
+        "correct": 95,
+        "classified": 144,
         "coverage": 1.0
       },
       "classes": {
@@ -164,12 +164,12 @@
             "lower": 0.5,
             "upper": 0.6,
             "upperInclusive": false,
-            "count": 25,
-            "meanProbability": 0.5445127478652708,
-            "observedRate": 0.48,
+            "count": 26,
+            "meanProbability": 0.5434525623616653,
+            "observedRate": 0.5,
             "observedRateInterval95": [
-              0.30031285954112974,
-              0.6650148304964322
+              0.3206059352575905,
+              0.6793940647424095
             ]
           },
           {
@@ -268,12 +268,12 @@
             "lower": 0.4,
             "upper": 0.5,
             "upperInclusive": false,
-            "count": 27,
-            "meanProbability": 0.4583525386156275,
-            "observedRate": 0.5185185185185185,
+            "count": 28,
+            "meanProbability": 0.4590883991955919,
+            "observedRate": 0.5,
             "observedRateInterval95": [
-              0.3398561575495229,
-              0.6925677302378153
+              0.32633127457293465,
+              0.6736687254270654
             ]
           },
           {
@@ -336,12 +336,12 @@
             "lower": 0.0,
             "upper": 0.1,
             "upperInclusive": false,
-            "count": 143,
-            "meanProbability": 0.004056332249001665,
+            "count": 144,
+            "meanProbability": 0.00405660383320197,
             "observedRate": 0.0,
             "observedRateInterval95": [
               0,
-              0.026160587422281553
+              0.025983637143036746
             ]
           },
           {
@@ -430,12 +430,12 @@
     },
     "player-availability-v1": {
       "metrics": {
-        "games": 143,
-        "brier": 0.42043681539001265,
-        "logLoss": 0.6118027816386262,
-        "accuracy": 0.6853146853146853,
+        "games": 144,
+        "brier": 0.4224233864770339,
+        "logLoss": 0.6138518230480965,
+        "accuracy": 0.6805555555555556,
         "correct": 98,
-        "classified": 143,
+        "classified": 144,
         "coverage": 1.0
       },
       "classes": {
@@ -489,12 +489,12 @@
             "lower": 0.4,
             "upper": 0.5,
             "upperInclusive": false,
-            "count": 28,
-            "meanProbability": 0.4504077467434219,
-            "observedRate": 0.35714285714285715,
+            "count": 29,
+            "meanProbability": 0.4488001768805638,
+            "observedRate": 0.3793103448275862,
             "observedRateInterval95": [
-              0.2070582950773768,
-              0.5416969348557219
+              0.2268802210080984,
+              0.5599745579401147
             ]
           },
           {
@@ -617,12 +617,12 @@
             "lower": 0.5,
             "upper": 0.6,
             "upperInclusive": false,
-            "count": 27,
-            "meanProbability": 0.5510701911307945,
-            "observedRate": 0.6666666666666666,
+            "count": 28,
+            "meanProbability": 0.5525487516189889,
+            "observedRate": 0.6428571428571429,
             "observedRateInterval95": [
-              0.47824760507320074,
-              0.8135673850128435
+              0.4583030651442781,
+              0.7929417049226233
             ]
           },
           {
@@ -676,12 +676,12 @@
             "lower": 0.0,
             "upper": 0.1,
             "upperInclusive": false,
-            "count": 143,
-            "meanProbability": 0.004092725840913105,
+            "count": 144,
+            "meanProbability": 0.004090289512012502,
             "observedRate": 0.0,
             "observedRateInterval95": [
               0,
-              0.026160587422281553
+              0.025983637143036746
             ]
           },
           {
@@ -770,12 +770,12 @@
     },
     "player-form-v1": {
       "metrics": {
-        "games": 143,
-        "brier": 0.42870224383958244,
-        "logLoss": 0.6210906727049239,
-        "accuracy": 0.6573426573426573,
+        "games": 144,
+        "brier": 0.4306978740611416,
+        "logLoss": 0.6231434217049959,
+        "accuracy": 0.6527777777777778,
         "correct": 94,
-        "classified": 143,
+        "classified": 144,
         "coverage": 1.0
       },
       "classes": {
@@ -814,12 +814,12 @@
             "lower": 0.3,
             "upper": 0.4,
             "upperInclusive": false,
-            "count": 19,
-            "meanProbability": 0.3584218570655593,
-            "observedRate": 0.2631578947368421,
+            "count": 20,
+            "meanProbability": 0.3604928498418035,
+            "observedRate": 0.3,
             "observedRateInterval95": [
-              0.11806412346782508,
-              0.487915508978151
+              0.1454772448676043,
+              0.5189728183535235
             ]
           },
           {
@@ -954,12 +954,12 @@
             "lower": 0.5,
             "upper": 0.6,
             "upperInclusive": false,
-            "count": 28,
-            "meanProbability": 0.5441020032285334,
-            "observedRate": 0.6428571428571429,
+            "count": 29,
+            "meanProbability": 0.5459104996970778,
+            "observedRate": 0.6206896551724138,
             "observedRateInterval95": [
-              0.4583030651442781,
-              0.7929417049226233
+              0.4400254420598852,
+              0.7731197789919015
             ]
           },
           {
@@ -1010,12 +1010,12 @@
             "lower": 0.0,
             "upper": 0.1,
             "upperInclusive": false,
-            "count": 143,
-            "meanProbability": 0.0040713500841692936,
+            "count": 144,
+            "meanProbability": 0.004068145476593364,
             "observedRate": 0.0,
             "observedRateInterval95": [
               0,
-              0.026160587422281553
+              0.025983637143036746
             ]
           },
           {

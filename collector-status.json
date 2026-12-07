@@ -1,93 +1,27 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-07T04:07:43.464381Z",
-  "lastSuccessAt": "2026-12-07T04:08:23.313012Z",
+  "lastAttemptAt": "2026-12-07T05:07:50.810559Z",
+  "lastSuccessAt": "2026-12-07T05:08:48.559407Z",
   "state": "succeeded",
-  "finishedAt": "2026-12-07T04:08:23.313012Z",
+  "finishedAt": "2026-12-07T05:08:48.559407Z",
   "errors": [],
   "schedule": {
-    "localDate": "2026-12-06",
+    "localDate": "2026-12-07",
     "timeZone": "America/New_York",
     "cadence": "hourly",
     "gamesToday": [
       {
-        "eventId": "2026_13_CIN_CLE",
-        "awayTeam": "CIN",
-        "homeTeam": "CLE",
-        "kickoffEastern": "13:00"
-      },
-      {
-        "eventId": "2026_13_DET_ATL",
-        "awayTeam": "DET",
-        "homeTeam": "ATL",
-        "kickoffEastern": "13:00"
-      },
-      {
-        "eventId": "2026_13_GB_NO",
-        "awayTeam": "GB",
-        "homeTeam": "NO",
-        "kickoffEastern": "13:00"
-      },
-      {
-        "eventId": "2026_13_JAX_CHI",
-        "awayTeam": "JAX",
-        "homeTeam": "CHI",
-        "kickoffEastern": "13:00"
-      },
-      {
-        "eventId": "2026_13_LAC_TB",
-        "awayTeam": "LAC",
-        "homeTeam": "TB",
-        "kickoffEastern": "13:00"
-      },
-      {
-        "eventId": "2026_13_SF_NYG",
-        "awayTeam": "SF",
-        "homeTeam": "NYG",
-        "kickoffEastern": "13:00"
-      },
-      {
-        "eventId": "2026_13_WAS_TEN",
-        "awayTeam": "WAS",
-        "homeTeam": "TEN",
-        "kickoffEastern": "13:00"
-      },
-      {
-        "eventId": "2026_13_MIA_DEN",
-        "awayTeam": "MIA",
-        "homeTeam": "DEN",
-        "kickoffEastern": "16:05"
-      },
-      {
-        "eventId": "2026_13_PHI_ARI",
-        "awayTeam": "PHI",
-        "homeTeam": "ARI",
-        "kickoffEastern": "16:05"
-      },
-      {
-        "eventId": "2026_13_BUF_NE",
-        "awayTeam": "BUF",
-        "homeTeam": "NE",
-        "kickoffEastern": "16:25"
-      },
-      {
-        "eventId": "2026_13_CAR_MIN",
-        "awayTeam": "CAR",
-        "homeTeam": "MIN",
-        "kickoffEastern": "16:25"
-      },
-      {
-        "eventId": "2026_13_HOU_PIT",
-        "awayTeam": "HOU",
-        "homeTeam": "PIT",
-        "kickoffEastern": "20:20"
+        "eventId": "2026_13_DAL_SEA",
+        "awayTeam": "DAL",
+        "homeTeam": "SEA",
+        "kickoffEastern": "20:15"
       }
     ],
-    "scheduledGameCount": 12,
+    "scheduledGameCount": 1,
     "lastScheduledDateInFeed": "2027-01-10",
     "policy": "Hourly at five minutes past each hour on scheduled game dates; otherwise daily at 00:05 Eastern.",
     "coverage": "Regular season and postseason only. Does not infer preseason coverage.",
-    "observationId": "30866352e84b4d8c8ba3fd8c8fdcaaea",
-    "observedAt": "2026-12-07T04:07:43.607833Z"
+    "observationId": "149c8f8bb03d447584666f96b97c4784",
+    "observedAt": "2026-12-07T05:07:50.952049Z"
   }
 }
