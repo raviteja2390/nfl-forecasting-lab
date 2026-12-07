@@ -1,6 +1,6 @@
 # 2026 Week 6 postgame analysis — descriptive only
 
-Statistics observed: 2026-12-06T16:08:17.542861Z. Results snapshot: 2026-12-06T16:36:40.929983Z.
+Statistics observed: 2026-12-07T04:08:17.409936Z. Results snapshot: 2026-12-07T21:01:13.700221Z.
 
 Source: nflverse contributors; existing archived player-stat feed. No new source, training or live model change.
 
