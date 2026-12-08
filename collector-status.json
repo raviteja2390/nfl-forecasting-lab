@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-08T03:07:55.705495Z",
+  "lastAttemptAt": "2026-12-08T04:07:57.245377Z",
   "lastSuccessAt": "2026-12-08T03:08:43.091515Z",
-  "state": "succeeded",
-  "finishedAt": "2026-12-08T03:08:43.091515Z",
-  "errors": [],
+  "state": "failed",
+  "finishedAt": "2026-12-08T04:08:57.699630Z",
+  "errors": [
+    {
+      "stage": "result-source-disagreement",
+      "events": [
+        "2026_13_DAL_SEA"
+      ]
+    }
+  ],
   "schedule": {
     "localDate": "2026-12-07",
     "timeZone": "America/New_York",
@@ -21,7 +28,7 @@
     "lastScheduledDateInFeed": "2027-01-10",
     "policy": "Hourly at five minutes past each hour on scheduled game dates; otherwise daily at 00:05 Eastern.",
     "coverage": "Regular season and postseason only. Does not infer preseason coverage.",
-    "observationId": "d6947951c2234d4aa0ae7188509c2e48",
-    "observedAt": "2026-12-08T03:07:55.758696Z"
+    "observationId": "7aa1ef9da23e475b8e739c011a9f443e",
+    "observedAt": "2026-12-08T04:07:57.309224Z"
   }
 }
