@@ -1,34 +1,20 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-08T04:07:57.245377Z",
-  "lastSuccessAt": "2026-12-08T03:08:43.091515Z",
-  "state": "failed",
-  "finishedAt": "2026-12-08T04:08:57.699630Z",
-  "errors": [
-    {
-      "stage": "result-source-disagreement",
-      "events": [
-        "2026_13_DAL_SEA"
-      ]
-    }
-  ],
+  "lastAttemptAt": "2026-12-08T05:07:57.298976Z",
+  "lastSuccessAt": "2026-12-08T05:08:57.682217Z",
+  "state": "succeeded",
+  "finishedAt": "2026-12-08T05:08:57.682217Z",
+  "errors": [],
   "schedule": {
-    "localDate": "2026-12-07",
+    "localDate": "2026-12-08",
     "timeZone": "America/New_York",
-    "cadence": "hourly",
-    "gamesToday": [
-      {
-        "eventId": "2026_13_DAL_SEA",
-        "awayTeam": "DAL",
-        "homeTeam": "SEA",
-        "kickoffEastern": "20:15"
-      }
-    ],
-    "scheduledGameCount": 1,
+    "cadence": "daily",
+    "gamesToday": [],
+    "scheduledGameCount": 0,
     "lastScheduledDateInFeed": "2027-01-10",
     "policy": "Hourly at five minutes past each hour on scheduled game dates; otherwise daily at 00:05 Eastern.",
     "coverage": "Regular season and postseason only. Does not infer preseason coverage.",
-    "observationId": "7aa1ef9da23e475b8e739c011a9f443e",
-    "observedAt": "2026-12-08T04:07:57.309224Z"
+    "observationId": "97ed837f386d4daeb575fa3b74c06aeb",
+    "observedAt": "2026-12-08T05:07:57.343884Z"
   }
 }
