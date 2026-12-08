@@ -1,6 +1,6 @@
 # 2026 Week 12 postgame analysis — descriptive only
 
-Statistics observed: 2026-12-07T04:08:17.409936Z. Results snapshot: 2026-12-07T21:01:13.700221Z.
+Statistics observed: 2026-12-07T04:08:17.409936Z. Results snapshot: 2026-12-08T19:47:40.213003Z.
 
 Source: nflverse contributors; existing archived player-stat feed. No new source, training or live model change.
 
