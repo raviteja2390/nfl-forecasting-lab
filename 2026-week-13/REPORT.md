@@ -1,6 +1,6 @@
 # 2026 Week 13 postgame analysis — descriptive only
 
-Statistics observed: 2026-12-07T04:08:17.409936Z. Results snapshot: 2026-12-08T19:47:40.213003Z.
+Statistics observed: 2026-12-09T05:08:34.604177Z. Results snapshot: 2026-12-09T22:45:21.209897Z.
 
 Source: nflverse contributors; existing archived player-stat feed. No new source, training or live model change.
 
@@ -210,13 +210,43 @@ These are statistical differences associated with the final result, not proven c
 - CAR had higher rushing EPA than MIN (1.83 versus 1.46).
 - The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree.
 
-## HOU at PIT
+## HOU 10 — PIT 13
 
-Verified final exists, but player-stat coverage is incomplete; analysis withheld.
+| Measure | HOU | PIT |
+|---|---:|---:|
+| Passing EPA | 2.62 | 9.15 |
+| Passing EPA / (attempts + sacks) | 0.066 | 0.316 |
+| Rushing EPA | -1.05 | -4.15 |
+| Rushing EPA / carry | -0.055 | -0.148 |
+| Interceptions thrown | 1 | 1 |
+| Sacks suffered | 1 | 0 |
+| Field goals made | 1 | 2 |
+| Field goals attempted | 2 | 2 |
+
+- HOU had lower passing EPA than PIT (2.62 versus 9.15).
+- HOU had higher rushing EPA than PIT (-1.05 versus -4.15).
+- The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree.
+
+## DAL 10 — SEA 36
+
+| Measure | DAL | SEA |
+|---|---:|---:|
+| Passing EPA | -3.87 | 6.14 |
+| Passing EPA / (attempts + sacks) | -0.134 | 0.409 |
+| Rushing EPA | -5.02 | 5.38 |
+| Rushing EPA / carry | -0.186 | 0.131 |
+| Interceptions thrown | 2 | 0 |
+| Sacks suffered | 2 | 1 |
+| Field goals made | 1 | 3 |
+| Field goals attempted | 1 | 3 |
+
+- DAL had lower passing EPA than SEA (-3.87 versus 6.14).
+- DAL had lower rushing EPA than SEA (-5.02 versus 5.38).
+- The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree.
 
 ## Coverage and next test
 
-12 games have both a verified result and team player-stat rows. Other scheduled games are excluded, not treated as zero-stat games.
+14 games have both a verified result and team player-stat rows. Other scheduled games are excluded, not treated as zero-stat games.
 
 Passing EPA is aggregated only from passing records; receiving EPA is excluded to avoid counting the same passing plays twice. The passing denominator is attempts plus sacks, not all dropbacks (scrambles excluded from that denominator). Rushing totals can include kneels and scrambles. A missing kicker row is unknown, not proof of zero attempts. Player sums are not an exhaustive team play-by-play accounting.
 
