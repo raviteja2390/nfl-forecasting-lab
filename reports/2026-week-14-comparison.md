@@ -2,7 +2,7 @@
 
 2026 NFL Week 14
 
-Updated 2026-12-10T11:08:57.954485Z. 15 scheduled games; 1 have all three forecasts with matching cutoffs and kickoff times.
+Updated 2026-12-10T12:08:32.423046Z. 15 scheduled games; 1 have all three forecasts with matching cutoffs and kickoff times.
 
 All kickoff times Eastern. Probabilities are original issued forecasts, not live updates. Players are included only in the two shadow models; none has established a betting edge. No missing forecast is backfilled. Rounded percentages may not sum to exactly 100%.
 
