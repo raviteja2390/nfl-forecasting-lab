@@ -1168,6 +1168,10 @@
       "bytes": 123712,
       "sha256": "33a12a5928c6039a0ca35ca9bc694d4116fa3bf9223e6a3c628979ee127a672c"
     },
+    "forecasting/data/feeds/blobs/33b29380168cf0157e6f9bd5cd156afed1cb413427a3d55155a3d28a8206f674": {
+      "bytes": 23094,
+      "sha256": "33b29380168cf0157e6f9bd5cd156afed1cb413427a3d55155a3d28a8206f674"
+    },
     "forecasting/data/feeds/blobs/33b518886627577defd5ddd280cfc3d1bed6258c0fd3183d1418f75d6eab0f3d": {
       "bytes": 107710,
       "sha256": "33b518886627577defd5ddd280cfc3d1bed6258c0fd3183d1418f75d6eab0f3d"
@@ -10684,6 +10688,10 @@
       "bytes": 589,
       "sha256": "e02f429418c9b18259593853ddd9fa4577f0aac7a866df6e72c3894f2595afe6"
     },
+    "forecasting/data/feeds/observations/45fa3e0ab7354a0b8c661e9c7ace4bb7.json": {
+      "bytes": 591,
+      "sha256": "a78630536a9d5cd6ef86b6c92ac7f56788a85b75300333ee1a577fe131974166"
+    },
     "forecasting/data/feeds/observations/460887eceedb47d5b5237a58b99459b5.json": {
       "bytes": 591,
       "sha256": "7785e000116ef12839283e5fad6207392350ce89c3260577c296e339e91ec443"
@@ -16016,6 +16024,10 @@
       "bytes": 591,
       "sha256": "60c9c2c252c98b3fb5993278f8f048c7909483a9eaccc6fc30c8fe582800d5b6"
     },
+    "forecasting/data/feeds/observations/9add0aa7c5914fd5bb6d92404ab20060.json": {
+      "bytes": 589,
+      "sha256": "7e7407e662493ccf4c5047761bd995ac47df9ecdaaa4ae795b764587e0f3a4ba"
+    },
     "forecasting/data/feeds/observations/9af400ea2b3745569b79bd22009edb30.json": {
       "bytes": 591,
       "sha256": "7d5ae88c37bf19bf1685c8cf24ecd7abd242ed90e150fde45b2791294a8f5a6c"
@@ -18083,6 +18095,10 @@
     "forecasting/data/feeds/observations/bc7517aaa3d940068ea6f03f5681696d.json": {
       "bytes": 4124,
       "sha256": "1c1b8e60efb829b6924a41eda2d37c72087b2b837e950cbfdf3a708305461397"
+    },
+    "forecasting/data/feeds/observations/bc912c5808644d0cab7e24233944fdc8.json": {
+      "bytes": 589,
+      "sha256": "00668c779c40c98f92b7d88740be84f20293607f97d3cdf13a7a4364c8aafb24"
     },
     "forecasting/data/feeds/observations/bcb7b5ab4f9c4d4a8ddd5fb93f092900.json": {
       "bytes": 591,
@@ -23040,6 +23056,10 @@
       "bytes": 2187000,
       "sha256": "4238abbcbb3c682d2b82e514be391b83c8574399bdcd315eca83065f2d1da6aa"
     },
+    "forecasting/data/snapshots/blobs/42560880806c50bbee559cb1461533e75f971ca2666ba9c53cfce029c52814b5.csv": {
+      "bytes": 2195077,
+      "sha256": "42560880806c50bbee559cb1461533e75f971ca2666ba9c53cfce029c52814b5"
+    },
     "forecasting/data/snapshots/blobs/42d799737e8f2f443b57bf7520fb3945e6bacc883204f84ab48985a8abd08460.csv": {
       "bytes": 2190581,
       "sha256": "42d799737e8f2f443b57bf7520fb3945e6bacc883204f84ab48985a8abd08460"
@@ -27624,6 +27644,10 @@
       "bytes": 911,
       "sha256": "51af0fd0512a376ac03fa538524695329b2a2ffba24276b92a3bc2279c8379bc"
     },
+    "forecasting/data/snapshots/observations/f672c8ca7ff04eb2b7c561f88f8a5790.json": {
+      "bytes": 911,
+      "sha256": "5d36fc540c1638eb919e2248bb40bd3e3dc8ef23b39d6988650196a7e354988b"
+    },
     "forecasting/data/snapshots/observations/f6c6d3369a634b09a2b0849d2bd64e01.json": {
       "bytes": 911,
       "sha256": "f9406ec7f61b6b400dc44bff184661f0f1cffb8854459e2394670fffee5e1e31"
@@ -30427,6 +30451,10 @@
     "forecasting/live/cycles/2026-12-10T18-08-06.388468Z.json": {
       "bytes": 8402,
       "sha256": "47d9d7c88b440e9ddef65c5d4c83f12b64f34cbe0464d9301abf3452205b30a5"
+    },
+    "forecasting/live/cycles/2026-12-10T19-07-46.620426Z.json": {
+      "bytes": 8402,
+      "sha256": "dbcdce3409ab215b9fe44d6fa7bcc54bd4f1e9ab7a7714ca4c44a35c185421dd"
     },
     "forecasting/live/forecasts/outcome-logit-v1/2026_03_ARI_SF.json": {
       "bytes": 12402,
@@ -33602,11 +33630,11 @@
     },
     "forecasting/live/operations/health.json": {
       "bytes": 317,
-      "sha256": "8b0ac9113867268c28adb0ea1175aa89bfacfb353479a12a36d652e3a1193c13"
+      "sha256": "810a73f22522698a7eec5b7ae940c974b6fde21639575ae3e4fc3a69a7370330"
     },
     "forecasting/live/operations/status.json": {
       "bytes": 875,
-      "sha256": "c0a92b5e02bff68202921229320baff31a981fd9f6958d778aea31bd0d1fd4d2"
+      "sha256": "20d360f0d8f0e3765ff6162a650962b98222b2f715715f6a922592a3d03f5171"
     },
     "forecasting/live/rechecks/2026-09-27T06-36-34.497372Z.json": {
       "bytes": 514,
@@ -42316,6 +42344,18 @@
       "bytes": 221,
       "sha256": "d316e20ea1d2f26b91d0f4df1dd188f049d55020eebe73a59d0b622bd8806ee2"
     },
+    "forecasting/live/rechecks/2026-12-10T19-08-19.440145Z.json": {
+      "bytes": 198,
+      "sha256": "ff14d88fe01be03075d9e9a2eb451aa70d627d7f3e3b7d41c2b9f686fcf3f8d0"
+    },
+    "forecasting/live/rechecks/2026-12-10T19-08-20.093821Z.json": {
+      "bytes": 197,
+      "sha256": "8ce2bcf491ecf9d73c3f7df85afe74945ea9a7b1e4b04f780f1695b00ee649e3"
+    },
+    "forecasting/live/rechecks/2026-12-10T19-08-20.662389Z.json": {
+      "bytes": 221,
+      "sha256": "25be01ec722af1b5100f79b95287d07fe99ae733f3493cf01f359151b9f9ff0c"
+    },
     "forecasting/live/reports/2026-09-27-comparison.md": {
       "bytes": 3182,
       "sha256": "dc8dc20d53dc3566f3a94084d158729a8886d1540c616890af11e84c63bc5d78"
@@ -42678,27 +42718,27 @@
     },
     "forecasting/live/reports/2026-week-14-comparison.json": {
       "bytes": 8100,
-      "sha256": "39888f691ddd1dfd03716a976e765f1a18f13a29bc5a871ed0c10b2f5e9b31a5"
+      "sha256": "4735d04a6ff7e5ca1867adc5e6602807b47b4880bb7bf0d3845e1960b7db0eea"
     },
     "forecasting/live/reports/2026-week-14-comparison.md": {
       "bytes": 5677,
-      "sha256": "6ca0a04ec5a538218d3311248da5b7d16540d8fb560fb8d151d74f2245bf8ce5"
+      "sha256": "21266d675a17becfcb6af601e00a275d26e23ccbbdd9a65972fb20bd629c822d"
     },
     "forecasting/live/reports/STATUS.md": {
       "bytes": 3550,
-      "sha256": "34f3f364ee28973c250a1c145140b6b15194556abc80276653c767729c6bee2c"
+      "sha256": "ec3f42c057c0609e1160acb3b6e9bc43c72ffac408e89806306d85d5f7f804c4"
     },
     "forecasting/live/reports/forecast-coverage.json": {
       "bytes": 3393,
-      "sha256": "f5eb4c862e6a39ff7518e97c95b43b24fe19db2b35eca737969245a2a91cceac"
+      "sha256": "c1824c91dd1ef6a5be69a2ebae90c769eaeccd5c2ea63a1ef805116a07a17823"
     },
     "forecasting/live/reports/forecast-coverage.md": {
       "bytes": 2035,
-      "sha256": "cd94c6da5ddabae107d650e8e64854c78d841247382042707ff78e4611d1bcc8"
+      "sha256": "4addb0d08d0da7dc08d9ece529709dfa8fcdda6ce45e011edaf06cf3dfefef3e"
     },
     "forecasting/live/reports/promotion-status.json": {
       "bytes": 31476,
-      "sha256": "75a25d3e9515ebc24c30a48457642a374ea9a757c8c9f46464fa94d75e17155a"
+      "sha256": "35b499f8cb035611f7dd96a36ba15f4c23f3d6c4b0668297e13bbd0be557b15f"
     },
     "forecasting/live/reports/promotion-status.md": {
       "bytes": 354,
@@ -42706,19 +42746,19 @@
     },
     "forecasting/live/reports/prospective-scores.json": {
       "bytes": 2262,
-      "sha256": "87cefd303ab89393e5e8e4e9f1ce0a8d9d610791f06175c022088bb989a37dd3"
+      "sha256": "bb99170f918038a879341832f040f5b13c3e7025af7ba23458264e879846da9a"
     },
     "forecasting/live/reports/prospective-scores.md": {
       "bytes": 829,
-      "sha256": "24ac2e5df22e44c2df2eda3fd0496391316353f37cdc1e71e5ed0ca2ebda487b"
+      "sha256": "9e249a8dc8cbdaab1a6f8260c496b39ad0ca0e63e5cb645fb1dcd8d510975ab3"
     },
     "forecasting/live/reports/weekly-comparison.json": {
       "bytes": 8100,
-      "sha256": "39888f691ddd1dfd03716a976e765f1a18f13a29bc5a871ed0c10b2f5e9b31a5"
+      "sha256": "4735d04a6ff7e5ca1867adc5e6602807b47b4880bb7bf0d3845e1960b7db0eea"
     },
     "forecasting/live/reports/weekly-comparison.md": {
       "bytes": 5677,
-      "sha256": "6ca0a04ec5a538218d3311248da5b7d16540d8fb560fb8d151d74f2245bf8ce5"
+      "sha256": "21266d675a17becfcb6af601e00a275d26e23ccbbdd9a65972fb20bd629c822d"
     },
     "forecasting/live/results/2026_03_ARI_SF/2254f56f3fdb49d29530ac3165ae72cc-3bd784bde7fa45cabd1774fdd92a243b.json": {
       "bytes": 292,
@@ -68620,6 +68660,10 @@
       "bytes": 292,
       "sha256": "b0cfca07ecb5f15e04017eb1edf0ed21b6a6c52f6d05322aea9018f62cee8341"
     },
+    "forecasting/live/results/2026_13_BUF_NE/45fa3e0ab7354a0b8c661e9c7ace4bb7-f672c8ca7ff04eb2b7c561f88f8a5790.json": {
+      "bytes": 292,
+      "sha256": "41c46204ccbfd87f1959ac47478338c5ebba682f00a2efa1d5752d299e120a75"
+    },
     "forecasting/live/results/2026_13_BUF_NE/465b78dd060e41ee91509528794921a9-3d1324c7de3847b2932a2cb7be76430f.json": {
       "bytes": 292,
       "sha256": "4d4c68c8f3eead230db6942e73f23ab1e517c4a45f2dc0ad7a51aa886478d081"
@@ -68799,6 +68843,10 @@
     "forecasting/live/results/2026_13_CAR_MIN/4157b72d1f7447f1b972c01708284e01-6cb40a480d9a43a5a08596f9af492ce3.json": {
       "bytes": 293,
       "sha256": "5ae9c3533a475696728798b4439a07600ab10fc1d8cc9024ae366044b621f4fb"
+    },
+    "forecasting/live/results/2026_13_CAR_MIN/45fa3e0ab7354a0b8c661e9c7ace4bb7-f672c8ca7ff04eb2b7c561f88f8a5790.json": {
+      "bytes": 293,
+      "sha256": "b7485a93b8d83907bc60953ac4a2c25309c696ea09b64d6a272b768f6e694373"
     },
     "forecasting/live/results/2026_13_CAR_MIN/465b78dd060e41ee91509528794921a9-3d1324c7de3847b2932a2cb7be76430f.json": {
       "bytes": 293,
@@ -68983,6 +69031,10 @@
     "forecasting/live/results/2026_13_CIN_CLE/4157b72d1f7447f1b972c01708284e01-6cb40a480d9a43a5a08596f9af492ce3.json": {
       "bytes": 293,
       "sha256": "0db87a0ffbf916aa179285a447a579b2e53549ff60a39832628b38027776a1cb"
+    },
+    "forecasting/live/results/2026_13_CIN_CLE/45fa3e0ab7354a0b8c661e9c7ace4bb7-f672c8ca7ff04eb2b7c561f88f8a5790.json": {
+      "bytes": 293,
+      "sha256": "a135081c33aa3f8d181c0063417e19edd6d740874e292846be87299f385d5faa"
     },
     "forecasting/live/results/2026_13_CIN_CLE/465b78dd060e41ee91509528794921a9-3d1324c7de3847b2932a2cb7be76430f.json": {
       "bytes": 293,
@@ -69172,6 +69224,10 @@
       "bytes": 293,
       "sha256": "ed300ed675aa82c5a8816028cb13e43badbdcd72102afbefd20fe6637dab2616"
     },
+    "forecasting/live/results/2026_13_DAL_SEA/9add0aa7c5914fd5bb6d92404ab20060-f672c8ca7ff04eb2b7c561f88f8a5790.json": {
+      "bytes": 293,
+      "sha256": "9ffa30c44e3ad750da16bf1f339b41c29b9a1997e78a7dc25168f34a3d2c7ba7"
+    },
     "forecasting/live/results/2026_13_DAL_SEA/c914ef77686e497baef7661a7e8b79a2-803987a39aa241109740d9eaafe5d639.json": {
       "bytes": 293,
       "sha256": "33bbfff613902889a8e292a2688ef11422b69806d8fb324ab4ae9ce4349bff5d"
@@ -69239,6 +69295,10 @@
     "forecasting/live/results/2026_13_DET_ATL/4157b72d1f7447f1b972c01708284e01-6cb40a480d9a43a5a08596f9af492ce3.json": {
       "bytes": 293,
       "sha256": "4473f89b0ae25f190f31097977def144f174507c60a57aa9f06368d736ace3f8"
+    },
+    "forecasting/live/results/2026_13_DET_ATL/45fa3e0ab7354a0b8c661e9c7ace4bb7-f672c8ca7ff04eb2b7c561f88f8a5790.json": {
+      "bytes": 293,
+      "sha256": "2d5d570160cce5cbb4eee67d885cd18aac1843b95985ffef93cd3add937210ae"
     },
     "forecasting/live/results/2026_13_DET_ATL/465b78dd060e41ee91509528794921a9-3d1324c7de3847b2932a2cb7be76430f.json": {
       "bytes": 293,
@@ -69432,6 +69492,10 @@
       "bytes": 291,
       "sha256": "4892fe3e7382e860b19d9cd529f107d7dafafb3181f0fa49b9597b3375b6c790"
     },
+    "forecasting/live/results/2026_13_GB_NO/45fa3e0ab7354a0b8c661e9c7ace4bb7-f672c8ca7ff04eb2b7c561f88f8a5790.json": {
+      "bytes": 291,
+      "sha256": "92af1d7a5350a68e9e7b5bf2b64ff7edc72822feac4a775f90db84af7db7f7d4"
+    },
     "forecasting/live/results/2026_13_GB_NO/465b78dd060e41ee91509528794921a9-3d1324c7de3847b2932a2cb7be76430f.json": {
       "bytes": 291,
       "sha256": "6f6604f97c5a074ada3f94ad9cf108f6a3f8bab31db1fd0d6ba79e2cc64f8b3d"
@@ -69612,6 +69676,10 @@
       "bytes": 293,
       "sha256": "63d33c29524f9366770aa6a4effd4f591fa133f878ce96e14dd80d8cd065268e"
     },
+    "forecasting/live/results/2026_13_HOU_PIT/45fa3e0ab7354a0b8c661e9c7ace4bb7-f672c8ca7ff04eb2b7c561f88f8a5790.json": {
+      "bytes": 293,
+      "sha256": "5fe38e2a13adca2dd43bee88c0af8f58e895343487d015d8cee28d06ae1d40f4"
+    },
     "forecasting/live/results/2026_13_HOU_PIT/465b78dd060e41ee91509528794921a9-3d1324c7de3847b2932a2cb7be76430f.json": {
       "bytes": 293,
       "sha256": "ae2e4c93c360e89c12c31cf2df32976c1d879bb9a7640270946980d96283b5f9"
@@ -69783,6 +69851,10 @@
     "forecasting/live/results/2026_13_JAX_CHI/4157b72d1f7447f1b972c01708284e01-6cb40a480d9a43a5a08596f9af492ce3.json": {
       "bytes": 292,
       "sha256": "777a3368a2e94cf5e56a09d00e99e20d691b7a6e8d2c46c326b9fe91bd9ed0bd"
+    },
+    "forecasting/live/results/2026_13_JAX_CHI/45fa3e0ab7354a0b8c661e9c7ace4bb7-f672c8ca7ff04eb2b7c561f88f8a5790.json": {
+      "bytes": 292,
+      "sha256": "d35e371c7887aae49b4bb3c64f2d3219fae9b0655618d99a7c22f3238e6577c4"
     },
     "forecasting/live/results/2026_13_JAX_CHI/465b78dd060e41ee91509528794921a9-3d1324c7de3847b2932a2cb7be76430f.json": {
       "bytes": 292,
@@ -70188,6 +70260,10 @@
       "bytes": 292,
       "sha256": "8a39ee52e8b89ca6017e70722414f234f2f328a5b2d98d7fab0fa5520dded4bf"
     },
+    "forecasting/live/results/2026_13_LAC_TB/45fa3e0ab7354a0b8c661e9c7ace4bb7-f672c8ca7ff04eb2b7c561f88f8a5790.json": {
+      "bytes": 292,
+      "sha256": "fe1bc68280709652fb5498f654c71ef47f9aeafdae3326808c8ae7ba1111be19"
+    },
     "forecasting/live/results/2026_13_LAC_TB/465b78dd060e41ee91509528794921a9-3d1324c7de3847b2932a2cb7be76430f.json": {
       "bytes": 292,
       "sha256": "3d043e7d098cb86864056a56ca59080bf5b0683fb6fd9cd1ba38b0f3905f56f5"
@@ -70380,6 +70456,10 @@
       "bytes": 293,
       "sha256": "7f4cdd7762a5eee3b81ae1e5c355eddbf7680efc32a574e49a3017bd8772ec39"
     },
+    "forecasting/live/results/2026_13_MIA_DEN/45fa3e0ab7354a0b8c661e9c7ace4bb7-f672c8ca7ff04eb2b7c561f88f8a5790.json": {
+      "bytes": 293,
+      "sha256": "c0fe6811245935ce1e59635248835df07f0c148adab302979405dda19b78c816"
+    },
     "forecasting/live/results/2026_13_MIA_DEN/465b78dd060e41ee91509528794921a9-3d1324c7de3847b2932a2cb7be76430f.json": {
       "bytes": 293,
       "sha256": "89a7abc8bdb38cba92f96d7ecc1891ce03817648f551385f7d236aad0c4258a8"
@@ -70559,6 +70639,10 @@
     "forecasting/live/results/2026_13_PHI_ARI/4157b72d1f7447f1b972c01708284e01-6cb40a480d9a43a5a08596f9af492ce3.json": {
       "bytes": 293,
       "sha256": "47e9bcf2daac43d2aca57a0ac0eec3ffa257da133ce7a240737afd55c242d968"
+    },
+    "forecasting/live/results/2026_13_PHI_ARI/45fa3e0ab7354a0b8c661e9c7ace4bb7-f672c8ca7ff04eb2b7c561f88f8a5790.json": {
+      "bytes": 293,
+      "sha256": "c060d1b0591bce2b3561fb66637a1662851ecc4a2eabb599d3ce0dd97f5c44c2"
     },
     "forecasting/live/results/2026_13_PHI_ARI/465b78dd060e41ee91509528794921a9-3d1324c7de3847b2932a2cb7be76430f.json": {
       "bytes": 293,
@@ -70743,6 +70827,10 @@
     "forecasting/live/results/2026_13_SF_NYG/4157b72d1f7447f1b972c01708284e01-6cb40a480d9a43a5a08596f9af492ce3.json": {
       "bytes": 292,
       "sha256": "ec8054c10cb536f6fb2a623070e035363749beb586ed7d0812f8984ca1063e26"
+    },
+    "forecasting/live/results/2026_13_SF_NYG/45fa3e0ab7354a0b8c661e9c7ace4bb7-f672c8ca7ff04eb2b7c561f88f8a5790.json": {
+      "bytes": 292,
+      "sha256": "1398c012f1d70a72b2f9fcfd3b116b98b87a0f2483cc42993ee1a25dfa1282d8"
     },
     "forecasting/live/results/2026_13_SF_NYG/465b78dd060e41ee91509528794921a9-3d1324c7de3847b2932a2cb7be76430f.json": {
       "bytes": 292,
@@ -70935,6 +71023,10 @@
     "forecasting/live/results/2026_13_WAS_TEN/4157b72d1f7447f1b972c01708284e01-6cb40a480d9a43a5a08596f9af492ce3.json": {
       "bytes": 293,
       "sha256": "a59d44269a772e711f07b72a7394a7907338da66a8682e99017ca72b79014c6f"
+    },
+    "forecasting/live/results/2026_13_WAS_TEN/45fa3e0ab7354a0b8c661e9c7ace4bb7-f672c8ca7ff04eb2b7c561f88f8a5790.json": {
+      "bytes": 293,
+      "sha256": "70472ecc7093950efc9760de83e0c6475cce08184886f7ebd833b98deed22b8a"
     },
     "forecasting/live/results/2026_13_WAS_TEN/465b78dd060e41ee91509528794921a9-3d1324c7de3847b2932a2cb7be76430f.json": {
       "bytes": 293,
