@@ -1,27 +1,20 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-11T04:07:54.325847Z",
-  "lastSuccessAt": "2026-12-11T04:08:56.428698Z",
+  "lastAttemptAt": "2026-12-11T05:07:54.135549Z",
+  "lastSuccessAt": "2026-12-11T05:08:56.179662Z",
   "state": "succeeded",
-  "finishedAt": "2026-12-11T04:08:56.428698Z",
+  "finishedAt": "2026-12-11T05:08:56.179662Z",
   "errors": [],
   "schedule": {
-    "localDate": "2026-12-10",
+    "localDate": "2026-12-11",
     "timeZone": "America/New_York",
-    "cadence": "hourly",
-    "gamesToday": [
-      {
-        "eventId": "2026_14_MIN_NE",
-        "awayTeam": "MIN",
-        "homeTeam": "NE",
-        "kickoffEastern": "20:15"
-      }
-    ],
-    "scheduledGameCount": 1,
+    "cadence": "daily",
+    "gamesToday": [],
+    "scheduledGameCount": 0,
     "lastScheduledDateInFeed": "2027-01-10",
     "policy": "Hourly at five minutes past each hour on scheduled game dates; otherwise daily at 00:05 Eastern.",
     "coverage": "Regular season and postseason only. Does not infer preseason coverage.",
-    "observationId": "10ee92430d9e40268a85e44b723bb2ee",
-    "observedAt": "2026-12-11T04:07:54.366858Z"
+    "observationId": "a86906d2e09d4b6bb0be747be194ed1b",
+    "observedAt": "2026-12-11T05:07:54.238226Z"
   }
 }
