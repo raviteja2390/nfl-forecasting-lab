@@ -1,6 +1,6 @@
 # 2026 Week 10 postgame analysis — descriptive only
 
-Statistics observed: 2026-12-09T05:08:34.604177Z. Results snapshot: 2026-12-11T00:42:25.494724Z.
+Statistics observed: 2026-12-09T05:08:34.604177Z. Results snapshot: 2026-12-12T00:49:54.437231Z.
 
 Source: nflverse contributors; existing archived player-stat feed. No new source, training or live model change.
 
