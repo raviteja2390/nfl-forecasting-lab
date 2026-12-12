@@ -1,6 +1,6 @@
 # 2026 Week 9 postgame analysis — descriptive only
 
-Statistics observed: 2026-12-09T05:08:34.604177Z. Results snapshot: 2026-12-12T00:49:54.437231Z.
+Statistics observed: 2026-12-12T05:08:17.859841Z. Results snapshot: 2026-12-12T23:22:43.442436Z.
 
 Source: nflverse contributors; existing archived player-stat feed. No new source, training or live model change.
 
