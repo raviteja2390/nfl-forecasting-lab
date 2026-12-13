@@ -2,7 +2,7 @@
 
 2026 NFL Week 14
 
-Updated 2026-12-12T05:08:46.801843Z. 15 scheduled games; 14 have all three forecasts with matching cutoffs and kickoff times.
+Updated 2026-12-13T05:08:24.789699Z. 15 scheduled games; 15 have all three forecasts with matching cutoffs and kickoff times.
 
 All kickoff times Eastern. Probabilities are original issued forecasts, not live updates. Players are included only in the two shadow models; none has established a betting edge. No missing forecast is backfilled. Rounded percentages may not sum to exactly 100%.
 
@@ -94,7 +94,6 @@ Week selection uses the observed NFL season/week, including its Monday games. Be
 
 ## PIT at JAX — Mon Dec 14, 08:15 PM EST
 
-- **Team only (primary):** not issued as of this report.
-- **Player form (shadow):** not issued as of this report.
-- **Player availability (shadow):** not issued as of this report.
-Comparison incomplete or cutoffs differ; do not treat this as a valid three-model paired observation.
+- **Team only (primary):** PIT 38.7% · JAX 60.8% · tie 0.4%. Issued 2026-12-13T05:08:21.074592Z; cutoff 2026-12-13T05:08:20.133059Z.
+- **Player form (shadow):** PIT 38.2% · JAX 61.4% · tie 0.4%. Issued 2026-12-13T05:08:21.543529Z; cutoff 2026-12-13T05:08:20.133059Z.
+- **Player availability (shadow):** PIT 39.9% · JAX 59.6% · tie 0.4%. Issued 2026-12-13T05:08:21.545511Z; cutoff 2026-12-13T05:08:20.133059Z.
