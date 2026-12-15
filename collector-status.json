@@ -1,34 +1,20 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-15T04:07:54.764284Z",
-  "lastSuccessAt": "2026-12-15T03:08:38.971386Z",
-  "state": "failed",
-  "finishedAt": "2026-12-15T04:08:55.740877Z",
-  "errors": [
-    {
-      "stage": "result-source-disagreement",
-      "events": [
-        "2026_14_PIT_JAX"
-      ]
-    }
-  ],
+  "lastAttemptAt": "2026-12-15T05:05:13.670071Z",
+  "lastSuccessAt": "2026-12-15T05:06:21.914160Z",
+  "state": "succeeded",
+  "finishedAt": "2026-12-15T05:06:21.914160Z",
+  "errors": [],
   "schedule": {
-    "localDate": "2026-12-14",
+    "localDate": "2026-12-15",
     "timeZone": "America/New_York",
-    "cadence": "hourly",
-    "gamesToday": [
-      {
-        "eventId": "2026_14_PIT_JAX",
-        "awayTeam": "PIT",
-        "homeTeam": "JAX",
-        "kickoffEastern": "20:15"
-      }
-    ],
-    "scheduledGameCount": 1,
+    "cadence": "daily",
+    "gamesToday": [],
+    "scheduledGameCount": 0,
     "lastScheduledDateInFeed": "2027-01-10",
     "policy": "Hourly at five minutes past each hour on scheduled game dates; otherwise daily at 00:05 Eastern.",
     "coverage": "Regular season and postseason only. Does not infer preseason coverage.",
-    "observationId": "d9c12f10e7054f3eb130d6ddbbe4b600",
-    "observedAt": "2026-12-15T04:07:54.798455Z"
+    "observationId": "a974df7814c44e3580974695888141fd",
+    "observedAt": "2026-12-15T05:05:13.750916Z"
   }
 }
