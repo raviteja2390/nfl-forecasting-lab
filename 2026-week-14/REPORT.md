@@ -1,6 +1,6 @@
 # 2026 Week 14 postgame analysis — descriptive only
 
-Statistics observed: 2026-12-13T23:08:42.241465Z. Results snapshot: 2026-12-13T23:09:24.948754Z.
+Statistics observed: 2026-12-14T04:08:19.551816Z. Results snapshot: 2026-12-15T04:04:16.026520Z.
 
 Source: nflverse contributors; existing archived player-stat feed. No new source, training or live model change.
 
@@ -176,9 +176,64 @@ These are statistical differences associated with the final result, not proven c
 - TEN had higher rushing EPA than DET (4.07 versus -2.17).
 - The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree.
 
+## LAC 41 — LV 18
+
+| Measure | LAC | LV |
+|---|---:|---:|
+| Passing EPA | 8.48 | -2.85 |
+| Passing EPA / (attempts + sacks) | 0.293 | -0.054 |
+| Rushing EPA | 5.97 | -2.80 |
+| Rushing EPA / carry | 0.230 | -0.104 |
+| Interceptions thrown | 1 | 0 |
+| Sacks suffered | 3 | 7 |
+| Field goals made | unknown | 4 |
+| Field goals attempted | unknown | 5 |
+
+- LV had lower passing EPA than LAC (-2.85 versus 8.48).
+- LV had lower rushing EPA than LAC (-2.80 versus 5.97).
+- The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree.
+
+## LAR 12 — SF 27
+
+| Measure | LAR | SF |
+|---|---:|---:|
+| Passing EPA | -5.43 | 7.91 |
+| Passing EPA / (attempts + sacks) | -0.143 | 0.273 |
+| Rushing EPA | 0.22 | 2.20 |
+| Rushing EPA / carry | 0.012 | 0.069 |
+| Interceptions thrown | 2 | 0 |
+| Sacks suffered | 4 | 1 |
+| Field goals made | 4 | 2 |
+| Field goals attempted | 4 | 3 |
+
+- LAR had lower passing EPA than SF (-5.43 versus 7.91).
+- LAR had lower rushing EPA than SF (0.22 versus 2.20).
+- The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree.
+
+## NYG 10 — SEA 38
+
+| Measure | NYG | SEA |
+|---|---:|---:|
+| Passing EPA | -9.30 | 15.42 |
+| Passing EPA / (attempts + sacks) | -0.251 | 0.734 |
+| Rushing EPA | -0.04 | -2.12 |
+| Rushing EPA / carry | -0.002 | -0.071 |
+| Interceptions thrown | 2 | 0 |
+| Sacks suffered | 6 | 2 |
+| Field goals made | 1 | 1 |
+| Field goals attempted | 2 | 1 |
+
+- NYG had lower passing EPA than SEA (-9.30 versus 15.42).
+- NYG had higher rushing EPA than SEA (-0.04 versus -2.12).
+- The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree.
+
+## BUF at GB
+
+Verified final exists, but player-stat coverage is incomplete; analysis withheld.
+
 ## Coverage and next test
 
-10 games have both a verified result and team player-stat rows. Other scheduled games are excluded, not treated as zero-stat games.
+13 games have both a verified result and team player-stat rows. Other scheduled games are excluded, not treated as zero-stat games.
 
 Passing EPA is aggregated only from passing records; receiving EPA is excluded to avoid counting the same passing plays twice. The passing denominator is attempts plus sacks, not all dropbacks (scrambles excluded from that denominator). Rushing totals can include kneels and scrambles. A missing kicker row is unknown, not proof of zero attempts. Player sums are not an exhaustive team play-by-play accounting.
 
