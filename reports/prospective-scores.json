@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-15T03:08:38.610940Z",
+  "asOf": "2026-12-15T04:08:55.185411Z",
   "models": {
     "outcome-logit-v1": {
       "issued": 160,
       "pending": 1,
-      "disputed": 0,
+      "disputed": 1,
       "games": 159,
       "brier": 0.4181419302139311,
       "logLoss": 0.6086641710769661,
@@ -16,7 +16,7 @@
     "player-availability-v1": {
       "issued": 160,
       "pending": 1,
-      "disputed": 0,
+      "disputed": 1,
       "games": 159,
       "brier": 0.41894016509865944,
       "logLoss": 0.6102715858454099,
@@ -28,7 +28,7 @@
     "player-form-v1": {
       "issued": 160,
       "pending": 1,
-      "disputed": 0,
+      "disputed": 1,
       "games": 159,
       "brier": 0.4284663548262091,
       "logLoss": 0.6207196343329275,

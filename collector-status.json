@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-15T03:07:51.515087Z",
+  "lastAttemptAt": "2026-12-15T04:07:54.764284Z",
   "lastSuccessAt": "2026-12-15T03:08:38.971386Z",
-  "state": "succeeded",
-  "finishedAt": "2026-12-15T03:08:38.971386Z",
-  "errors": [],
+  "state": "failed",
+  "finishedAt": "2026-12-15T04:08:55.740877Z",
+  "errors": [
+    {
+      "stage": "result-source-disagreement",
+      "events": [
+        "2026_14_PIT_JAX"
+      ]
+    }
+  ],
   "schedule": {
     "localDate": "2026-12-14",
     "timeZone": "America/New_York",
@@ -21,7 +28,7 @@
     "lastScheduledDateInFeed": "2027-01-10",
     "policy": "Hourly at five minutes past each hour on scheduled game dates; otherwise daily at 00:05 Eastern.",
     "coverage": "Regular season and postseason only. Does not infer preseason coverage.",
-    "observationId": "f7fda90a7964411f8e2336d1b699799f",
-    "observedAt": "2026-12-15T03:07:51.638616Z"
+    "observationId": "d9c12f10e7054f3eb130d6ddbbe4b600",
+    "observedAt": "2026-12-15T04:07:54.798455Z"
   }
 }
