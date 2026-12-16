@@ -2,7 +2,7 @@
 
 2026 NFL Week 15
 
-Updated 2026-12-15T05:06:20.939433Z. 16 scheduled games; 0 have all three forecasts with matching cutoffs and kickoff times.
+Updated 2026-12-16T05:09:07.659230Z. 16 scheduled games; 1 have all three forecasts with matching cutoffs and kickoff times.
 
 All kickoff times Eastern. Probabilities are original issued forecasts, not live updates. Players are included only in the two shadow models; none has established a betting edge. No missing forecast is backfilled. Rounded percentages may not sum to exactly 100%.
 
@@ -10,10 +10,9 @@ Week selection uses the observed NFL season/week, including its Monday games. Be
 
 ## SF at LAC — Thu Dec 17, 08:15 PM EST
 
-- **Team only (primary):** not issued as of this report.
-- **Player form (shadow):** not issued as of this report.
-- **Player availability (shadow):** not issued as of this report.
-Comparison incomplete or cutoffs differ; do not treat this as a valid three-model paired observation.
+- **Team only (primary):** SF 73.7% · LAC 25.9% · tie 0.4%. Issued 2026-12-16T05:09:00.986451Z; cutoff 2026-12-16T05:08:59.035912Z.
+- **Player form (shadow):** SF 72.4% · LAC 27.3% · tie 0.4%. Issued 2026-12-16T05:09:01.971570Z; cutoff 2026-12-16T05:08:59.035912Z.
+- **Player availability (shadow):** SF 80.3% · LAC 19.5% · tie 0.3%. Issued 2026-12-16T05:09:01.974391Z; cutoff 2026-12-16T05:08:59.035912Z.
 
 ## SEA at PHI — Sat Dec 19, 05:00 PM EST
 
