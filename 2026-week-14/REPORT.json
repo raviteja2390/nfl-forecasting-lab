@@ -1,6 +1,6 @@
 {
   "study": "postgame-research-v1",
-  "generatedAt": "2026-12-15T04:04:37.852263+00:00",
+  "generatedAt": "2026-12-16T03:13:14.188345+00:00",
   "statsProvenance": {
     "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
     "observedAt": "2026-12-14T04:08:19.551816Z",
@@ -9,14 +9,14 @@
   },
   "season": 2026,
   "week": 14,
-  "sourceStateCommit": "427104c5fc39e0601861d0dd1f9062e4868471c2",
+  "sourceStateCommit": "d6c453f4dcafa0a3f7363578ce4af9ab2589d028",
   "excluded": [
     {
       "eventId": "2026_14_PIT_JAX",
-      "reason": "no-verified-final"
+      "reason": "stats-snapshot-predates-kickoff"
     }
   ],
-  "resultsAsOf": "2026-12-15T04:04:16.026520Z",
+  "resultsAsOf": "2026-12-16T03:13:00.999300Z",
   "games": [
     {
       "eventId": "2026_14_MIN_NE",
@@ -24,10 +24,10 @@
         "eventId": "2026_14_MIN_NE",
         "homeScore": 9,
         "awayScore": 10,
-        "finalizedAt": "2026-12-15T03:08:36.133580Z",
+        "finalizedAt": "2026-12-15T05:06:15.970760Z",
         "timingBasis": "observed-final-in-two-sources",
-        "nflverseObservationId": "f7fda90a7964411f8e2336d1b699799f",
-        "espnObservationId": "b3f57464b1564a05ae7a26b027d8dc90"
+        "nflverseObservationId": "a974df7814c44e3580974695888141fd",
+        "espnObservationId": "f2f665f9f21d49d4959a4374b9f05fc0"
       },
       "teams": {
         "MIN": {
@@ -63,7 +63,7 @@
         "NE had higher rushing EPA than MIN (-4.66 versus -8.31).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-15T03:08:36.133580Z"
+      "availableNoEarlierThan": "2026-12-15T05:06:15.970760Z"
     },
     {
       "eventId": "2026_14_ATL_CLE",
@@ -71,10 +71,10 @@
         "eventId": "2026_14_ATL_CLE",
         "homeScore": 27,
         "awayScore": 13,
-        "finalizedAt": "2026-12-15T03:08:36.666587Z",
+        "finalizedAt": "2026-12-15T05:06:17.038716Z",
         "timingBasis": "observed-final-in-two-sources",
-        "nflverseObservationId": "f7fda90a7964411f8e2336d1b699799f",
-        "espnObservationId": "70ed201a4cf4467980389c0a90587dc7"
+        "nflverseObservationId": "a974df7814c44e3580974695888141fd",
+        "espnObservationId": "0ff6210a257f4122907083df16ad1ce4"
       },
       "teams": {
         "ATL": {
@@ -110,7 +110,7 @@
         "ATL had lower rushing EPA than CLE (-0.80 versus 3.31).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-15T03:08:36.666587Z"
+      "availableNoEarlierThan": "2026-12-15T05:06:17.038716Z"
     },
     {
       "eventId": "2026_14_CHI_MIA",
@@ -118,10 +118,10 @@
         "eventId": "2026_14_CHI_MIA",
         "homeScore": 23,
         "awayScore": 29,
-        "finalizedAt": "2026-12-15T03:08:36.666587Z",
+        "finalizedAt": "2026-12-15T05:06:17.038716Z",
         "timingBasis": "observed-final-in-two-sources",
-        "nflverseObservationId": "f7fda90a7964411f8e2336d1b699799f",
-        "espnObservationId": "70ed201a4cf4467980389c0a90587dc7"
+        "nflverseObservationId": "a974df7814c44e3580974695888141fd",
+        "espnObservationId": "0ff6210a257f4122907083df16ad1ce4"
       },
       "teams": {
         "CHI": {
@@ -157,7 +157,7 @@
         "MIA had lower rushing EPA than CHI (-3.29 versus -0.45).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-15T03:08:36.666587Z"
+      "availableNoEarlierThan": "2026-12-15T05:06:17.038716Z"
     },
     {
       "eventId": "2026_14_DEN_NYJ",
@@ -165,10 +165,10 @@
         "eventId": "2026_14_DEN_NYJ",
         "homeScore": 22,
         "awayScore": 24,
-        "finalizedAt": "2026-12-15T03:08:36.666587Z",
+        "finalizedAt": "2026-12-15T05:06:17.038716Z",
         "timingBasis": "observed-final-in-two-sources",
-        "nflverseObservationId": "f7fda90a7964411f8e2336d1b699799f",
-        "espnObservationId": "70ed201a4cf4467980389c0a90587dc7"
+        "nflverseObservationId": "a974df7814c44e3580974695888141fd",
+        "espnObservationId": "0ff6210a257f4122907083df16ad1ce4"
       },
       "teams": {
         "DEN": {
@@ -204,7 +204,7 @@
         "NYJ had higher rushing EPA than DEN (-0.01 versus -3.30).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-15T03:08:36.666587Z"
+      "availableNoEarlierThan": "2026-12-15T05:06:17.038716Z"
     },
     {
       "eventId": "2026_14_HOU_WAS",
@@ -212,10 +212,10 @@
         "eventId": "2026_14_HOU_WAS",
         "homeScore": 22,
         "awayScore": 19,
-        "finalizedAt": "2026-12-15T03:08:36.666587Z",
+        "finalizedAt": "2026-12-15T05:06:17.038716Z",
         "timingBasis": "observed-final-in-two-sources",
-        "nflverseObservationId": "f7fda90a7964411f8e2336d1b699799f",
-        "espnObservationId": "70ed201a4cf4467980389c0a90587dc7"
+        "nflverseObservationId": "a974df7814c44e3580974695888141fd",
+        "espnObservationId": "0ff6210a257f4122907083df16ad1ce4"
       },
       "teams": {
         "HOU": {
@@ -251,7 +251,7 @@
         "HOU had lower rushing EPA than WAS (-4.01 versus 10.94).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-15T03:08:36.666587Z"
+      "availableNoEarlierThan": "2026-12-15T05:06:17.038716Z"
     },
     {
       "eventId": "2026_14_IND_PHI",
@@ -259,10 +259,10 @@
         "eventId": "2026_14_IND_PHI",
         "homeScore": 0,
         "awayScore": 27,
-        "finalizedAt": "2026-12-15T03:08:36.666587Z",
+        "finalizedAt": "2026-12-15T05:06:17.038716Z",
         "timingBasis": "observed-final-in-two-sources",
-        "nflverseObservationId": "f7fda90a7964411f8e2336d1b699799f",
-        "espnObservationId": "70ed201a4cf4467980389c0a90587dc7"
+        "nflverseObservationId": "a974df7814c44e3580974695888141fd",
+        "espnObservationId": "0ff6210a257f4122907083df16ad1ce4"
       },
       "teams": {
         "IND": {
@@ -298,7 +298,7 @@
         "PHI had lower rushing EPA than IND (-5.49 versus 5.85).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-15T03:08:36.666587Z"
+      "availableNoEarlierThan": "2026-12-15T05:06:17.038716Z"
     },
     {
       "eventId": "2026_14_KC_CIN",
@@ -306,10 +306,10 @@
         "eventId": "2026_14_KC_CIN",
         "homeScore": 30,
         "awayScore": 20,
-        "finalizedAt": "2026-12-15T03:08:36.666587Z",
+        "finalizedAt": "2026-12-15T05:06:17.038716Z",
         "timingBasis": "observed-final-in-two-sources",
-        "nflverseObservationId": "f7fda90a7964411f8e2336d1b699799f",
-        "espnObservationId": "70ed201a4cf4467980389c0a90587dc7"
+        "nflverseObservationId": "a974df7814c44e3580974695888141fd",
+        "espnObservationId": "0ff6210a257f4122907083df16ad1ce4"
       },
       "teams": {
         "KC": {
@@ -345,7 +345,7 @@
         "KC had higher rushing EPA than CIN (2.11 versus -0.63).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-15T03:08:36.666587Z"
+      "availableNoEarlierThan": "2026-12-15T05:06:17.038716Z"
     },
     {
       "eventId": "2026_14_NO_CAR",
@@ -353,10 +353,10 @@
         "eventId": "2026_14_NO_CAR",
         "homeScore": 52,
         "awayScore": 35,
-        "finalizedAt": "2026-12-15T03:08:36.666587Z",
+        "finalizedAt": "2026-12-15T05:06:17.038716Z",
         "timingBasis": "observed-final-in-two-sources",
-        "nflverseObservationId": "f7fda90a7964411f8e2336d1b699799f",
-        "espnObservationId": "70ed201a4cf4467980389c0a90587dc7"
+        "nflverseObservationId": "a974df7814c44e3580974695888141fd",
+        "espnObservationId": "0ff6210a257f4122907083df16ad1ce4"
       },
       "teams": {
         "NO": {
@@ -392,7 +392,7 @@
         "NO had lower rushing EPA than CAR (0.25 versus 9.02).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-15T03:08:36.666587Z"
+      "availableNoEarlierThan": "2026-12-15T05:06:17.038716Z"
     },
     {
       "eventId": "2026_14_TB_BAL",
@@ -400,10 +400,10 @@
         "eventId": "2026_14_TB_BAL",
         "homeScore": 32,
         "awayScore": 33,
-        "finalizedAt": "2026-12-15T03:08:36.666587Z",
+        "finalizedAt": "2026-12-15T05:06:17.038716Z",
         "timingBasis": "observed-final-in-two-sources",
-        "nflverseObservationId": "f7fda90a7964411f8e2336d1b699799f",
-        "espnObservationId": "70ed201a4cf4467980389c0a90587dc7"
+        "nflverseObservationId": "a974df7814c44e3580974695888141fd",
+        "espnObservationId": "0ff6210a257f4122907083df16ad1ce4"
       },
       "teams": {
         "TB": {
@@ -439,7 +439,7 @@
         "BAL had higher rushing EPA than TB (-0.06 versus -0.62).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-15T03:08:36.666587Z"
+      "availableNoEarlierThan": "2026-12-15T05:06:17.038716Z"
     },
     {
       "eventId": "2026_14_TEN_DET",
@@ -447,10 +447,10 @@
         "eventId": "2026_14_TEN_DET",
         "homeScore": 31,
         "awayScore": 24,
-        "finalizedAt": "2026-12-15T03:08:36.666587Z",
+        "finalizedAt": "2026-12-15T05:06:17.038716Z",
         "timingBasis": "observed-final-in-two-sources",
-        "nflverseObservationId": "f7fda90a7964411f8e2336d1b699799f",
-        "espnObservationId": "70ed201a4cf4467980389c0a90587dc7"
+        "nflverseObservationId": "a974df7814c44e3580974695888141fd",
+        "espnObservationId": "0ff6210a257f4122907083df16ad1ce4"
       },
       "teams": {
         "TEN": {
@@ -486,7 +486,7 @@
         "TEN had higher rushing EPA than DET (4.07 versus -2.17).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-15T03:08:36.666587Z"
+      "availableNoEarlierThan": "2026-12-15T05:06:17.038716Z"
     },
     {
       "eventId": "2026_14_LAC_LV",
@@ -494,10 +494,10 @@
         "eventId": "2026_14_LAC_LV",
         "homeScore": 18,
         "awayScore": 41,
-        "finalizedAt": "2026-12-15T03:08:36.666587Z",
+        "finalizedAt": "2026-12-15T05:06:17.038716Z",
         "timingBasis": "observed-final-in-two-sources",
-        "nflverseObservationId": "f7fda90a7964411f8e2336d1b699799f",
-        "espnObservationId": "70ed201a4cf4467980389c0a90587dc7"
+        "nflverseObservationId": "a974df7814c44e3580974695888141fd",
+        "espnObservationId": "0ff6210a257f4122907083df16ad1ce4"
       },
       "teams": {
         "LAC": {
@@ -533,7 +533,7 @@
         "LV had lower rushing EPA than LAC (-2.80 versus 5.97).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-15T03:08:36.666587Z"
+      "availableNoEarlierThan": "2026-12-15T05:06:17.038716Z"
     },
     {
       "eventId": "2026_14_LA_SF",
@@ -541,10 +541,10 @@
         "eventId": "2026_14_LA_SF",
         "homeScore": 27,
         "awayScore": 12,
-        "finalizedAt": "2026-12-15T03:08:36.666587Z",
+        "finalizedAt": "2026-12-15T05:06:17.038716Z",
         "timingBasis": "observed-final-in-two-sources",
-        "nflverseObservationId": "f7fda90a7964411f8e2336d1b699799f",
-        "espnObservationId": "70ed201a4cf4467980389c0a90587dc7"
+        "nflverseObservationId": "a974df7814c44e3580974695888141fd",
+        "espnObservationId": "0ff6210a257f4122907083df16ad1ce4"
       },
       "teams": {
         "LAR": {
@@ -580,7 +580,7 @@
         "LAR had lower rushing EPA than SF (0.22 versus 2.20).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-15T03:08:36.666587Z"
+      "availableNoEarlierThan": "2026-12-15T05:06:17.038716Z"
     },
     {
       "eventId": "2026_14_NYG_SEA",
@@ -588,10 +588,10 @@
         "eventId": "2026_14_NYG_SEA",
         "homeScore": 38,
         "awayScore": 10,
-        "finalizedAt": "2026-12-15T03:08:36.666587Z",
+        "finalizedAt": "2026-12-15T05:06:17.038716Z",
         "timingBasis": "observed-final-in-two-sources",
-        "nflverseObservationId": "f7fda90a7964411f8e2336d1b699799f",
-        "espnObservationId": "70ed201a4cf4467980389c0a90587dc7"
+        "nflverseObservationId": "a974df7814c44e3580974695888141fd",
+        "espnObservationId": "0ff6210a257f4122907083df16ad1ce4"
       },
       "teams": {
         "NYG": {
@@ -627,7 +627,7 @@
         "NYG had higher rushing EPA than SEA (-0.04 versus -2.12).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-15T03:08:36.666587Z"
+      "availableNoEarlierThan": "2026-12-15T05:06:17.038716Z"
     }
   ],
   "status": "descriptive-only; no model evaluated"
