@@ -1,20 +1,27 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-16T05:07:54.653601Z",
-  "lastSuccessAt": "2026-12-16T05:09:08.695574Z",
+  "lastAttemptAt": "2026-12-17T05:07:54.334071Z",
+  "lastSuccessAt": "2026-12-17T05:09:01.859156Z",
   "state": "succeeded",
-  "finishedAt": "2026-12-16T05:09:08.695574Z",
+  "finishedAt": "2026-12-17T05:09:01.859156Z",
   "errors": [],
   "schedule": {
-    "localDate": "2026-12-16",
+    "localDate": "2026-12-17",
     "timeZone": "America/New_York",
-    "cadence": "daily",
-    "gamesToday": [],
-    "scheduledGameCount": 0,
+    "cadence": "hourly",
+    "gamesToday": [
+      {
+        "eventId": "2026_15_SF_LAC",
+        "awayTeam": "SF",
+        "homeTeam": "LAC",
+        "kickoffEastern": "20:15"
+      }
+    ],
+    "scheduledGameCount": 1,
     "lastScheduledDateInFeed": "2027-01-10",
     "policy": "Hourly at five minutes past each hour on scheduled game dates; otherwise daily at 00:05 Eastern.",
     "coverage": "Regular season and postseason only. Does not infer preseason coverage.",
-    "observationId": "3d8f030462494af6aa53226f172a48fc",
-    "observedAt": "2026-12-16T05:07:54.703532Z"
+    "observationId": "a66f01a3d9554df6b7a008f242902e4d",
+    "observedAt": "2026-12-17T05:07:54.380789Z"
   }
 }
