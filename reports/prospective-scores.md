@@ -1,6 +1,6 @@
 # Prospective forecast tracking
 
-As of 2026-12-18T02:08:45.978090Z. Only forecasts saved before kickoff and independently confirmed final results are scored.
+As of 2026-12-18T03:08:56.103090Z. Only forecasts saved before kickoff and independently confirmed final results are scored.
 
 - **outcome-logit-v1:** 160 scored, 1 pending; accuracy 66.2%, log loss 0.607967.
 - **player-availability-v1:** 160 scored, 1 pending; accuracy 68.8%, log loss 0.609688.
