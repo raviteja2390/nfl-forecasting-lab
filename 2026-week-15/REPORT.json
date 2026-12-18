@@ -1,20 +1,16 @@
 {
   "study": "postgame-research-v1",
-  "generatedAt": "2026-12-17T14:38:20.387089+00:00",
+  "generatedAt": "2026-12-18T14:26:11.137886+00:00",
   "statsProvenance": {
     "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
-    "observedAt": "2026-12-16T05:08:56.074735Z",
-    "sha256": "874ccc2db421c619c59643e8e228a79b003cf256d36cfe5ea584d945ca593f81",
-    "bytes": 6421699
+    "observedAt": "2026-12-18T05:09:02.235513Z",
+    "sha256": "556d5e054ed922fea644f89d8ed6edd8242b523ae3688e8daf200d0c6b18d55f",
+    "bytes": 6417398
   },
   "season": 2026,
   "week": 15,
-  "sourceStateCommit": "82eddf356ecd72c6f01664e2e049f6032987ea78",
+  "sourceStateCommit": "8a61607c7790e622294c569b5f06c2f11bd65abe",
   "excluded": [
-    {
-      "eventId": "2026_15_SF_LAC",
-      "reason": "no-verified-final"
-    },
     {
       "eventId": "2026_15_SEA_PHI",
       "reason": "no-verified-final"
@@ -76,7 +72,7 @@
       "reason": "no-verified-final"
     }
   ],
-  "resultsAsOf": "2026-12-17T14:37:58.022811Z",
+  "resultsAsOf": "2026-12-18T14:25:51.420580Z",
   "games": [],
   "status": "descriptive-only; no model evaluated"
 }

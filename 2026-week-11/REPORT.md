@@ -1,6 +1,6 @@
 # 2026 Week 11 postgame analysis — descriptive only
 
-Statistics observed: 2026-12-16T05:08:56.074735Z. Results snapshot: 2026-12-17T14:37:58.022811Z.
+Statistics observed: 2026-12-18T05:09:02.235513Z. Results snapshot: 2026-12-18T14:25:51.420580Z.
 
 Source: nflverse contributors; existing archived player-stat feed. No new source, training or live model change.
 
