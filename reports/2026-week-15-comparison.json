@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T05:09:19.824972Z",
+  "generatedAt": "2026-12-19T05:09:30.384893Z",
   "season": 2026,
   "week": 15,
   "scheduledGames": 16,
-  "fullyPairedGames": 3,
+  "fullyPairedGames": 15,
   "games": [
     {
       "eventId": "2026_15_SF_LAC",
@@ -150,16 +150,43 @@
       "scheduledKickoff": "2026-12-20T18:00:00Z",
       "models": {
         "outcome-logit-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.7752720599174517,
+            "awayWin": 0.2216995422265753,
+            "tie": 0.0030283978559729956
+          },
+          "generatedAt": "2026-12-19T05:08:55.046283Z",
+          "featureCutoffAt": "2026-12-19T05:08:53.618096Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "c67dd15b7f6c45db1f62d386783f9158b3994675240bb63b83aa10a0a50c34f0"
         },
         "player-form-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.6879021742208815,
+            "awayWin": 0.30813937792767676,
+            "tie": 0.003958447851441716
+          },
+          "generatedAt": "2026-12-19T05:08:55.705071Z",
+          "featureCutoffAt": "2026-12-19T05:08:53.618096Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "da7dd9e9849f33e6a2e585763bf46ba30a274d6e77856fdccb337aa639b174da"
         },
         "player-availability-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.6813969724033201,
+            "awayWin": 0.31446025135402406,
+            "tie": 0.004142776242655767
+          },
+          "generatedAt": "2026-12-19T05:08:55.706998Z",
+          "featureCutoffAt": "2026-12-19T05:08:53.618096Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "b88831b3ab010fc416b269f1bbc1cc5e42757e234737e59332325bc9646a4a84"
         }
       },
-      "paired": false,
+      "paired": true,
       "scheduleChanged": false
     },
     {
@@ -169,16 +196,43 @@
       "scheduledKickoff": "2026-12-20T18:00:00Z",
       "models": {
         "outcome-logit-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.7563411222596741,
+            "awayWin": 0.240713616416863,
+            "tie": 0.0029452613234629034
+          },
+          "generatedAt": "2026-12-19T05:08:58.555890Z",
+          "featureCutoffAt": "2026-12-19T05:08:57.027837Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "c67dd15b7f6c45db1f62d386783f9158b3994675240bb63b83aa10a0a50c34f0"
         },
         "player-form-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.6962396841242642,
+            "awayWin": 0.30070845744375974,
+            "tie": 0.0030518584319760996
+          },
+          "generatedAt": "2026-12-19T05:08:59.212571Z",
+          "featureCutoffAt": "2026-12-19T05:08:57.027837Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "da7dd9e9849f33e6a2e585763bf46ba30a274d6e77856fdccb337aa639b174da"
         },
         "player-availability-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.6909021491268433,
+            "awayWin": 0.3059060159977164,
+            "tie": 0.0031918348754402756
+          },
+          "generatedAt": "2026-12-19T05:08:59.215056Z",
+          "featureCutoffAt": "2026-12-19T05:08:57.027837Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "b88831b3ab010fc416b269f1bbc1cc5e42757e234737e59332325bc9646a4a84"
         }
       },
-      "paired": false,
+      "paired": true,
       "scheduleChanged": false
     },
     {
@@ -188,16 +242,43 @@
       "scheduledKickoff": "2026-12-20T18:00:00Z",
       "models": {
         "outcome-logit-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.4065476264837987,
+            "awayWin": 0.5894790343223464,
+            "tie": 0.0039733391938550034
+          },
+          "generatedAt": "2026-12-19T05:09:01.314001Z",
+          "featureCutoffAt": "2026-12-19T05:08:59.870420Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "c67dd15b7f6c45db1f62d386783f9158b3994675240bb63b83aa10a0a50c34f0"
         },
         "player-form-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.4664140940281625,
+            "awayWin": 0.5296492778220331,
+            "tie": 0.0039366281498044746
+          },
+          "generatedAt": "2026-12-19T05:09:01.999789Z",
+          "featureCutoffAt": "2026-12-19T05:08:59.870420Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "da7dd9e9849f33e6a2e585763bf46ba30a274d6e77856fdccb337aa639b174da"
         },
         "player-availability-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.45018132679310213,
+            "awayWin": 0.5457293861956862,
+            "tie": 0.004089287011211583
+          },
+          "generatedAt": "2026-12-19T05:09:02.196581Z",
+          "featureCutoffAt": "2026-12-19T05:08:59.870420Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "b88831b3ab010fc416b269f1bbc1cc5e42757e234737e59332325bc9646a4a84"
         }
       },
-      "paired": false,
+      "paired": true,
       "scheduleChanged": false
     },
     {
@@ -207,16 +288,43 @@
       "scheduledKickoff": "2026-12-20T18:00:00Z",
       "models": {
         "outcome-logit-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.5359064848547634,
+            "awayWin": 0.45966852787440615,
+            "tie": 0.0044249872708303955
+          },
+          "generatedAt": "2026-12-19T05:09:03.779221Z",
+          "featureCutoffAt": "2026-12-19T05:09:02.450187Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "c67dd15b7f6c45db1f62d386783f9158b3994675240bb63b83aa10a0a50c34f0"
         },
         "player-form-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.5182888101019755,
+            "awayWin": 0.47760764061317623,
+            "tie": 0.004103549284848244
+          },
+          "generatedAt": "2026-12-19T05:09:04.456108Z",
+          "featureCutoffAt": "2026-12-19T05:09:02.450187Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "da7dd9e9849f33e6a2e585763bf46ba30a274d6e77856fdccb337aa639b174da"
         },
         "player-availability-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.5045242447036268,
+            "awayWin": 0.4911996336115572,
+            "tie": 0.004276121684816064
+          },
+          "generatedAt": "2026-12-19T05:09:04.457947Z",
+          "featureCutoffAt": "2026-12-19T05:09:02.450187Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "b88831b3ab010fc416b269f1bbc1cc5e42757e234737e59332325bc9646a4a84"
         }
       },
-      "paired": false,
+      "paired": true,
       "scheduleChanged": false
     },
     {
@@ -226,16 +334,43 @@
       "scheduledKickoff": "2026-12-20T18:00:00Z",
       "models": {
         "outcome-logit-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.5677084620114106,
+            "awayWin": 0.4284588350419177,
+            "tie": 0.0038327029466717934
+          },
+          "generatedAt": "2026-12-19T05:09:06.323958Z",
+          "featureCutoffAt": "2026-12-19T05:09:04.988060Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "c67dd15b7f6c45db1f62d386783f9158b3994675240bb63b83aa10a0a50c34f0"
         },
         "player-form-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.5478177059817888,
+            "awayWin": 0.44738173155639555,
+            "tie": 0.004800562461815655
+          },
+          "generatedAt": "2026-12-19T05:09:06.972027Z",
+          "featureCutoffAt": "2026-12-19T05:09:04.988060Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "da7dd9e9849f33e6a2e585763bf46ba30a274d6e77856fdccb337aa639b174da"
         },
         "player-availability-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.5317129249181907,
+            "awayWin": 0.4632676690590012,
+            "tie": 0.005019406022808242
+          },
+          "generatedAt": "2026-12-19T05:09:06.984908Z",
+          "featureCutoffAt": "2026-12-19T05:09:04.988060Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "b88831b3ab010fc416b269f1bbc1cc5e42757e234737e59332325bc9646a4a84"
         }
       },
-      "paired": false,
+      "paired": true,
       "scheduleChanged": false
     },
     {
@@ -245,16 +380,43 @@
       "scheduledKickoff": "2026-12-20T18:00:00Z",
       "models": {
         "outcome-logit-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.46369597581796357,
+            "awayWin": 0.5323215410403572,
+            "tie": 0.003982483141679187
+          },
+          "generatedAt": "2026-12-19T05:09:08.784790Z",
+          "featureCutoffAt": "2026-12-19T05:09:07.239905Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "c67dd15b7f6c45db1f62d386783f9158b3994675240bb63b83aa10a0a50c34f0"
         },
         "player-form-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.51338216480548,
+            "awayWin": 0.48327952054684215,
+            "tie": 0.0033383146476778395
+          },
+          "generatedAt": "2026-12-19T05:09:09.451459Z",
+          "featureCutoffAt": "2026-12-19T05:09:07.239905Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "da7dd9e9849f33e6a2e585763bf46ba30a274d6e77856fdccb337aa639b174da"
         },
         "player-availability-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.502994656619631,
+            "awayWin": 0.49352452113081124,
+            "tie": 0.003480822249557741
+          },
+          "generatedAt": "2026-12-19T05:09:09.453232Z",
+          "featureCutoffAt": "2026-12-19T05:09:07.239905Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "b88831b3ab010fc416b269f1bbc1cc5e42757e234737e59332325bc9646a4a84"
         }
       },
-      "paired": false,
+      "paired": true,
       "scheduleChanged": false
     },
     {
@@ -264,16 +426,43 @@
       "scheduledKickoff": "2026-12-20T18:00:00Z",
       "models": {
         "outcome-logit-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.737182483872346,
+            "awayWin": 0.25974542477948803,
+            "tie": 0.0030720913481660696
+          },
+          "generatedAt": "2026-12-19T05:09:11.390880Z",
+          "featureCutoffAt": "2026-12-19T05:09:09.959814Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "c67dd15b7f6c45db1f62d386783f9158b3994675240bb63b83aa10a0a50c34f0"
         },
         "player-form-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.7497977168777877,
+            "awayWin": 0.24752556598772368,
+            "tie": 0.002676717134488556
+          },
+          "generatedAt": "2026-12-19T05:09:12.042521Z",
+          "featureCutoffAt": "2026-12-19T05:09:09.959814Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "da7dd9e9849f33e6a2e585763bf46ba30a274d6e77856fdccb337aa639b174da"
         },
         "player-availability-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.7396253147140498,
+            "awayWin": 0.2575523069620307,
+            "tie": 0.002822378323919589
+          },
+          "generatedAt": "2026-12-19T05:09:12.054892Z",
+          "featureCutoffAt": "2026-12-19T05:09:09.959814Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "b88831b3ab010fc416b269f1bbc1cc5e42757e234737e59332325bc9646a4a84"
         }
       },
-      "paired": false,
+      "paired": true,
       "scheduleChanged": false
     },
     {
@@ -283,16 +472,43 @@
       "scheduledKickoff": "2026-12-20T18:00:00Z",
       "models": {
         "outcome-logit-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.6751216810836345,
+            "awayWin": 0.32152578220383815,
+            "tie": 0.0033525367125274287
+          },
+          "generatedAt": "2026-12-19T05:09:13.646089Z",
+          "featureCutoffAt": "2026-12-19T05:09:12.310319Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "c67dd15b7f6c45db1f62d386783f9158b3994675240bb63b83aa10a0a50c34f0"
         },
         "player-form-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.6587640457833821,
+            "awayWin": 0.3370096232497172,
+            "tie": 0.004226330966900747
+          },
+          "generatedAt": "2026-12-19T05:09:14.305486Z",
+          "featureCutoffAt": "2026-12-19T05:09:12.310319Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "da7dd9e9849f33e6a2e585763bf46ba30a274d6e77856fdccb337aa639b174da"
         },
         "player-availability-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.646776987925955,
+            "awayWin": 0.3487750663516654,
+            "tie": 0.004447945722379602
+          },
+          "generatedAt": "2026-12-19T05:09:14.307348Z",
+          "featureCutoffAt": "2026-12-19T05:09:12.310319Z",
+          "kickoffAt": "2026-12-20T18:00:00Z",
+          "modelSha256": "b88831b3ab010fc416b269f1bbc1cc5e42757e234737e59332325bc9646a4a84"
         }
       },
-      "paired": false,
+      "paired": true,
       "scheduleChanged": false
     },
     {
@@ -302,16 +518,43 @@
       "scheduledKickoff": "2026-12-20T21:05:00Z",
       "models": {
         "outcome-logit-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.5195180824323227,
+            "awayWin": 0.4759022584394707,
+            "tie": 0.004579659128206619
+          },
+          "generatedAt": "2026-12-19T05:09:15.823765Z",
+          "featureCutoffAt": "2026-12-19T05:09:14.589203Z",
+          "kickoffAt": "2026-12-20T21:05:00Z",
+          "modelSha256": "c67dd15b7f6c45db1f62d386783f9158b3994675240bb63b83aa10a0a50c34f0"
         },
         "player-form-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.4754514908185853,
+            "awayWin": 0.5202697566563345,
+            "tie": 0.004278752525080309
+          },
+          "generatedAt": "2026-12-19T05:09:16.473366Z",
+          "featureCutoffAt": "2026-12-19T05:09:14.589203Z",
+          "kickoffAt": "2026-12-20T21:05:00Z",
+          "modelSha256": "da7dd9e9849f33e6a2e585763bf46ba30a274d6e77856fdccb337aa639b174da"
         },
         "player-availability-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.46442242843703774,
+            "awayWin": 0.5311424145513259,
+            "tie": 0.004435157011636317
+          },
+          "generatedAt": "2026-12-19T05:09:16.475282Z",
+          "featureCutoffAt": "2026-12-19T05:09:14.589203Z",
+          "kickoffAt": "2026-12-20T21:05:00Z",
+          "modelSha256": "b88831b3ab010fc416b269f1bbc1cc5e42757e234737e59332325bc9646a4a84"
         }
       },
-      "paired": false,
+      "paired": true,
       "scheduleChanged": false
     },
     {
@@ -321,16 +564,43 @@
       "scheduledKickoff": "2026-12-20T21:25:00Z",
       "models": {
         "outcome-logit-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.5546522426927337,
+            "awayWin": 0.44166601971432146,
+            "tie": 0.0036817375929447953
+          },
+          "generatedAt": "2026-12-19T05:09:19.043427Z",
+          "featureCutoffAt": "2026-12-19T05:09:17.514838Z",
+          "kickoffAt": "2026-12-20T21:25:00Z",
+          "modelSha256": "c67dd15b7f6c45db1f62d386783f9158b3994675240bb63b83aa10a0a50c34f0"
         },
         "player-form-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.5356491576368984,
+            "awayWin": 0.46077589352511494,
+            "tie": 0.003574948837986752
+          },
+          "generatedAt": "2026-12-19T05:09:19.697025Z",
+          "featureCutoffAt": "2026-12-19T05:09:17.514838Z",
+          "kickoffAt": "2026-12-20T21:25:00Z",
+          "modelSha256": "da7dd9e9849f33e6a2e585763bf46ba30a274d6e77856fdccb337aa639b174da"
         },
         "player-availability-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.5312739985265572,
+            "awayWin": 0.46500095739023517,
+            "tie": 0.0037250440832076537
+          },
+          "generatedAt": "2026-12-19T05:09:19.698860Z",
+          "featureCutoffAt": "2026-12-19T05:09:17.514838Z",
+          "kickoffAt": "2026-12-20T21:25:00Z",
+          "modelSha256": "b88831b3ab010fc416b269f1bbc1cc5e42757e234737e59332325bc9646a4a84"
         }
       },
-      "paired": false,
+      "paired": true,
       "scheduleChanged": false
     },
     {
@@ -340,16 +610,43 @@
       "scheduledKickoff": "2026-12-20T21:25:00Z",
       "models": {
         "outcome-logit-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.29706380784683,
+            "awayWin": 0.6986076972538082,
+            "tie": 0.004328494899361742
+          },
+          "generatedAt": "2026-12-19T05:09:21.601223Z",
+          "featureCutoffAt": "2026-12-19T05:09:20.163748Z",
+          "kickoffAt": "2026-12-20T21:25:00Z",
+          "modelSha256": "c67dd15b7f6c45db1f62d386783f9158b3994675240bb63b83aa10a0a50c34f0"
         },
         "player-form-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.28447667996076925,
+            "awayWin": 0.7110526847474058,
+            "tie": 0.0044706352918250205
+          },
+          "generatedAt": "2026-12-19T05:09:22.261710Z",
+          "featureCutoffAt": "2026-12-19T05:09:20.163748Z",
+          "kickoffAt": "2026-12-20T21:25:00Z",
+          "modelSha256": "da7dd9e9849f33e6a2e585763bf46ba30a274d6e77856fdccb337aa639b174da"
         },
         "player-availability-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.2733428441277254,
+            "awayWin": 0.7220636669557473,
+            "tie": 0.004593488916527236
+          },
+          "generatedAt": "2026-12-19T05:09:22.263603Z",
+          "featureCutoffAt": "2026-12-19T05:09:20.163748Z",
+          "kickoffAt": "2026-12-20T21:25:00Z",
+          "modelSha256": "b88831b3ab010fc416b269f1bbc1cc5e42757e234737e59332325bc9646a4a84"
         }
       },
-      "paired": false,
+      "paired": true,
       "scheduleChanged": false
     },
     {
@@ -359,16 +656,43 @@
       "scheduledKickoff": "2026-12-21T01:20:00Z",
       "models": {
         "outcome-logit-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.45703486081253764,
+            "awayWin": 0.5380242600698537,
+            "tie": 0.004940879117608667
+          },
+          "generatedAt": "2026-12-19T05:09:24.360870Z",
+          "featureCutoffAt": "2026-12-19T05:09:22.926549Z",
+          "kickoffAt": "2026-12-21T01:20:00Z",
+          "modelSha256": "c67dd15b7f6c45db1f62d386783f9158b3994675240bb63b83aa10a0a50c34f0"
         },
         "player-form-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.5080428372894333,
+            "awayWin": 0.4874198112012173,
+            "tie": 0.004537351509349404
+          },
+          "generatedAt": "2026-12-19T05:09:25.018841Z",
+          "featureCutoffAt": "2026-12-19T05:09:22.926549Z",
+          "kickoffAt": "2026-12-21T01:20:00Z",
+          "modelSha256": "da7dd9e9849f33e6a2e585763bf46ba30a274d6e77856fdccb337aa639b174da"
         },
         "player-availability-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.48497833667898027,
+            "awayWin": 0.5103017497899851,
+            "tie": 0.0047199135310347
+          },
+          "generatedAt": "2026-12-19T05:09:25.020616Z",
+          "featureCutoffAt": "2026-12-19T05:09:22.926549Z",
+          "kickoffAt": "2026-12-21T01:20:00Z",
+          "modelSha256": "b88831b3ab010fc416b269f1bbc1cc5e42757e234737e59332325bc9646a4a84"
         }
       },
-      "paired": false,
+      "paired": true,
       "scheduleChanged": false
     },
     {

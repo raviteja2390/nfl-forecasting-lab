@@ -1,10 +1,10 @@
 # Prospective forecast tracking
 
-As of 2026-12-18T05:09:19.942625Z. Only forecasts saved before kickoff and independently confirmed final results are scored.
+As of 2026-12-19T05:09:30.532024Z. Only forecasts saved before kickoff and independently confirmed final results are scored.
 
-- **outcome-logit-v1:** 161 scored, 2 pending; accuracy 66.5%, log loss 0.606083.
-- **player-availability-v1:** 161 scored, 2 pending; accuracy 68.9%, log loss 0.607267.
-- **player-form-v1:** 161 scored, 2 pending; accuracy 65.2%, log loss 0.618051.
+- **outcome-logit-v1:** 161 scored, 14 pending; accuracy 66.5%, log loss 0.606083.
+- **player-availability-v1:** 161 scored, 14 pending; accuracy 68.9%, log loss 0.607267.
+- **player-form-v1:** 161 scored, 14 pending; accuracy 65.2%, log loss 0.618051.
 - **Paired comparison — player-availability-v1:** 161 shared games, log-loss improvement versus team-only -0.001184.
 - **Paired comparison — player-form-v1:** 161 shared games, log-loss improvement versus team-only -0.011968.
 

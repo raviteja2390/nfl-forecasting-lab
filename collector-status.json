@@ -1,20 +1,33 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-18T05:07:59.697395Z",
-  "lastSuccessAt": "2026-12-18T05:09:20.838831Z",
+  "lastAttemptAt": "2026-12-19T05:07:58.718330Z",
+  "lastSuccessAt": "2026-12-19T05:09:31.177243Z",
   "state": "succeeded",
-  "finishedAt": "2026-12-18T05:09:20.838831Z",
+  "finishedAt": "2026-12-19T05:09:31.177243Z",
   "errors": [],
   "schedule": {
-    "localDate": "2026-12-18",
+    "localDate": "2026-12-19",
     "timeZone": "America/New_York",
-    "cadence": "daily",
-    "gamesToday": [],
-    "scheduledGameCount": 0,
+    "cadence": "hourly",
+    "gamesToday": [
+      {
+        "eventId": "2026_15_SEA_PHI",
+        "awayTeam": "SEA",
+        "homeTeam": "PHI",
+        "kickoffEastern": "17:00"
+      },
+      {
+        "eventId": "2026_15_CHI_BUF",
+        "awayTeam": "CHI",
+        "homeTeam": "BUF",
+        "kickoffEastern": "20:20"
+      }
+    ],
+    "scheduledGameCount": 2,
     "lastScheduledDateInFeed": "2027-01-10",
     "policy": "Hourly at five minutes past each hour on scheduled game dates; otherwise daily at 00:05 Eastern.",
     "coverage": "Regular season and postseason only. Does not infer preseason coverage.",
-    "observationId": "4c5b227dbc2646f4b91a3839334dcdb2",
-    "observedAt": "2026-12-18T05:07:59.819743Z"
+    "observationId": "103c83d529cf40f698f5e722c04e703f",
+    "observedAt": "2026-12-19T05:07:58.788578Z"
   }
 }
