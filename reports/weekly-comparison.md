@@ -2,7 +2,7 @@
 
 2026 NFL Week 15
 
-Updated 2026-12-19T19:09:12.076223Z. 16 scheduled games; 15 have all three forecasts with matching cutoffs and kickoff times.
+Updated 2026-12-19T20:08:48.676957Z. 16 scheduled games; 15 have all three forecasts with matching cutoffs and kickoff times.
 
 All kickoff times Eastern. Probabilities are original issued forecasts, not live updates. Players are included only in the two shadow models; none has established a betting edge. No missing forecast is backfilled. Rounded percentages may not sum to exactly 100%.
 
