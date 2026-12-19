@@ -1,15 +1,15 @@
 {
   "study": "postgame-research-v1",
-  "generatedAt": "2026-12-18T14:26:11.137886+00:00",
+  "generatedAt": "2026-12-19T13:36:44.199319+00:00",
   "statsProvenance": {
     "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
-    "observedAt": "2026-12-18T05:09:02.235513Z",
-    "sha256": "556d5e054ed922fea644f89d8ed6edd8242b523ae3688e8daf200d0c6b18d55f",
-    "bytes": 6417398
+    "observedAt": "2026-12-19T13:09:06.285865Z",
+    "sha256": "e9ddd87e38252fd5d10b1337767b2afe0cd5bc592e3e7939e3accec88c310422",
+    "bytes": 6449167
   },
   "season": 2026,
   "week": 15,
-  "sourceStateCommit": "8a61607c7790e622294c569b5f06c2f11bd65abe",
+  "sourceStateCommit": "cdd31ce88e8e59ddce1b13d6487ebf4e62146e52",
   "excluded": [
     {
       "eventId": "2026_15_SEA_PHI",
@@ -72,7 +72,55 @@
       "reason": "no-verified-final"
     }
   ],
-  "resultsAsOf": "2026-12-18T14:25:51.420580Z",
-  "games": [],
+  "resultsAsOf": "2026-12-19T13:36:29.060108Z",
+  "games": [
+    {
+      "eventId": "2026_15_SF_LAC",
+      "result": {
+        "eventId": "2026_15_SF_LAC",
+        "homeScore": 21,
+        "awayScore": 31,
+        "finalizedAt": "2026-12-19T13:09:21.964298Z",
+        "timingBasis": "observed-final-in-two-sources",
+        "nflverseObservationId": "00fcd0b05742498e83f3871bb5b15391",
+        "espnObservationId": "d546935058c842b89efc5909366c96fd"
+      },
+      "teams": {
+        "SF": {
+          "rows": 37,
+          "attempts": 33.0,
+          "passing_epa": 8.1793893013721,
+          "passing_interceptions": 1.0,
+          "sacks_suffered": 2.0,
+          "carries": 35.0,
+          "rushing_epa": -1.4448258675990877,
+          "fg_att": 3.0,
+          "fg_made": 1.0,
+          "passing_epa_per_attempt_plus_sack": 0.23369683718205997,
+          "rushing_epa_per_carry": -0.04128073907425965
+        },
+        "LAC": {
+          "rows": 34,
+          "attempts": 45.0,
+          "passing_epa": -1.19870204510692,
+          "passing_interceptions": 0.0,
+          "sacks_suffered": 4.0,
+          "carries": 16.0,
+          "rushing_epa": -4.547356435248205,
+          "fg_att": 1.0,
+          "fg_made": 0.0,
+          "passing_epa_per_attempt_plus_sack": -0.024463307042998365,
+          "rushing_epa_per_carry": -0.2842097772030128
+        }
+      },
+      "loser": "LAC",
+      "notes": [
+        "LAC had lower passing EPA than SF (-1.20 versus 8.18).",
+        "LAC had lower rushing EPA than SF (-4.55 versus -1.44).",
+        "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
+      ],
+      "availableNoEarlierThan": "2026-12-19T13:09:21.964298Z"
+    }
+  ],
   "status": "descriptive-only; no model evaluated"
 }

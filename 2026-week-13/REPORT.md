@@ -1,6 +1,6 @@
 # 2026 Week 13 postgame analysis — descriptive only
 
-Statistics observed: 2026-12-18T05:09:02.235513Z. Results snapshot: 2026-12-18T14:25:51.420580Z.
+Statistics observed: 2026-12-19T13:09:06.285865Z. Results snapshot: 2026-12-19T13:36:29.060108Z.
 
 Source: nflverse contributors; existing archived player-stat feed. No new source, training or live model change.
 
