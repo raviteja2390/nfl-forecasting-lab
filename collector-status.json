@@ -1,19 +1,10 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-20T21:08:03.383167Z",
-  "lastSuccessAt": "2026-12-20T20:08:33.868994Z",
-  "state": "failed",
-  "finishedAt": "2026-12-20T21:09:12.828121Z",
-  "errors": [
-    {
-      "stage": "result-source-disagreement",
-      "events": [
-        "2026_15_ATL_WAS",
-        "2026_15_CIN_CAR",
-        "2026_15_CLE_NYG"
-      ]
-    }
-  ],
+  "lastAttemptAt": "2026-12-20T22:07:59.974673Z",
+  "lastSuccessAt": "2026-12-20T22:09:17.565814Z",
+  "state": "succeeded",
+  "finishedAt": "2026-12-20T22:09:17.565814Z",
+  "errors": [],
   "schedule": {
     "localDate": "2026-12-20",
     "timeZone": "America/New_York",
@@ -96,7 +87,7 @@
     "lastScheduledDateInFeed": "2027-01-10",
     "policy": "Hourly at five minutes past each hour on scheduled game dates; otherwise daily at 00:05 Eastern.",
     "coverage": "Regular season and postseason only. Does not infer preseason coverage.",
-    "observationId": "8d9635ef78994f499603d597f02b637b",
-    "observedAt": "2026-12-20T21:08:03.545030Z"
+    "observationId": "6bade8c7258946a783b3159ad98748de",
+    "observedAt": "2026-12-20T22:08:00.146746Z"
   }
 }
