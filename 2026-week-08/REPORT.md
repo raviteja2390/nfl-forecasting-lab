@@ -1,6 +1,6 @@
 # 2026 Week 8 postgame analysis — descriptive only
 
-Statistics observed: 2026-12-20T13:09:06.404132Z. Results snapshot: 2026-12-20T13:48:18.032742Z.
+Statistics observed: 2026-12-21T04:08:24.272455Z. Results snapshot: 2026-12-21T17:14:12.169474Z.
 
 Source: nflverse contributors; existing archived player-stat feed. No new source, training or live model change.
 

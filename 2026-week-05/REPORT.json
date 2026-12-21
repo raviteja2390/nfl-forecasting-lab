@@ -1,15 +1,15 @@
 {
   "study": "postgame-research-v1",
-  "generatedAt": "2026-12-20T13:48:38.486130+00:00",
+  "generatedAt": "2026-12-21T17:14:33.683101+00:00",
   "statsProvenance": {
     "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
-    "observedAt": "2026-12-20T13:09:06.404132Z",
-    "sha256": "b19110077f6888f66510c65d8851f7aaf2bc233b3a3e2c8487fdb63af376fcba",
-    "bytes": 6509981
+    "observedAt": "2026-12-21T04:08:24.272455Z",
+    "sha256": "41be48bc44eeaee4d3175b28b11ada0d842b3da7ef303add46be44fdfb573947",
+    "bytes": 6847944
   },
   "season": 2026,
   "week": 5,
-  "sourceStateCommit": "7422d3316f618ef3864eac0e17e10cf41d230ec4",
+  "sourceStateCommit": "890e8c6fe70e0c1140683ce9de345d2bc89b018a",
   "excluded": [
     {
       "eventId": "2026_05_PHI_JAX",
@@ -64,7 +64,7 @@
       "reason": "no-verified-final"
     }
   ],
-  "resultsAsOf": "2026-12-20T13:48:18.032742Z",
+  "resultsAsOf": "2026-12-21T17:14:12.169474Z",
   "games": [
     {
       "eventId": "2026_05_TB_DAL",
@@ -111,7 +111,7 @@
         "DAL had lower rushing EPA than TB (1.21 versus 4.06).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-20T13:09:06.404132Z"
+      "availableNoEarlierThan": "2026-12-21T04:08:24.272455Z"
     },
     {
       "eventId": "2026_05_BUF_LA",
@@ -158,7 +158,7 @@
         "LAR had lower rushing EPA than BUF (0.73 versus 9.18).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-20T13:09:06.404132Z"
+      "availableNoEarlierThan": "2026-12-21T04:08:24.272455Z"
     }
   ],
   "status": "descriptive-only; no model evaluated"
