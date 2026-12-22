@@ -1,6 +1,6 @@
 # 2026 Week 4 postgame analysis — descriptive only
 
-Statistics observed: 2026-12-21T04:08:24.272455Z. Results snapshot: 2026-12-21T17:14:12.169474Z.
+Statistics observed: 2026-12-21T04:08:24.272455Z. Results snapshot: 2026-12-22T15:18:51.607572Z.
 
 Source: nflverse contributors; existing archived player-stat feed. No new source, training or live model change.
 
