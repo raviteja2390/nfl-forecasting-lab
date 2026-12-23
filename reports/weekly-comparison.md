@@ -2,7 +2,7 @@
 
 2026 NFL Week 16
 
-Updated 2026-12-22T05:08:34.395624Z. 16 scheduled games; 0 have all three forecasts with matching cutoffs and kickoff times.
+Updated 2026-12-23T05:08:50.806768Z. 16 scheduled games; 1 have all three forecasts with matching cutoffs and kickoff times.
 
 All kickoff times Eastern. Probabilities are original issued forecasts, not live updates. Players are included only in the two shadow models; none has established a betting edge. No missing forecast is backfilled. Rounded percentages may not sum to exactly 100%.
 
@@ -10,10 +10,9 @@ Week selection uses the observed NFL season/week, including its Monday games. Be
 
 ## HOU at PHI — Thu Dec 24, 08:15 PM EST
 
-- **Team only (primary):** not issued as of this report.
-- **Player form (shadow):** not issued as of this report.
-- **Player availability (shadow):** not issued as of this report.
-Comparison incomplete or cutoffs differ; do not treat this as a valid three-model paired observation.
+- **Team only (primary):** HOU 55.8% · PHI 43.8% · tie 0.4%. Issued 2026-12-23T05:08:46.511064Z; cutoff 2026-12-23T05:08:45.480326Z.
+- **Player form (shadow):** HOU 50.2% · PHI 49.5% · tie 0.4%. Issued 2026-12-23T05:08:46.983556Z; cutoff 2026-12-23T05:08:45.480326Z.
+- **Player availability (shadow):** HOU 61.2% · PHI 38.6% · tie 0.3%. Issued 2026-12-23T05:08:46.985576Z; cutoff 2026-12-23T05:08:45.480326Z.
 
 ## GB at CHI — Fri Dec 25, 01:00 PM EST
 

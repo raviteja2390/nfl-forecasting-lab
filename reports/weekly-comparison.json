@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T05:08:34.395624Z",
+  "generatedAt": "2026-12-23T05:08:50.806768Z",
   "season": 2026,
   "week": 16,
   "scheduledGames": 16,
-  "fullyPairedGames": 0,
+  "fullyPairedGames": 1,
   "games": [
     {
       "eventId": "2026_16_HOU_PHI",
@@ -12,16 +12,43 @@
       "scheduledKickoff": "2026-12-25T01:15:00Z",
       "models": {
         "outcome-logit-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.43807676498550663,
+            "awayWin": 0.557696550649603,
+            "tie": 0.004226684364890358
+          },
+          "generatedAt": "2026-12-23T05:08:46.511064Z",
+          "featureCutoffAt": "2026-12-23T05:08:45.480326Z",
+          "kickoffAt": "2026-12-25T01:15:00Z",
+          "modelSha256": "c67dd15b7f6c45db1f62d386783f9158b3994675240bb63b83aa10a0a50c34f0"
         },
         "player-form-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.4949179561971496,
+            "awayWin": 0.5015795674549256,
+            "tie": 0.0035024763479248287
+          },
+          "generatedAt": "2026-12-23T05:08:46.983556Z",
+          "featureCutoffAt": "2026-12-23T05:08:45.480326Z",
+          "kickoffAt": "2026-12-25T01:15:00Z",
+          "modelSha256": "da7dd9e9849f33e6a2e585763bf46ba30a274d6e77856fdccb337aa639b174da"
         },
         "player-availability-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.3857961555870487,
+            "awayWin": 0.6115698523049452,
+            "tie": 0.002633992108006138
+          },
+          "generatedAt": "2026-12-23T05:08:46.985576Z",
+          "featureCutoffAt": "2026-12-23T05:08:45.480326Z",
+          "kickoffAt": "2026-12-25T01:15:00Z",
+          "modelSha256": "b88831b3ab010fc416b269f1bbc1cc5e42757e234737e59332325bc9646a4a84"
         }
       },
-      "paired": false,
+      "paired": true,
       "scheduleChanged": false
     },
     {
