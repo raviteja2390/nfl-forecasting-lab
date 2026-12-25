@@ -1,6 +1,6 @@
 # 2026 Week 3 postgame analysis — descriptive only
 
-Statistics observed: 2026-12-23T05:08:40.748919Z. Results snapshot: 2026-12-24T15:07:26.043447Z.
+Statistics observed: 2026-12-23T05:08:40.748919Z. Results snapshot: 2026-12-25T15:12:49.767258Z.
 
 Source: nflverse contributors; existing archived player-stat feed. No new source, training or live model change.
 
