@@ -2,6 +2,10 @@ name: NFL cloud collector
 run-name: "NFL collector — ${{ inputs.trigger_source || github.event_name }}"
 on:
   workflow_call:
+  # Verify storage fixes immediately through the regular collector lock and due check.
+  push:
+    branches: [main]
+    paths: ['forecasting/cloud_state.py']
   schedule:
     - cron: '17 * * * *'
   workflow_dispatch:
@@ -39,6 +43,8 @@ jobs:
         uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
         with:
           python-version: '3.12'
+      - name: Test archive safeguards
+        run: python -m unittest discover -s forecasting -p 'test_cloud_state.py'
       - name: Restore and verify archived evidence
         id: restore
         run: python forecasting/cloud_state.py restore --state .cloud-state

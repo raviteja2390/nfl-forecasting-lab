@@ -9,7 +9,8 @@ import shutil
 ROOT=Path(__file__).resolve().parent.parent
 PREFIXES=('forecasting/data/feeds/','forecasting/data/snapshots/','forecasting/live/')
 MAX_FILE_BYTES=30_000_000
-MAX_COMPRESSED_BYTES=500_000_000
+# Bound writes by this collection, so yesterday's archive cannot block today's save.
+MAX_UPDATE_BYTES=100_000_000
 WARN_COMPRESSED_BYTES=400_000_000
 
 
@@ -58,6 +59,8 @@ def save(state,root=ROOT):
     state.mkdir(parents=True,exist_ok=True)
     previous=manifest(state)['files'] if (state/'manifest.json').exists() else {}
     files={}; packed_bytes=0
+    pending = {}
+    update_bytes = 0
     for prefix in PREFIXES:
         for path in sorted((root/prefix).rglob('*')):
             if not path.is_file(): continue
@@ -71,13 +74,21 @@ def save(state,root=ROOT):
             if name in previous and not mutable(name) and record!=previous[name]: raise ValueError('Immutable state changed: '+name)
             files[name]=record
             target=checked_destination(state,'files/'+name+'.gz')
-            if name not in previous or record!=previous[name]:
-                target.parent.mkdir(parents=True,exist_ok=True)
-                target.write_bytes(gzip.compress(body,compresslevel=6,mtime=0))
-            packed_bytes+=target.stat().st_size
+            if previous.get(name) == record:
+                packed_bytes += target.stat().st_size
+                continue
+            packed = gzip.compress(body, compresslevel=6, mtime=0)
+            update_bytes += len(packed)
+            if update_bytes > MAX_UPDATE_BYTES:
+                raise ValueError(f'Cloud state update exceeded {MAX_UPDATE_BYTES} compressed bytes in one save. '
+                                 'No payloads were written. Nothing may be pruned silently.')
+            pending[target] = packed
+            packed_bytes += len(packed)
     if not set(previous).issubset(files): raise ValueError('Refusing to discard previously archived files')
-    if packed_bytes>MAX_COMPRESSED_BYTES:
-        raise ValueError(f'Cloud state exceeded {MAX_COMPRESSED_BYTES} compressed bytes; migrate storage before continuing. Nothing may be pruned silently.')
+    # Validate the entire update before touching even the mutable reports in state.
+    for target, packed in pending.items():
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(packed)
     (state/'manifest.json').write_text(json.dumps({'schemaVersion':1,'files':files},sort_keys=True,indent=2)+'\n')
     for path in (root/'forecasting/live/reports').glob('*'):
         if path.is_file() and path.suffix in ('.md','.json'):
@@ -85,23 +96,33 @@ def save(state,root=ROOT):
     status=root/'forecasting/live/operations/status.json'
     if status.exists(): shutil.copyfile(status,state/'collector-status.json')
     storage={'compressedBytes':packed_bytes, 'fileCount':len(files),
-             'warningBytes':WARN_COMPRESSED_BYTES, 'limitBytes':MAX_COMPRESSED_BYTES,
-             'remainingBytes':MAX_COMPRESSED_BYTES-packed_bytes,
+             'warningBytes':WARN_COMPRESSED_BYTES,
+             'updateBytes':update_bytes, 'updateFiles':len(pending),
+             'updateLimitBytes':MAX_UPDATE_BYTES,
              'status':'warning' if packed_bytes>=WARN_COMPRESSED_BYTES else 'ok',
-             'scope':'Current compressed working tree only; excludes accumulated Git history.'}
+             'scope':'Compressed archive payloads only. The write limit applies to new and changed payloads per save. Git history is excluded.'}
     reports=state/'reports'; reports.mkdir(parents=True,exist_ok=True)
     (reports/'storage-health.json').write_text(json.dumps(storage,sort_keys=True,indent=2)+'\n')
     (reports/'storage-health.md').write_text(
         '# Archive storage capacity\n\n'
         f'Compressed working tree: {packed_bytes:,} bytes across {len(files):,} files.\n\n'
-        f'Warning at {WARN_COMPRESSED_BYTES:,}; hard limit {MAX_COMPRESSED_BYTES:,} bytes. '
-        f'Remaining: {MAX_COMPRESSED_BYTES-packed_bytes:,} bytes. Status: {storage["status"]}.\n\n'
-        'This excludes accumulated Git history. No historical evidence is pruned. '
-        'Plan storage migration before reaching the warning threshold.\n')
+        f'Capacity warning at {WARN_COMPRESSED_BYTES:,} bytes. Status: {storage["status"]}.\n\n'
+        f'This save wrote {update_bytes:,} compressed bytes across {len(pending):,} new or changed files. '
+        f'The per-save limit is {MAX_UPDATE_BYTES:,} bytes.\n\n'
+        'Totals exclude Git history. Keep all historical evidence and monitor checkout size and runner time.\n')
     if storage['status']=='warning':
-        print(f'::warning::Archive storage uses {packed_bytes} of {MAX_COMPRESSED_BYTES} bytes; plan migration now.')
-    (state/'README.md').write_text('# NFL persistent research state\n\nThis state branch in the public repository is maintained by the cloud collector. Raw payloads, original forecasts and receipts are compressed individually and checked by manifest SHA-256 hashes. Do not edit or force-push this branch.\n\nReadable current outputs are in [reports](reports). See [collector-status.json](collector-status.json) for the last successful collection. Code and operating instructions are on the main branch.\n\nThis is versioned storage, not immutable or independent of GitHub. The 500 MB working-tree guard does not cap accumulated Git history. Capacity warnings begin at 400 MB; see reports/storage-health.json. This bounded capacity increase is not a storage migration. Monitor repository size and migrate before it becomes large.\n')
-    return {'files':len(files),'compressedBytes':packed_bytes}
+        print(f'::warning::Archive size is {packed_bytes} compressed bytes. Monitor runner resources and plan migration.')
+    (state/'README.md').write_text(
+        '# NFL persistent research state\n\n'
+        'The cloud collector maintains this public branch. Each forecast, receipt and raw file has a '
+        'gzip payload and a SHA-256 checksum in the manifest. Do not edit or force-push this branch.\n\n'
+        'See [reports](reports) and [collector status](collector-status.json) for current results. '
+        'Code and operating instructions are on the main branch.\n\n'
+        f'Capacity warnings begin at {WARN_COMPRESSED_BYTES:,} compressed bytes. '
+        f'Each save may write up to {MAX_UPDATE_BYTES:,} compressed bytes of new or changed payloads. '
+        'See [storage health](reports/storage-health.md). Git history consumes additional space. '
+        'Keep an independent backup.\n')
+    return {'files':len(files),'compressedBytes':packed_bytes,'updateBytes':update_bytes,'updateFiles':len(pending)}
 
 
 if __name__=='__main__':
