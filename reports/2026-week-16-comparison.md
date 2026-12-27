@@ -2,7 +2,7 @@
 
 2026 NFL Week 16
 
-Updated 2026-12-23T05:08:50.806768Z. 16 scheduled games; 1 have all three forecasts with matching cutoffs and kickoff times.
+Updated 2026-12-27T19:41:35.235611Z. 16 scheduled games; 2 have all three forecasts with matching cutoffs and kickoff times.
 
 All kickoff times Eastern. Probabilities are original issued forecasts, not live updates. Players are included only in the two shadow models; none has established a betting edge. No missing forecast is backfilled. Rounded percentages may not sum to exactly 100%.
 
@@ -114,7 +114,6 @@ Comparison incomplete or cutoffs differ; do not treat this as a valid three-mode
 
 ## NYG at DET — Mon Dec 28, 08:15 PM EST
 
-- **Team only (primary):** not issued as of this report.
-- **Player form (shadow):** not issued as of this report.
-- **Player availability (shadow):** not issued as of this report.
-Comparison incomplete or cutoffs differ; do not treat this as a valid three-model paired observation.
+- **Team only (primary):** NYG 29.3% · DET 70.4% · tie 0.3%. Issued 2026-12-27T19:41:30.970705Z; cutoff 2026-12-27T19:41:29.445994Z.
+- **Player form (shadow):** NYG 28.8% · DET 70.9% · tie 0.3%. Issued 2026-12-27T19:41:31.691515Z; cutoff 2026-12-27T19:41:29.445994Z.
+- **Player availability (shadow):** NYG 20.7% · DET 79.0% · tie 0.3%. Issued 2026-12-27T19:41:31.693553Z; cutoff 2026-12-27T19:41:29.445994Z.

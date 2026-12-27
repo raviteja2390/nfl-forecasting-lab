@@ -1,7 +1,7 @@
 # NFL persistent research state
 
-This state branch in the public repository is maintained by the cloud collector. Raw payloads, original forecasts and receipts are compressed individually and checked by manifest SHA-256 hashes. Do not edit or force-push this branch.
+The cloud collector maintains this public branch. Each forecast, receipt and raw file has a gzip payload and a SHA-256 checksum in the manifest. Do not edit or force-push this branch.
 
-Readable current outputs are in [reports](reports). See [collector-status.json](collector-status.json) for the last successful collection. Code and operating instructions are on the main branch.
+See [reports](reports) and [collector status](collector-status.json) for current results. Code and operating instructions are on the main branch.
 
-This is versioned storage, not immutable or independent of GitHub. The 500 MB working-tree guard does not cap accumulated Git history. Capacity warnings begin at 400 MB; see reports/storage-health.json. This bounded capacity increase is not a storage migration. Monitor repository size and migrate before it becomes large.
+Capacity warnings begin at 400,000,000 compressed bytes. Each save may write up to 100,000,000 compressed bytes of new or changed payloads. See [storage health](reports/storage-health.md). Git history consumes additional space. Keep an independent backup.

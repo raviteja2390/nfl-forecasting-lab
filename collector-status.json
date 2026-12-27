@@ -1,20 +1,75 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-23T05:07:52.417304Z",
-  "lastSuccessAt": "2026-12-23T05:08:51.321572Z",
+  "lastAttemptAt": "2026-12-27T19:40:30.901100Z",
+  "lastSuccessAt": "2026-12-27T19:41:36.060386Z",
   "state": "succeeded",
-  "finishedAt": "2026-12-23T05:08:51.321572Z",
+  "finishedAt": "2026-12-27T19:41:36.060386Z",
   "errors": [],
   "schedule": {
-    "localDate": "2026-12-23",
+    "localDate": "2026-12-27",
     "timeZone": "America/New_York",
-    "cadence": "daily",
-    "gamesToday": [],
-    "scheduledGameCount": 0,
+    "cadence": "hourly",
+    "gamesToday": [
+      {
+        "eventId": "2026_16_ARI_NO",
+        "awayTeam": "ARI",
+        "homeTeam": "NO",
+        "kickoffEastern": "13:00"
+      },
+      {
+        "eventId": "2026_16_CAR_PIT",
+        "awayTeam": "CAR",
+        "homeTeam": "PIT",
+        "kickoffEastern": "13:00"
+      },
+      {
+        "eventId": "2026_16_CLE_BAL",
+        "awayTeam": "CLE",
+        "homeTeam": "BAL",
+        "kickoffEastern": "13:00"
+      },
+      {
+        "eventId": "2026_16_LAC_MIA",
+        "awayTeam": "LAC",
+        "homeTeam": "MIA",
+        "kickoffEastern": "13:00"
+      },
+      {
+        "eventId": "2026_16_NE_NYJ",
+        "awayTeam": "NE",
+        "homeTeam": "NYJ",
+        "kickoffEastern": "13:00"
+      },
+      {
+        "eventId": "2026_16_TB_ATL",
+        "awayTeam": "TB",
+        "homeTeam": "ATL",
+        "kickoffEastern": "13:00"
+      },
+      {
+        "eventId": "2026_16_TEN_LV",
+        "awayTeam": "TEN",
+        "homeTeam": "LV",
+        "kickoffEastern": "16:05"
+      },
+      {
+        "eventId": "2026_16_SF_KC",
+        "awayTeam": "SF",
+        "homeTeam": "KC",
+        "kickoffEastern": "16:25"
+      },
+      {
+        "eventId": "2026_16_JAX_DAL",
+        "awayTeam": "JAX",
+        "homeTeam": "DAL",
+        "kickoffEastern": "20:20"
+      }
+    ],
+    "scheduledGameCount": 9,
     "lastScheduledDateInFeed": "2027-01-10",
     "policy": "Hourly at five minutes past each hour on scheduled game dates; otherwise daily at 00:05 Eastern.",
     "coverage": "Regular season and postseason only. Does not infer preseason coverage.",
-    "observationId": "da2ed2f7f5544e219075b88936d418f9",
-    "observedAt": "2026-12-23T05:07:52.536985Z"
+    "observationId": "602c02055f1c4e5384987d8398c2eee8",
+    "observedAt": "2026-12-27T19:40:30.976366Z"
   }
 }
