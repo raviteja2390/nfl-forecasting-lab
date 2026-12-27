@@ -1,6 +1,6 @@
 # Archive storage capacity
 
-Compressed working tree: 502,043,866 bytes across 22,032 files.
+Compressed working tree: 502,567,462 bytes across 22,043 files.
 
 Capacity warning at 400,000,000 bytes. Status: warning.
 
