@@ -1,75 +1,27 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-28T04:08:09.966645Z",
-  "lastSuccessAt": "2026-12-28T04:09:04.127490Z",
+  "lastAttemptAt": "2026-12-28T05:08:07.189247Z",
+  "lastSuccessAt": "2026-12-28T05:09:07.240950Z",
   "state": "succeeded",
-  "finishedAt": "2026-12-28T04:09:04.127490Z",
+  "finishedAt": "2026-12-28T05:09:07.240950Z",
   "errors": [],
   "schedule": {
-    "localDate": "2026-12-27",
+    "localDate": "2026-12-28",
     "timeZone": "America/New_York",
     "cadence": "hourly",
     "gamesToday": [
       {
-        "eventId": "2026_16_ARI_NO",
-        "awayTeam": "ARI",
-        "homeTeam": "NO",
-        "kickoffEastern": "13:00"
-      },
-      {
-        "eventId": "2026_16_CAR_PIT",
-        "awayTeam": "CAR",
-        "homeTeam": "PIT",
-        "kickoffEastern": "13:00"
-      },
-      {
-        "eventId": "2026_16_CLE_BAL",
-        "awayTeam": "CLE",
-        "homeTeam": "BAL",
-        "kickoffEastern": "13:00"
-      },
-      {
-        "eventId": "2026_16_LAC_MIA",
-        "awayTeam": "LAC",
-        "homeTeam": "MIA",
-        "kickoffEastern": "13:00"
-      },
-      {
-        "eventId": "2026_16_NE_NYJ",
-        "awayTeam": "NE",
-        "homeTeam": "NYJ",
-        "kickoffEastern": "13:00"
-      },
-      {
-        "eventId": "2026_16_TB_ATL",
-        "awayTeam": "TB",
-        "homeTeam": "ATL",
-        "kickoffEastern": "13:00"
-      },
-      {
-        "eventId": "2026_16_TEN_LV",
-        "awayTeam": "TEN",
-        "homeTeam": "LV",
-        "kickoffEastern": "16:05"
-      },
-      {
-        "eventId": "2026_16_SF_KC",
-        "awayTeam": "SF",
-        "homeTeam": "KC",
-        "kickoffEastern": "16:25"
-      },
-      {
-        "eventId": "2026_16_JAX_DAL",
-        "awayTeam": "JAX",
-        "homeTeam": "DAL",
-        "kickoffEastern": "20:20"
+        "eventId": "2026_16_NYG_DET",
+        "awayTeam": "NYG",
+        "homeTeam": "DET",
+        "kickoffEastern": "20:15"
       }
     ],
-    "scheduledGameCount": 9,
+    "scheduledGameCount": 1,
     "lastScheduledDateInFeed": "2027-01-10",
     "policy": "Hourly at five minutes past each hour on scheduled game dates; otherwise daily at 00:05 Eastern.",
     "coverage": "Regular season and postseason only. Does not infer preseason coverage.",
-    "observationId": "f6617999feac4d899956c258b02360d4",
-    "observedAt": "2026-12-28T04:08:10.093366Z"
+    "observationId": "98a78d9845244ca886480c0fdd1fa211",
+    "observedAt": "2026-12-28T05:08:07.260373Z"
   }
 }
