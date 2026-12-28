@@ -1,20 +1,16 @@
 {
   "study": "postgame-research-v1",
-  "generatedAt": "2026-12-27T14:48:55.875082+00:00",
+  "generatedAt": "2026-12-28T18:12:22.605210+00:00",
   "statsProvenance": {
     "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
-    "observedAt": "2026-12-23T05:08:40.748919Z",
-    "sha256": "74bed36e0600318e48b2f6a4216e6deb900fd6ca4d403c73ae9454792c87e246",
-    "bytes": 6906563
+    "observedAt": "2026-12-28T04:08:58.987217Z",
+    "sha256": "9d05ca21964570cc14f3dccae4cbe6e09b2fedebe7cdf1cdadbd5fa60f5ad9a7",
+    "bytes": 7335092
   },
   "season": 2026,
   "week": 16,
-  "sourceStateCommit": "9312ae909395754eed2559a4b7978039445aee79",
+  "sourceStateCommit": "24873490fed528a9df5128023b6edb562f072fd5",
   "excluded": [
-    {
-      "eventId": "2026_16_HOU_PHI",
-      "reason": "no-verified-final"
-    },
     {
       "eventId": "2026_16_GB_CHI",
       "reason": "no-verified-final"
@@ -76,7 +72,55 @@
       "reason": "no-verified-final"
     }
   ],
-  "resultsAsOf": "2026-12-27T14:48:36.448940Z",
-  "games": [],
+  "resultsAsOf": "2026-12-28T18:12:06.451605Z",
+  "games": [
+    {
+      "eventId": "2026_16_HOU_PHI",
+      "result": {
+        "eventId": "2026_16_HOU_PHI",
+        "homeScore": 13,
+        "awayScore": 17,
+        "finalizedAt": "2026-12-28T18:09:15.323285Z",
+        "timingBasis": "observed-final-in-two-sources",
+        "nflverseObservationId": "38e7331686ce4e168ad11e2b13106048",
+        "espnObservationId": "c40a7a315b4e4eca9bf2e86529ed936a"
+      },
+      "teams": {
+        "HOU": {
+          "rows": 37,
+          "attempts": 28.0,
+          "passing_epa": -1.4632803049833,
+          "passing_interceptions": 0.0,
+          "sacks_suffered": 0.0,
+          "carries": 37.0,
+          "rushing_epa": -2.6220651694078274,
+          "fg_att": 3.0,
+          "fg_made": 1.0,
+          "passing_epa_per_attempt_plus_sack": -0.05226001089226072,
+          "rushing_epa_per_carry": -0.07086662620021156
+        },
+        "PHI": {
+          "rows": 35,
+          "attempts": 26.0,
+          "passing_epa": -10.942467450482,
+          "passing_interceptions": 0.0,
+          "sacks_suffered": 3.0,
+          "carries": 28.0,
+          "rushing_epa": -3.327166733313845,
+          "fg_att": 2.0,
+          "fg_made": 2.0,
+          "passing_epa_per_attempt_plus_sack": -0.3773264638097242,
+          "rushing_epa_per_carry": -0.11882738333263732
+        }
+      },
+      "loser": "PHI",
+      "notes": [
+        "PHI had lower passing EPA than HOU (-10.94 versus -1.46).",
+        "PHI had lower rushing EPA than HOU (-3.33 versus -2.62).",
+        "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
+      ],
+      "availableNoEarlierThan": "2026-12-28T18:09:15.323285Z"
+    }
+  ],
   "status": "descriptive-only; no model evaluated"
 }
