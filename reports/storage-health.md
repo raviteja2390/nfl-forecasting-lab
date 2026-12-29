@@ -1,9 +1,9 @@
 # Archive storage capacity
 
-Compressed working tree: 520,461,274 bytes across 22,330 files.
+Compressed working tree: 520,986,495 bytes across 22,339 files.
 
 Capacity warning at 400,000,000 bytes. Status: warning.
 
-This save wrote 537,447 compressed bytes across 21 new or changed files. The per-save limit is 100,000,000 bytes.
+This save wrote 537,549 compressed bytes across 21 new or changed files. The per-save limit is 100,000,000 bytes.
 
 Totals exclude Git history. Keep all historical evidence and monitor checkout size and runner time.
