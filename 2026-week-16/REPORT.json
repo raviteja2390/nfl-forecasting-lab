@@ -1,6 +1,6 @@
 {
   "study": "postgame-research-v1",
-  "generatedAt": "2026-12-28T18:12:22.605210+00:00",
+  "generatedAt": "2026-12-29T15:58:32.666879+00:00",
   "statsProvenance": {
     "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
     "observedAt": "2026-12-28T04:08:58.987217Z",
@@ -9,7 +9,7 @@
   },
   "season": 2026,
   "week": 16,
-  "sourceStateCommit": "24873490fed528a9df5128023b6edb562f072fd5",
+  "sourceStateCommit": "cc08aa331abbe02cf7cea9ad730cd68971ec899e",
   "excluded": [
     {
       "eventId": "2026_16_GB_CHI",
@@ -69,10 +69,10 @@
     },
     {
       "eventId": "2026_16_NYG_DET",
-      "reason": "no-verified-final"
+      "reason": "stats-snapshot-predates-kickoff"
     }
   ],
-  "resultsAsOf": "2026-12-28T18:12:06.451605Z",
+  "resultsAsOf": "2026-12-29T15:58:06.662644Z",
   "games": [
     {
       "eventId": "2026_16_HOU_PHI",
@@ -80,10 +80,10 @@
         "eventId": "2026_16_HOU_PHI",
         "homeScore": 13,
         "awayScore": 17,
-        "finalizedAt": "2026-12-28T18:09:15.323285Z",
+        "finalizedAt": "2026-12-29T05:08:47.480422Z",
         "timingBasis": "observed-final-in-two-sources",
-        "nflverseObservationId": "38e7331686ce4e168ad11e2b13106048",
-        "espnObservationId": "c40a7a315b4e4eca9bf2e86529ed936a"
+        "nflverseObservationId": "08e405a79d6749179c6a9c69bff2642a",
+        "espnObservationId": "1337060892b94f4a8ca279bc8312fa70"
       },
       "teams": {
         "HOU": {
@@ -119,7 +119,7 @@
         "PHI had lower rushing EPA than HOU (-3.33 versus -2.62).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-28T18:09:15.323285Z"
+      "availableNoEarlierThan": "2026-12-29T05:08:47.480422Z"
     }
   ],
   "status": "descriptive-only; no model evaluated"
