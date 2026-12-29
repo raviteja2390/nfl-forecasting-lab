@@ -1,27 +1,20 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-29T04:08:02.371874Z",
-  "lastSuccessAt": "2026-12-29T04:09:11.191907Z",
+  "lastAttemptAt": "2026-12-29T05:07:56.438988Z",
+  "lastSuccessAt": "2026-12-29T05:08:50.087630Z",
   "state": "succeeded",
-  "finishedAt": "2026-12-29T04:09:11.191907Z",
+  "finishedAt": "2026-12-29T05:08:50.087630Z",
   "errors": [],
   "schedule": {
-    "localDate": "2026-12-28",
+    "localDate": "2026-12-29",
     "timeZone": "America/New_York",
-    "cadence": "hourly",
-    "gamesToday": [
-      {
-        "eventId": "2026_16_NYG_DET",
-        "awayTeam": "NYG",
-        "homeTeam": "DET",
-        "kickoffEastern": "20:15"
-      }
-    ],
-    "scheduledGameCount": 1,
+    "cadence": "daily",
+    "gamesToday": [],
+    "scheduledGameCount": 0,
     "lastScheduledDateInFeed": "2027-01-10",
     "policy": "Hourly at five minutes past each hour on scheduled game dates; otherwise daily at 00:05 Eastern.",
     "coverage": "Regular season and postseason only. Does not infer preseason coverage.",
-    "observationId": "abde515cb86c4325bc11a3af86b28085",
-    "observedAt": "2026-12-29T04:08:02.440926Z"
+    "observationId": "08e405a79d6749179c6a9c69bff2642a",
+    "observedAt": "2026-12-29T05:07:56.502085Z"
   }
 }
