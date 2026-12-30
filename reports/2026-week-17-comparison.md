@@ -2,7 +2,7 @@
 
 2026 NFL Week 17
 
-Updated 2026-12-29T05:08:49.579964Z. 16 scheduled games; 0 have all three forecasts with matching cutoffs and kickoff times.
+Updated 2026-12-30T05:09:14.680914Z. 16 scheduled games; 1 have all three forecasts with matching cutoffs and kickoff times.
 
 All kickoff times Eastern. Probabilities are original issued forecasts, not live updates. Players are included only in the two shadow models; none has established a betting edge. No missing forecast is backfilled. Rounded percentages may not sum to exactly 100%.
 
@@ -10,10 +10,9 @@ Week selection uses the observed NFL season/week, including its Monday games. Be
 
 ## BAL at CIN — Thu Dec 31, 08:15 PM EST
 
-- **Team only (primary):** not issued as of this report.
-- **Player form (shadow):** not issued as of this report.
-- **Player availability (shadow):** not issued as of this report.
-Comparison incomplete or cutoffs differ; do not treat this as a valid three-model paired observation.
+- **Team only (primary):** BAL 26.5% · CIN 73.3% · tie 0.3%. Issued 2026-12-30T05:09:10.268830Z; cutoff 2026-12-30T05:09:08.476504Z.
+- **Player form (shadow):** BAL 23.9% · CIN 75.9% · tie 0.2%. Issued 2026-12-30T05:09:11.015005Z; cutoff 2026-12-30T05:09:08.476504Z.
+- **Player availability (shadow):** BAL 32.8% · CIN 67.0% · tie 0.2%. Issued 2026-12-30T05:09:11.016935Z; cutoff 2026-12-30T05:09:08.476504Z.
 
 ## WAS at JAX — Sat Jan 02, 04:30 PM EST
 
