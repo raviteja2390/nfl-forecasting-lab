@@ -1,15 +1,15 @@
 {
   "study": "postgame-research-v1",
-  "generatedAt": "2026-12-29T15:58:32.666879+00:00",
+  "generatedAt": "2026-12-30T15:34:49.522480+00:00",
   "statsProvenance": {
     "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
-    "observedAt": "2026-12-28T04:08:58.987217Z",
-    "sha256": "9d05ca21964570cc14f3dccae4cbe6e09b2fedebe7cdf1cdadbd5fa60f5ad9a7",
-    "bytes": 7335092
+    "observedAt": "2026-12-30T05:09:05.103529Z",
+    "sha256": "664d5d9ec207ba3a559f07a24935490d92a6bde8d6f6add43a2c265f93a0c243",
+    "bytes": 7397558
   },
   "season": 2026,
   "week": 16,
-  "sourceStateCommit": "cc08aa331abbe02cf7cea9ad730cd68971ec899e",
+  "sourceStateCommit": "c7feadf06a128f9aed67b13da69327a4a2f86ba8",
   "excluded": [
     {
       "eventId": "2026_16_GB_CHI",
@@ -66,13 +66,9 @@
     {
       "eventId": "2026_16_JAX_DAL",
       "reason": "no-verified-final"
-    },
-    {
-      "eventId": "2026_16_NYG_DET",
-      "reason": "stats-snapshot-predates-kickoff"
     }
   ],
-  "resultsAsOf": "2026-12-29T15:58:06.662644Z",
+  "resultsAsOf": "2026-12-30T15:34:29.510119Z",
   "games": [
     {
       "eventId": "2026_16_HOU_PHI",
@@ -80,10 +76,10 @@
         "eventId": "2026_16_HOU_PHI",
         "homeScore": 13,
         "awayScore": 17,
-        "finalizedAt": "2026-12-29T05:08:47.480422Z",
+        "finalizedAt": "2026-12-30T05:09:11.378454Z",
         "timingBasis": "observed-final-in-two-sources",
-        "nflverseObservationId": "08e405a79d6749179c6a9c69bff2642a",
-        "espnObservationId": "1337060892b94f4a8ca279bc8312fa70"
+        "nflverseObservationId": "88bcac6c9b9b4190912dff10b372fa23",
+        "espnObservationId": "ed4635b77fd3449baae9e3e3542b27b5"
       },
       "teams": {
         "HOU": {
@@ -119,7 +115,54 @@
         "PHI had lower rushing EPA than HOU (-3.33 versus -2.62).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-29T05:08:47.480422Z"
+      "availableNoEarlierThan": "2026-12-30T05:09:11.378454Z"
+    },
+    {
+      "eventId": "2026_16_NYG_DET",
+      "result": {
+        "eventId": "2026_16_NYG_DET",
+        "homeScore": 17,
+        "awayScore": 10,
+        "finalizedAt": "2026-12-30T05:09:12.253839Z",
+        "timingBasis": "observed-final-in-two-sources",
+        "nflverseObservationId": "88bcac6c9b9b4190912dff10b372fa23",
+        "espnObservationId": "3152fca946a341e5b0f28c7880f67135"
+      },
+      "teams": {
+        "NYG": {
+          "rows": 36,
+          "attempts": 32.0,
+          "passing_epa": -4.584928484216134,
+          "passing_interceptions": 0.0,
+          "sacks_suffered": 2.0,
+          "carries": 20.0,
+          "rushing_epa": -5.696686551129241,
+          "fg_att": 2.0,
+          "fg_made": 1.0,
+          "passing_epa_per_attempt_plus_sack": -0.13485083777106277,
+          "rushing_epa_per_carry": -0.28483432755646204
+        },
+        "DET": {
+          "rows": 32,
+          "attempts": 32.0,
+          "passing_epa": 2.1823669785737,
+          "passing_interceptions": 0.0,
+          "sacks_suffered": 3.0,
+          "carries": 30.0,
+          "rushing_epa": -5.829877070275658,
+          "fg_att": 2.0,
+          "fg_made": 1.0,
+          "passing_epa_per_attempt_plus_sack": 0.062353342244962855,
+          "rushing_epa_per_carry": -0.19432923567585528
+        }
+      },
+      "loser": "NYG",
+      "notes": [
+        "NYG had lower passing EPA than DET (-4.58 versus 2.18).",
+        "NYG had higher rushing EPA than DET (-5.70 versus -5.83).",
+        "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
+      ],
+      "availableNoEarlierThan": "2026-12-30T05:09:12.253839Z"
     }
   ],
   "status": "descriptive-only; no model evaluated"

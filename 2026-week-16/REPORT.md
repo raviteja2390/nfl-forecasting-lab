@@ -1,6 +1,6 @@
 # 2026 Week 16 postgame analysis — descriptive only
 
-Statistics observed: 2026-12-28T04:08:58.987217Z. Results snapshot: 2026-12-29T15:58:06.662644Z.
+Statistics observed: 2026-12-30T05:09:05.103529Z. Results snapshot: 2026-12-30T15:34:29.510119Z.
 
 Source: nflverse contributors; existing archived player-stat feed. No new source, training or live model change.
 
@@ -23,9 +23,26 @@ These are statistical differences associated with the final result, not proven c
 - PHI had lower rushing EPA than HOU (-3.33 versus -2.62).
 - The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree.
 
+## NYG 10 — DET 17
+
+| Measure | NYG | DET |
+|---|---:|---:|
+| Passing EPA | -4.58 | 2.18 |
+| Passing EPA / (attempts + sacks) | -0.135 | 0.062 |
+| Rushing EPA | -5.70 | -5.83 |
+| Rushing EPA / carry | -0.285 | -0.194 |
+| Interceptions thrown | 0 | 0 |
+| Sacks suffered | 2 | 3 |
+| Field goals made | 1 | 1 |
+| Field goals attempted | 2 | 2 |
+
+- NYG had lower passing EPA than DET (-4.58 versus 2.18).
+- NYG had higher rushing EPA than DET (-5.70 versus -5.83).
+- The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree.
+
 ## Coverage and next test
 
-1 games have both a verified result and team player-stat rows. Other scheduled games are excluded, not treated as zero-stat games.
+2 games have both a verified result and team player-stat rows. Other scheduled games are excluded, not treated as zero-stat games.
 
 Passing EPA is aggregated only from passing records; receiving EPA is excluded to avoid counting the same passing plays twice. The passing denominator is attempts plus sacks, not all dropbacks (scrambles excluded from that denominator). Rushing totals can include kneels and scrambles. A missing kicker row is unknown, not proof of zero attempts. Player sums are not an exhaustive team play-by-play accounting.
 
