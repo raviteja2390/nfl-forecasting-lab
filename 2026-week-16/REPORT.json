@@ -1,6 +1,6 @@
 {
   "study": "postgame-research-v1",
-  "generatedAt": "2026-12-30T15:34:49.522480+00:00",
+  "generatedAt": "2026-12-31T15:46:34.952231+00:00",
   "statsProvenance": {
     "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
     "observedAt": "2026-12-30T05:09:05.103529Z",
@@ -9,7 +9,7 @@
   },
   "season": 2026,
   "week": 16,
-  "sourceStateCommit": "c7feadf06a128f9aed67b13da69327a4a2f86ba8",
+  "sourceStateCommit": "02efc5eb1f7bb0dc93f7ff803bd357f146218847",
   "excluded": [
     {
       "eventId": "2026_16_GB_CHI",
@@ -68,7 +68,7 @@
       "reason": "no-verified-final"
     }
   ],
-  "resultsAsOf": "2026-12-30T15:34:29.510119Z",
+  "resultsAsOf": "2026-12-31T15:46:18.756525Z",
   "games": [
     {
       "eventId": "2026_16_HOU_PHI",
@@ -123,10 +123,10 @@
         "eventId": "2026_16_NYG_DET",
         "homeScore": 17,
         "awayScore": 10,
-        "finalizedAt": "2026-12-30T05:09:12.253839Z",
+        "finalizedAt": "2026-12-31T15:09:00.774326Z",
         "timingBasis": "observed-final-in-two-sources",
-        "nflverseObservationId": "88bcac6c9b9b4190912dff10b372fa23",
-        "espnObservationId": "3152fca946a341e5b0f28c7880f67135"
+        "nflverseObservationId": "f6bf87e398194db78e89a6bd0036a4b5",
+        "espnObservationId": "19860b14e92e4b29af7c9b74a11a53f3"
       },
       "teams": {
         "NYG": {
@@ -162,7 +162,7 @@
         "NYG had higher rushing EPA than DET (-5.70 versus -5.83).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-30T05:09:12.253839Z"
+      "availableNoEarlierThan": "2026-12-31T15:09:00.774326Z"
     }
   ],
   "status": "descriptive-only; no model evaluated"
