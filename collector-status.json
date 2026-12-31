@@ -1,20 +1,27 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-30T05:08:07.014386Z",
-  "lastSuccessAt": "2026-12-30T05:09:15.546263Z",
+  "lastAttemptAt": "2026-12-31T05:08:08.692628Z",
+  "lastSuccessAt": "2026-12-31T05:08:57.867610Z",
   "state": "succeeded",
-  "finishedAt": "2026-12-30T05:09:15.546263Z",
+  "finishedAt": "2026-12-31T05:08:57.867610Z",
   "errors": [],
   "schedule": {
-    "localDate": "2026-12-30",
+    "localDate": "2026-12-31",
     "timeZone": "America/New_York",
-    "cadence": "daily",
-    "gamesToday": [],
-    "scheduledGameCount": 0,
+    "cadence": "hourly",
+    "gamesToday": [
+      {
+        "eventId": "2026_17_BAL_CIN",
+        "awayTeam": "BAL",
+        "homeTeam": "CIN",
+        "kickoffEastern": "20:15"
+      }
+    ],
+    "scheduledGameCount": 1,
     "lastScheduledDateInFeed": "2027-01-10",
     "policy": "Hourly at five minutes past each hour on scheduled game dates; otherwise daily at 00:05 Eastern.",
     "coverage": "Regular season and postseason only. Does not infer preseason coverage.",
-    "observationId": "88bcac6c9b9b4190912dff10b372fa23",
-    "observedAt": "2026-12-30T05:08:07.135162Z"
+    "observationId": "84d1dc5148374391a892b31701f73239",
+    "observedAt": "2026-12-31T05:08:08.752416Z"
   }
 }
