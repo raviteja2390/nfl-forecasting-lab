@@ -1,17 +1,17 @@
 {
   "study": "postgame-research-v1",
-  "generatedAt": "2026-12-31T15:46:34.761605+00:00",
+  "generatedAt": "2027-01-01T16:05:29.744512+00:00",
   "statsProvenance": {
     "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
-    "observedAt": "2026-12-30T05:09:05.103529Z",
-    "sha256": "664d5d9ec207ba3a559f07a24935490d92a6bde8d6f6add43a2c265f93a0c243",
-    "bytes": 7397558
+    "observedAt": "2027-01-01T05:09:04.265473Z",
+    "sha256": "e663ce535d3360b55f439b44ba035fadc3ffefc24a7ae0450063d209a4b1cd1f",
+    "bytes": 7399707
   },
   "season": 2026,
   "week": 15,
-  "sourceStateCommit": "02efc5eb1f7bb0dc93f7ff803bd357f146218847",
+  "sourceStateCommit": "b180b02df0f919f47b97a3a75034bcb58264de26",
   "excluded": [],
-  "resultsAsOf": "2026-12-31T15:46:18.756525Z",
+  "resultsAsOf": "2027-01-01T16:05:09.615280Z",
   "games": [
     {
       "eventId": "2026_15_SF_LAC",
@@ -58,7 +58,7 @@
         "LAC had lower rushing EPA than SF (-4.55 versus -1.44).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-30T05:09:05.103529Z"
+      "availableNoEarlierThan": "2027-01-01T05:09:04.265473Z"
     },
     {
       "eventId": "2026_15_SEA_PHI",
@@ -105,7 +105,7 @@
         "PHI had lower rushing EPA than SEA (-0.33 versus 2.06).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-30T05:09:05.103529Z"
+      "availableNoEarlierThan": "2027-01-01T05:09:04.265473Z"
     },
     {
       "eventId": "2026_15_CHI_BUF",
@@ -122,18 +122,18 @@
         "CHI": {
           "rows": 34,
           "attempts": 36.0,
-          "passing_epa": 9.17182702681196,
+          "passing_epa": 9.17229924474335,
           "passing_interceptions": 0.0,
           "sacks_suffered": 5.0,
           "carries": 23.0,
-          "rushing_epa": 5.874280950138235,
+          "rushing_epa": 5.8742809501382345,
           "fg_att": 1.0,
           "fg_made": 0.0,
-          "passing_epa_per_attempt_plus_sack": 0.22370309821492584,
-          "rushing_epa_per_carry": 0.25540351957122764
+          "passing_epa_per_attempt_plus_sack": 0.22371461572544757,
+          "rushing_epa_per_carry": 0.2554035195712276
         },
         "BUF": {
-          "rows": 35,
+          "rows": 36,
           "attempts": 28.0,
           "passing_epa": 12.4512308281101,
           "passing_interceptions": 1.0,
@@ -152,7 +152,7 @@
         "CHI had higher rushing EPA than BUF (5.87 versus 3.42).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-30T05:09:05.103529Z"
+      "availableNoEarlierThan": "2027-01-01T05:09:04.265473Z"
     },
     {
       "eventId": "2026_15_ATL_WAS",
@@ -199,7 +199,7 @@
         "WAS had lower rushing EPA than ATL (-7.27 versus -4.98).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-30T05:09:05.103529Z"
+      "availableNoEarlierThan": "2027-01-01T05:09:04.265473Z"
     },
     {
       "eventId": "2026_15_BAL_PIT",
@@ -242,7 +242,7 @@
       },
       "loser": null,
       "notes": [],
-      "availableNoEarlierThan": "2026-12-30T05:09:05.103529Z"
+      "availableNoEarlierThan": "2027-01-01T05:09:04.265473Z"
     },
     {
       "eventId": "2026_15_CIN_CAR",
@@ -289,7 +289,7 @@
         "CIN had lower rushing EPA than CAR (2.18 versus 4.28).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-30T05:09:05.103529Z"
+      "availableNoEarlierThan": "2027-01-01T05:09:04.265473Z"
     },
     {
       "eventId": "2026_15_CLE_NYG",
@@ -319,14 +319,14 @@
         "NYG": {
           "rows": 31,
           "attempts": 18.0,
-          "passing_epa": 7.99872948969094,
+          "passing_epa": 7.99951223996409,
           "passing_interceptions": 0.0,
           "sacks_suffered": 1.0,
           "carries": 38.0,
           "rushing_epa": -1.1987385574407807,
           "fg_att": 1.0,
           "fg_made": 0.0,
-          "passing_epa_per_attempt_plus_sack": 0.4209857626153126,
+          "passing_epa_per_attempt_plus_sack": 0.42102695999810996,
           "rushing_epa_per_carry": -0.031545751511599496
         }
       },
@@ -336,7 +336,7 @@
         "CLE had lower rushing EPA than NYG (-2.93 versus -1.20).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-30T05:09:05.103529Z"
+      "availableNoEarlierThan": "2027-01-01T05:09:04.265473Z"
     },
     {
       "eventId": "2026_15_IND_TEN",
@@ -383,7 +383,7 @@
         "IND had higher rushing EPA than TEN (1.19 versus 0.17).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-30T05:09:05.103529Z"
+      "availableNoEarlierThan": "2027-01-01T05:09:04.265473Z"
     },
     {
       "eventId": "2026_15_JAX_HOU",
@@ -430,7 +430,7 @@
         "HOU had lower rushing EPA than JAX (-5.95 versus -2.34).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-30T05:09:05.103529Z"
+      "availableNoEarlierThan": "2027-01-01T05:09:04.265473Z"
     },
     {
       "eventId": "2026_15_MIA_GB",
@@ -477,7 +477,7 @@
         "MIA had lower rushing EPA than GB (-1.94 versus 2.75).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-30T05:09:05.103529Z"
+      "availableNoEarlierThan": "2027-01-01T05:09:04.265473Z"
     },
     {
       "eventId": "2026_15_NO_TB",
@@ -524,7 +524,7 @@
         "TB had higher rushing EPA than NO (6.36 versus 4.24).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-30T05:09:05.103529Z"
+      "availableNoEarlierThan": "2027-01-01T05:09:04.265473Z"
     },
     {
       "eventId": "2026_15_NYJ_ARI",
@@ -541,15 +541,15 @@
         "NYJ": {
           "rows": 37,
           "attempts": 25.0,
-          "passing_epa": 11.811537233575521,
+          "passing_epa": 11.81617945780226,
           "passing_interceptions": 1.0,
           "sacks_suffered": 2.0,
           "carries": 40.0,
-          "rushing_epa": -8.51208948968889,
+          "rushing_epa": -8.51673171391563,
           "fg_att": 2.0,
           "fg_made": 2.0,
-          "passing_epa_per_attempt_plus_sack": 0.4374643419842786,
-          "rushing_epa_per_carry": -0.21280223724222225
+          "passing_epa_per_attempt_plus_sack": 0.43763627621489853,
+          "rushing_epa_per_carry": -0.21291829284789077
         },
         "ARI": {
           "rows": 40,
@@ -558,20 +558,20 @@
           "passing_interceptions": 2.0,
           "sacks_suffered": 2.0,
           "carries": 24.0,
-          "rushing_epa": -9.433360448852357,
+          "rushing_epa": -9.433270314588503,
           "fg_att": 1.0,
           "fg_made": 0.0,
           "passing_epa_per_attempt_plus_sack": -0.04338813420623025,
-          "rushing_epa_per_carry": -0.3930566853688482
+          "rushing_epa_per_carry": -0.39305292977452094
         }
       },
       "loser": "ARI",
       "notes": [
-        "ARI had lower passing EPA than NYJ (-1.82 versus 11.81).",
-        "ARI had lower rushing EPA than NYJ (-9.43 versus -8.51).",
+        "ARI had lower passing EPA than NYJ (-1.82 versus 11.82).",
+        "ARI had lower rushing EPA than NYJ (-9.43 versus -8.52).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-30T05:09:05.103529Z"
+      "availableNoEarlierThan": "2027-01-01T05:09:04.265473Z"
     },
     {
       "eventId": "2026_15_DAL_LA",
@@ -618,7 +618,7 @@
         "DAL had higher rushing EPA than LAR (8.25 versus 3.59).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-30T05:09:05.103529Z"
+      "availableNoEarlierThan": "2027-01-01T05:09:04.265473Z"
     },
     {
       "eventId": "2026_15_DEN_LV",
@@ -635,15 +635,15 @@
         "DEN": {
           "rows": 35,
           "attempts": 42.0,
-          "passing_epa": 7.33534535310516,
+          "passing_epa": 7.33513538097926,
           "passing_interceptions": 2.0,
           "sacks_suffered": 0.0,
           "carries": 21.0,
-          "rushing_epa": -0.627174171998028,
+          "rushing_epa": -0.6269641998721381,
           "fg_att": 1.0,
           "fg_made": 1.0,
-          "passing_epa_per_attempt_plus_sack": 0.17465107983583714,
-          "rushing_epa_per_carry": -0.02986543676181086
+          "passing_epa_per_attempt_plus_sack": 0.1746460804995062,
+          "rushing_epa_per_carry": -0.029855438089149436
         },
         "LV": {
           "rows": 33,
@@ -665,7 +665,7 @@
         "LV had higher rushing EPA than DEN (4.26 versus -0.63).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-30T05:09:05.103529Z"
+      "availableNoEarlierThan": "2027-01-01T05:09:04.265473Z"
     },
     {
       "eventId": "2026_15_DET_MIN",
@@ -712,7 +712,7 @@
         "MIN had higher rushing EPA than DET (0.64 versus -1.80).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-30T05:09:05.103529Z"
+      "availableNoEarlierThan": "2027-01-01T05:09:04.265473Z"
     },
     {
       "eventId": "2026_15_NE_KC",
@@ -727,7 +727,7 @@
       },
       "teams": {
         "NE": {
-          "rows": 34,
+          "rows": 35,
           "attempts": 36.0,
           "passing_epa": 8.81869801989561,
           "passing_interceptions": 0.0,
@@ -759,7 +759,7 @@
         "KC had higher rushing EPA than NE (4.96 versus -6.88).",
         "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
       ],
-      "availableNoEarlierThan": "2026-12-30T05:09:05.103529Z"
+      "availableNoEarlierThan": "2027-01-01T05:09:04.265473Z"
     }
   ],
   "status": "descriptive-only; no model evaluated"

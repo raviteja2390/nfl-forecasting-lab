@@ -1,6 +1,6 @@
 # 2026 Week 15 postgame analysis — descriptive only
 
-Statistics observed: 2026-12-30T05:09:05.103529Z. Results snapshot: 2026-12-31T15:46:18.756525Z.
+Statistics observed: 2027-01-01T05:09:04.265473Z. Results snapshot: 2027-01-01T16:05:09.615280Z.
 
 Source: nflverse contributors; existing archived player-stat feed. No new source, training or live model change.
 
@@ -194,17 +194,17 @@ These are statistical differences associated with the final result, not proven c
 
 | Measure | NYJ | ARI |
 |---|---:|---:|
-| Passing EPA | 11.81 | -1.82 |
-| Passing EPA / (attempts + sacks) | 0.437 | -0.043 |
-| Rushing EPA | -8.51 | -9.43 |
+| Passing EPA | 11.82 | -1.82 |
+| Passing EPA / (attempts + sacks) | 0.438 | -0.043 |
+| Rushing EPA | -8.52 | -9.43 |
 | Rushing EPA / carry | -0.213 | -0.393 |
 | Interceptions thrown | 1 | 2 |
 | Sacks suffered | 2 | 2 |
 | Field goals made | 2 | 0 |
 | Field goals attempted | 2 | 1 |
 
-- ARI had lower passing EPA than NYJ (-1.82 versus 11.81).
-- ARI had lower rushing EPA than NYJ (-9.43 versus -8.51).
+- ARI had lower passing EPA than NYJ (-1.82 versus 11.82).
+- ARI had lower rushing EPA than NYJ (-9.43 versus -8.52).
 - The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree.
 
 ## DAL 23 — LAR 30

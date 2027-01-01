@@ -1,6 +1,6 @@
 # 2026 Week 8 postgame analysis — descriptive only
 
-Statistics observed: 2026-12-30T05:09:05.103529Z. Results snapshot: 2026-12-31T15:46:18.756525Z.
+Statistics observed: 2027-01-01T05:09:04.265473Z. Results snapshot: 2027-01-01T16:05:09.615280Z.
 
 Source: nflverse contributors; existing archived player-stat feed. No new source, training or live model change.
 
@@ -146,7 +146,7 @@ These are statistical differences associated with the final result, not proven c
 
 | Measure | TEN | CIN |
 |---|---:|---:|
-| Passing EPA | 6.39 | 14.70 |
+| Passing EPA | 6.39 | 14.67 |
 | Passing EPA / (attempts + sacks) | 0.152 | 0.288 |
 | Rushing EPA | 3.52 | -4.27 |
 | Rushing EPA / carry | 0.126 | -0.225 |
@@ -155,7 +155,7 @@ These are statistical differences associated with the final result, not proven c
 | Field goals made | 2 | unknown |
 | Field goals attempted | 2 | unknown |
 
-- TEN had lower passing EPA than CIN (6.39 versus 14.70).
+- TEN had lower passing EPA than CIN (6.39 versus 14.67).
 - TEN had higher rushing EPA than CIN (3.52 versus -4.27).
 - The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree.
 

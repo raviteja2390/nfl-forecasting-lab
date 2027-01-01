@@ -1,6 +1,6 @@
 # 2026 Week 11 postgame analysis — descriptive only
 
-Statistics observed: 2026-12-30T05:09:05.103529Z. Results snapshot: 2026-12-31T15:46:18.756525Z.
+Statistics observed: 2027-01-01T05:09:04.265473Z. Results snapshot: 2027-01-01T16:05:09.615280Z.
 
 Source: nflverse contributors; existing archived player-stat feed. No new source, training or live model change.
 
@@ -180,7 +180,7 @@ These are statistical differences associated with the final result, not proven c
 
 | Measure | CIN | WAS |
 |---|---:|---:|
-| Passing EPA | 8.17 | 0.90 |
+| Passing EPA | 8.16 | 0.90 |
 | Passing EPA / (attempts + sacks) | 0.190 | 0.024 |
 | Rushing EPA | -6.05 | 2.97 |
 | Rushing EPA / carry | -0.432 | 0.114 |
@@ -189,7 +189,7 @@ These are statistical differences associated with the final result, not proven c
 | Field goals made | 2 | 5 |
 | Field goals attempted | 2 | 5 |
 
-- CIN had higher passing EPA than WAS (8.17 versus 0.90).
+- CIN had higher passing EPA than WAS (8.16 versus 0.90).
 - CIN had lower rushing EPA than WAS (-6.05 versus 2.97).
 - The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree.
 

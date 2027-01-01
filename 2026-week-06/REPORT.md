@@ -1,6 +1,6 @@
 # 2026 Week 6 postgame analysis — descriptive only
 
-Statistics observed: 2026-12-30T05:09:05.103529Z. Results snapshot: 2026-12-31T15:46:18.756525Z.
+Statistics observed: 2027-01-01T05:09:04.265473Z. Results snapshot: 2027-01-01T16:05:09.615280Z.
 
 Source: nflverse contributors; existing archived player-stat feed. No new source, training or live model change.
 
@@ -199,7 +199,7 @@ These are statistical differences associated with the final result, not proven c
 |---|---:|---:|
 | Passing EPA | -11.48 | 1.71 |
 | Passing EPA / (attempts + sacks) | -0.280 | 0.057 |
-| Rushing EPA | -2.10 | 2.10 |
+| Rushing EPA | -2.09 | 2.10 |
 | Rushing EPA / carry | -0.095 | 0.078 |
 | Interceptions thrown | 1 | 1 |
 | Sacks suffered | 4 | 0 |
@@ -207,7 +207,7 @@ These are statistical differences associated with the final result, not proven c
 | Field goals attempted | 2 | 4 |
 
 - LAC had lower passing EPA than KC (-11.48 versus 1.71).
-- LAC had lower rushing EPA than KC (-2.10 versus 2.10).
+- LAC had lower rushing EPA than KC (-2.09 versus 2.10).
 - The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree.
 
 ## DAL 13 — GB 23

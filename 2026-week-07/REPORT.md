@@ -1,6 +1,6 @@
 # 2026 Week 7 postgame analysis — descriptive only
 
-Statistics observed: 2026-12-30T05:09:05.103529Z. Results snapshot: 2026-12-31T15:46:18.756525Z.
+Statistics observed: 2027-01-01T05:09:04.265473Z. Results snapshot: 2027-01-01T16:05:09.615280Z.
 
 Source: nflverse contributors; existing archived player-stat feed. No new source, training or live model change.
 
@@ -183,7 +183,7 @@ These are statistical differences associated with the final result, not proven c
 | Passing EPA | 5.38 | 8.10 |
 | Passing EPA / (attempts + sacks) | 0.117 | 0.245 |
 | Rushing EPA | -2.95 | -11.04 |
-| Rushing EPA / carry | -0.155 | -0.335 |
+| Rushing EPA / carry | -0.155 | -0.334 |
 | Interceptions thrown | 1 | 0 |
 | Sacks suffered | 1 | 1 |
 | Field goals made | 1 | 2 |

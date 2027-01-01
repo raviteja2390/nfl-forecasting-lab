@@ -1,6 +1,6 @@
 # 2026 Week 4 postgame analysis — descriptive only
 
-Statistics observed: 2026-12-30T05:09:05.103529Z. Results snapshot: 2026-12-31T15:46:18.756525Z.
+Statistics observed: 2027-01-01T05:09:04.265473Z. Results snapshot: 2027-01-01T16:05:09.615280Z.
 
 Source: nflverse contributors; existing archived player-stat feed. No new source, training or live model change.
 
@@ -148,7 +148,7 @@ These are statistical differences associated with the final result, not proven c
 |---|---:|---:|
 | Passing EPA | -4.31 | 6.85 |
 | Passing EPA / (attempts + sacks) | -0.240 | 0.196 |
-| Rushing EPA | 0.66 | -5.67 |
+| Rushing EPA | 0.66 | -5.68 |
 | Rushing EPA / carry | 0.047 | -0.105 |
 | Interceptions thrown | 0 | 1 |
 | Sacks suffered | 3 | 1 |
@@ -156,7 +156,7 @@ These are statistical differences associated with the final result, not proven c
 | Field goals attempted | 2 | 3 |
 
 - NYJ had lower passing EPA than CHI (-4.31 versus 6.85).
-- NYJ had higher rushing EPA than CHI (0.66 versus -5.67).
+- NYJ had higher rushing EPA than CHI (0.66 versus -5.68).
 - The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree.
 
 ## TEN 18 — BAL 24
