@@ -2,7 +2,7 @@
 
 2026 NFL Week 17
 
-Updated 2027-01-01T04:08:56.953276Z. 16 scheduled games; 1 have all three forecasts with matching cutoffs and kickoff times.
+Updated 2027-01-01T05:09:18.102827Z. 16 scheduled games; 3 have all three forecasts with matching cutoffs and kickoff times.
 
 All kickoff times Eastern. Probabilities are original issued forecasts, not live updates. Players are included only in the two shadow models; none has established a betting edge. No missing forecast is backfilled. Rounded percentages may not sum to exactly 100%.
 
@@ -16,17 +16,15 @@ Week selection uses the observed NFL season/week, including its Monday games. Be
 
 ## WAS at JAX — Sat Jan 02, 04:30 PM EST
 
-- **Team only (primary):** not issued as of this report.
-- **Player form (shadow):** not issued as of this report.
-- **Player availability (shadow):** not issued as of this report.
-Comparison incomplete or cutoffs differ; do not treat this as a valid three-model paired observation.
+- **Team only (primary):** WAS 31.2% · JAX 68.4% · tie 0.4%. Issued 2027-01-01T05:09:10.142843Z; cutoff 2027-01-01T05:09:08.384931Z.
+- **Player form (shadow):** WAS 38.9% · JAX 60.7% · tie 0.4%. Issued 2027-01-01T05:09:10.917245Z; cutoff 2027-01-01T05:09:08.384931Z.
+- **Player availability (shadow):** WAS 40.0% · JAX 59.6% · tie 0.4%. Issued 2027-01-01T05:09:10.919632Z; cutoff 2027-01-01T05:09:08.384931Z.
 
 ## KC at LAC — Sat Jan 02, 08:00 PM EST
 
-- **Team only (primary):** not issued as of this report.
-- **Player form (shadow):** not issued as of this report.
-- **Player availability (shadow):** not issued as of this report.
-Comparison incomplete or cutoffs differ; do not treat this as a valid three-model paired observation.
+- **Team only (primary):** KC 57.6% · LAC 41.9% · tie 0.5%. Issued 2027-01-01T05:09:13.699011Z; cutoff 2027-01-01T05:09:12.054235Z.
+- **Player form (shadow):** KC 56.9% · LAC 42.6% · tie 0.5%. Issued 2027-01-01T05:09:14.465441Z; cutoff 2027-01-01T05:09:12.054235Z.
+- **Player availability (shadow):** KC 58.4% · LAC 41.0% · tie 0.5%. Issued 2027-01-01T05:09:14.467908Z; cutoff 2027-01-01T05:09:12.054235Z.
 
 ## BUF at MIA — Sun Jan 03, 01:00 PM EST
 

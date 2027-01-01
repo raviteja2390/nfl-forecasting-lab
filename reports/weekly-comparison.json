@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T04:08:56.953276Z",
+  "generatedAt": "2027-01-01T05:09:18.102827Z",
   "season": 2026,
   "week": 17,
   "scheduledGames": 16,
-  "fullyPairedGames": 1,
+  "fullyPairedGames": 3,
   "games": [
     {
       "eventId": "2026_17_BAL_CIN",
@@ -58,16 +58,43 @@
       "scheduledKickoff": "2027-01-02T21:30:00Z",
       "models": {
         "outcome-logit-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.6841316479470706,
+            "awayWin": 0.31231464330575515,
+            "tie": 0.0035537087471743303
+          },
+          "generatedAt": "2027-01-01T05:09:10.142843Z",
+          "featureCutoffAt": "2027-01-01T05:09:08.384931Z",
+          "kickoffAt": "2027-01-02T21:30:00Z",
+          "modelSha256": "c67dd15b7f6c45db1f62d386783f9158b3994675240bb63b83aa10a0a50c34f0"
         },
         "player-form-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.6068069345498006,
+            "awayWin": 0.3890452108761927,
+            "tie": 0.004147854574006682
+          },
+          "generatedAt": "2027-01-01T05:09:10.917245Z",
+          "featureCutoffAt": "2027-01-01T05:09:08.384931Z",
+          "kickoffAt": "2027-01-02T21:30:00Z",
+          "modelSha256": "da7dd9e9849f33e6a2e585763bf46ba30a274d6e77856fdccb337aa639b174da"
         },
         "player-availability-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.5959909506289367,
+            "awayWin": 0.3996842507466504,
+            "tie": 0.004324798624412757
+          },
+          "generatedAt": "2027-01-01T05:09:10.919632Z",
+          "featureCutoffAt": "2027-01-01T05:09:08.384931Z",
+          "kickoffAt": "2027-01-02T21:30:00Z",
+          "modelSha256": "b88831b3ab010fc416b269f1bbc1cc5e42757e234737e59332325bc9646a4a84"
         }
       },
-      "paired": false,
+      "paired": true,
       "scheduleChanged": false
     },
     {
@@ -77,16 +104,43 @@
       "scheduledKickoff": "2027-01-03T01:00:00Z",
       "models": {
         "outcome-logit-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.41924593815879896,
+            "awayWin": 0.5761102165082229,
+            "tie": 0.0046438453329781335
+          },
+          "generatedAt": "2027-01-01T05:09:13.699011Z",
+          "featureCutoffAt": "2027-01-01T05:09:12.054235Z",
+          "kickoffAt": "2027-01-03T01:00:00Z",
+          "modelSha256": "c67dd15b7f6c45db1f62d386783f9158b3994675240bb63b83aa10a0a50c34f0"
         },
         "player-form-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.42629073439349663,
+            "awayWin": 0.5685448868305615,
+            "tie": 0.005164378775941898
+          },
+          "generatedAt": "2027-01-01T05:09:14.465441Z",
+          "featureCutoffAt": "2027-01-01T05:09:12.054235Z",
+          "kickoffAt": "2027-01-03T01:00:00Z",
+          "modelSha256": "da7dd9e9849f33e6a2e585763bf46ba30a274d6e77856fdccb337aa639b174da"
         },
         "player-availability-v1": {
-          "status": "not-issued"
+          "status": "issued",
+          "probabilities": {
+            "homeWin": 0.41047402591558146,
+            "awayWin": 0.5841727073202693,
+            "tie": 0.00535326676414925
+          },
+          "generatedAt": "2027-01-01T05:09:14.467908Z",
+          "featureCutoffAt": "2027-01-01T05:09:12.054235Z",
+          "kickoffAt": "2027-01-03T01:00:00Z",
+          "modelSha256": "b88831b3ab010fc416b269f1bbc1cc5e42757e234737e59332325bc9646a4a84"
         }
       },
-      "paired": false,
+      "paired": true,
       "scheduleChanged": false
     },
     {
