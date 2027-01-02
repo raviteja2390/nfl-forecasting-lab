@@ -2,7 +2,7 @@
 
 2026 NFL Week 17
 
-Updated 2027-01-02T11:09:20.021291Z. 16 scheduled games; 15 have all three forecasts with matching cutoffs and kickoff times.
+Updated 2027-01-02T12:09:42.374097Z. 16 scheduled games; 15 have all three forecasts with matching cutoffs and kickoff times.
 
 All kickoff times Eastern. Probabilities are original issued forecasts, not live updates. Players are included only in the two shadow models; none has established a betting edge. No missing forecast is backfilled. Rounded percentages may not sum to exactly 100%.
 
