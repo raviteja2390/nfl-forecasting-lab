@@ -1,20 +1,33 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2027-01-01T05:07:55.098720Z",
-  "lastSuccessAt": "2027-01-01T05:09:18.915004Z",
+  "lastAttemptAt": "2027-01-02T05:07:59.813227Z",
+  "lastSuccessAt": "2027-01-02T05:09:25.321395Z",
   "state": "succeeded",
-  "finishedAt": "2027-01-01T05:09:18.915004Z",
+  "finishedAt": "2027-01-02T05:09:25.321395Z",
   "errors": [],
   "schedule": {
-    "localDate": "2027-01-01",
+    "localDate": "2027-01-02",
     "timeZone": "America/New_York",
-    "cadence": "daily",
-    "gamesToday": [],
-    "scheduledGameCount": 0,
+    "cadence": "hourly",
+    "gamesToday": [
+      {
+        "eventId": "2026_17_WAS_JAX",
+        "awayTeam": "WAS",
+        "homeTeam": "JAX",
+        "kickoffEastern": "16:30"
+      },
+      {
+        "eventId": "2026_17_KC_LAC",
+        "awayTeam": "KC",
+        "homeTeam": "LAC",
+        "kickoffEastern": "20:00"
+      }
+    ],
+    "scheduledGameCount": 2,
     "lastScheduledDateInFeed": "2027-01-10",
     "policy": "Hourly at five minutes past each hour on scheduled game dates; otherwise daily at 00:05 Eastern.",
     "coverage": "Regular season and postseason only. Does not infer preseason coverage.",
-    "observationId": "21542cbd6fc44993a47d3963687ad659",
-    "observedAt": "2027-01-01T05:07:55.184182Z"
+    "observationId": "ca21294e365043f98181b4942d5556bb",
+    "observedAt": "2027-01-02T05:07:59.906943Z"
   }
 }
