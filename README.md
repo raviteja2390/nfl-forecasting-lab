@@ -1,6 +1,6 @@
 # NFL postgame research reports
 
-Generated 2027-01-01T16:05:09.615280Z. Source forecast-state commit: `b180b02df0f919f47b97a3a75034bcb58264de26`.
+Generated 2027-01-02T14:49:15.594632Z. Source forecast-state commit: `4e0887c3fd798eaa8030a9fede15642dac9aa2bc`.
 
 Descriptive statistics only; no model training, causal claims or changes to frozen forecasts. Raw inputs remain in their existing stores; this branch contains derived reports only.
 
@@ -22,4 +22,4 @@ Report generation uses the latest available archived statistics, which can still
 - [2026-week-14](2026-week-14/REPORT.md): 15 games analyzed; 0 withheld before statistical coverage checks.
 - [2026-week-15](2026-week-15/REPORT.md): 16 games analyzed; 0 withheld before statistical coverage checks.
 - [2026-week-16](2026-week-16/REPORT.md): 2 games analyzed; 14 withheld before statistical coverage checks.
-- [2026-week-17](2026-week-17/REPORT.md): 0 games analyzed; 15 withheld before statistical coverage checks.
+- [2026-week-17](2026-week-17/REPORT.md): 1 games analyzed; 15 withheld before statistical coverage checks.

@@ -1,15 +1,15 @@
 {
   "study": "postgame-research-v1",
-  "generatedAt": "2027-01-01T16:05:30.187254+00:00",
+  "generatedAt": "2027-01-02T14:49:36.674442+00:00",
   "statsProvenance": {
     "sourceUrl": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
-    "observedAt": "2027-01-01T05:09:04.265473Z",
-    "sha256": "e663ce535d3360b55f439b44ba035fadc3ffefc24a7ae0450063d209a4b1cd1f",
-    "bytes": 7399707
+    "observedAt": "2027-01-02T14:08:37.299873Z",
+    "sha256": "bf0ab5ce1fe825eb734af88d9bf0b1f35abde4d0c274da2c7997dfdbf4d70689",
+    "bytes": 7428890
   },
   "season": 2026,
   "week": 17,
-  "sourceStateCommit": "b180b02df0f919f47b97a3a75034bcb58264de26",
+  "sourceStateCommit": "4e0887c3fd798eaa8030a9fede15642dac9aa2bc",
   "excluded": [
     {
       "eventId": "2026_17_WAS_JAX",
@@ -72,7 +72,55 @@
       "reason": "no-verified-final"
     }
   ],
-  "resultsAsOf": "2027-01-01T16:05:09.615280Z",
-  "games": [],
+  "resultsAsOf": "2027-01-02T14:49:15.594632Z",
+  "games": [
+    {
+      "eventId": "2026_17_BAL_CIN",
+      "result": {
+        "eventId": "2026_17_BAL_CIN",
+        "homeScore": 37,
+        "awayScore": 30,
+        "finalizedAt": "2027-01-02T14:08:48.319142Z",
+        "timingBasis": "observed-final-in-two-sources",
+        "nflverseObservationId": "75cca5c5fc874c49b9cff4adb2177caa",
+        "espnObservationId": "c20724c10f6648ea95ad6c163b13b49c"
+      },
+      "teams": {
+        "BAL": {
+          "rows": 32,
+          "attempts": 31.0,
+          "passing_epa": 10.7326889995299,
+          "passing_interceptions": 0.0,
+          "sacks_suffered": 4.0,
+          "carries": 28.0,
+          "rushing_epa": -0.39540130799398,
+          "fg_att": 3.0,
+          "fg_made": 3.0,
+          "passing_epa_per_attempt_plus_sack": 0.3066482571294257,
+          "rushing_epa_per_carry": -0.014121475285499285
+        },
+        "CIN": {
+          "rows": 33,
+          "attempts": 59.0,
+          "passing_epa": 12.3793128545438,
+          "passing_interceptions": 0.0,
+          "sacks_suffered": 2.0,
+          "carries": 14.0,
+          "rushing_epa": -1.294134234273774,
+          "fg_att": 4.0,
+          "fg_made": 3.0,
+          "passing_epa_per_attempt_plus_sack": 0.2029395549925213,
+          "rushing_epa_per_carry": -0.09243815959098386
+        }
+      },
+      "loser": "BAL",
+      "notes": [
+        "BAL had lower passing EPA than CIN (10.73 versus 12.38).",
+        "BAL had higher rushing EPA than CIN (-0.40 versus -1.29).",
+        "The score and these components do not establish the cause of defeat; efficiency, game state and unmeasured phases can disagree."
+      ],
+      "availableNoEarlierThan": "2027-01-02T14:08:48.319142Z"
+    }
+  ],
   "status": "descriptive-only; no model evaluated"
 }

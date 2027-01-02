@@ -1,6 +1,6 @@
 # 2026 Week 14 postgame analysis — descriptive only
 
-Statistics observed: 2027-01-01T05:09:04.265473Z. Results snapshot: 2027-01-01T16:05:09.615280Z.
+Statistics observed: 2027-01-02T14:08:37.299873Z. Results snapshot: 2027-01-02T14:49:15.594632Z.
 
 Source: nflverse contributors; existing archived player-stat feed. No new source, training or live model change.
 
